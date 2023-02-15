@@ -42,8 +42,7 @@ repositório Atividade página SCRUM:
 
 [https://github.com/thiiagodantas/scrum](https://github.com/thiiagodantas/scrum)
 
-## Prof. Edney Rossi
-
+## Kauan Enthony
 Repositório GITHUB:
 
 [https://github.com/profedney/](https://github.com/profedney/)
