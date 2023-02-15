@@ -132,4 +132,4 @@ link do código - [ https://github.com/kung332/metod.scrum/blob/c02b3dcb276eab85
 
 ## Giovanna e Thiago
 Repositório GITHUB
-https://gigiboia.github.io/SCRUM/
+https://github.com/Gigiboia
