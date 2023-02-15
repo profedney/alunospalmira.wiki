@@ -33,8 +33,7 @@ Prof. Edney Rossi
 
 Repositório GITHUB:
 
-[https://github.com/profedney/](https://github.com/profedney/)
-Prof. Edney Rossi
+[https://github.com/thiiagodantas](https://github.com/thiiagodantas)
 
 Repositório GITHUB:
 
