@@ -68,3 +68,9 @@ página WEB atividade SCRUM:
 repositório Atividade página SCRUM:
 
 [https://github.com/GLzinhu/scrum/blob/main/index.html](https://github.com/GLzinhu/scrum/blob/main/index.html)
+
+
+# Lucas / Nicolas
+
+* Repositório: https://github.com/PortalSoap/pesquisa-scrum
+* Página: https://portalsoap.github.io/pesquisa-scrum/index.html
