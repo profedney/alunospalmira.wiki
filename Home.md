@@ -39,7 +39,8 @@ Repositório GITHUB:
 
 página WEB atividade SCRUM:
 
-[https://thiiagodantas.github.io/scrum/](https://thiiagodantas.github.io/scrum/)
+[https://thiiagodantas.github.io/scrum/](https://thiiagodantas.github.io/scrum/) 
+
 repositório Atividade página SCRUM:
 
-[https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
+[https://github.com/thiiagodantas/scrum](https://github.com/thiiagodantas/scrum)
