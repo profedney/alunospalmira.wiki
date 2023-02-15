@@ -2,4 +2,4 @@ Prof. Edney Rossi
 
 Repositório GITHUB:
 
-[github.com/profedney](github.com/profedney)
+[https://github.com/profedney/](https://github.com/profedney/)
