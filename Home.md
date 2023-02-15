@@ -94,7 +94,7 @@ Repositório GITHUB:
 
 página WEB atividade SCRUM:
 
-[https://enthony17.github.io/scrum/](https://enthony17.github.io/scrum/)
+[https://analycinha.github.io/SCRUUM/](https://analycinha.github.io/SCRUUM/)/)
 
 
 repositório Atividade página SCRUM:
