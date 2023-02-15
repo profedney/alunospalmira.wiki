@@ -53,4 +53,4 @@ página WEB atividade SCRUM:
 
 repositório Atividade página SCRUM:
 
-[https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
+[https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
