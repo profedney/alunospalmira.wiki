@@ -54,3 +54,16 @@ página WEB atividade SCRUM:
 repositório Atividade página SCRUM:
 
 [https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
+
+## Gabriel Rodrigues 
+
+Repositório GITHUB:
+
+[https://github.com/profedney/](https://github.com/profedney/)
+
+página WEB atividade SCRUM:
+
+[https://glzinhu.github.io/scrum/](https://glzinhu.github.io/scrum/)
+repositório Atividade página SCRUM:
+
+[https://github.com/GLzinhu/scrum/blob/main/index.html](https://github.com/GLzinhu/scrum/blob/main/index.html)
