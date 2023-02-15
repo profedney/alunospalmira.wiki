@@ -103,3 +103,5 @@ repositório Atividade página SCRUM:
 Julia Gomes Julia Brunetti
 
 [https://julescagomona12.github.io/SCRUM2/](https://julescagomona12.github.io/SCRUM2/)
+
+[https://github.com/julescagomona12/SCRUM2](https://github.com/julescagomona12/SCRUM2)
