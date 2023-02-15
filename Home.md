@@ -43,7 +43,7 @@ repositório Atividade página SCRUM:
 
 [https://github.com/thiiagodantas/scrum](https://github.com/thiiagodantas/scrum)
 
-## Kauan Enthony
+## Kauan Enthony/ João/ Pedro
 Repositório GITHUB:
 
 [https://github.com/profedney/](https://github.com/profedney/)
