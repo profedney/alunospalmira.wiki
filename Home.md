@@ -10,6 +10,7 @@ página WEB atividade SCRUM:
 
 [https://enthony17.github.io/scrum/](https://enthony17.github.io/scrum/)
 
+
 repositório Atividade página SCRUM:
 
 [https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
