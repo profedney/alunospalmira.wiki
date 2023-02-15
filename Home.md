@@ -90,7 +90,7 @@ https://github.com/otaviomd12/OtavioMD/blob/main/scrum
 
 Repositório GITHUB:
 
-[https://github.com/profedney/](https://github.com/profedney/)
+[https://github.com/analycinha?tab=repositories](https://github.com/analycinha?tab=repositories)
 
 página WEB atividade SCRUM:
 
