@@ -109,3 +109,13 @@ repositório Atividade página SCRUM:
 Julia Lopes e Melissa
 
 [https://lopeslima.github.io/scrum/](https://lopeslima.github.io/scrum/)
+
+
+
+Atividade Página Html - GitHub
+Integrantes:
+Gabriel Henrique (github.com/kung332);
+Gabrielly (github.com/blackwindow0000); 
+Amanda Terezinha ().
+link da PÁGINA WEB - [ https://kung332.github.io/metod.scrum/ ]
+link do código - [ https://github.com/kung332/metod.scrum/blob/c02b3dcb276eab851a4ecc984380292463a91aec/index.html ]
