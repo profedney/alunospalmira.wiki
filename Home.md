@@ -126,3 +126,5 @@ link do código - [ https://github.com/kung332/metod.scrum/blob/c02b3dcb276eab85
 $isabelly,thay
 
 [https://rabelaqbv.github.io/scrum/](https://rabelaqbv.github.io/scrum/)
+
+Giovanna e Thiago
