@@ -35,8 +35,6 @@ Repositório GITHUB:
 
 [https://github.com/thiiagodantas](https://github.com/thiiagodantas)
 
-Repositório GITHUB:
-
 página WEB atividade SCRUM:
 
 [https://thiiagodantas.github.io/scrum/](https://thiiagodantas.github.io/scrum/) 
