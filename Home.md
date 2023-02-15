@@ -7,7 +7,7 @@ Repositório GITHUB:
 [https://github.com/profedney/](https://github.com/profedney/)
 Prof. Edney Rossi
 
-Repositório GITHUB:
+
 
 página WEB atividade SCRUM:
 
