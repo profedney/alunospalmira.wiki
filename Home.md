@@ -112,7 +112,7 @@ Julia Lopes e Melissa
 
 
 
-##Gabriel H.; Gabrielly; Amanda T.
+## Gabriel H.; Gabrielly; Amanda T.
 
 Atividade Página Html - GitHub
 Integrantes:
