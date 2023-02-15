@@ -128,4 +128,3 @@ $isabelly,thay
 [https://rabelaqbv.github.io/scrum/](https://rabelaqbv.github.io/scrum/)
 
 Giovanna e Thiago
-https://gigiboia.github.io/SCRUM/[https://gigiboia.github.io/SCRUM/](https://gigiboia.github.io/SCRUM/)
