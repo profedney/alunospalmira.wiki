@@ -86,7 +86,7 @@ https://otaviomd12.github.io/scrum/index.html
 repositório Atividade página SCRUM:
 https://github.com/otaviomd12/OtavioMD/blob/main/scrum
 
-## Prof. Edney Rossi
+## Ana Alice, Kaue e Kauan Alexandre
 
 Repositório GITHUB:
 
