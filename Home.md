@@ -41,3 +41,17 @@ página WEB atividade SCRUM:
 repositório Atividade página SCRUM:
 
 [https://github.com/thiiagodantas/scrum](https://github.com/thiiagodantas/scrum)
+
+## Prof. Edney Rossi
+
+Repositório GITHUB:
+
+[https://github.com/profedney/](https://github.com/profedney/)
+
+página WEB atividade SCRUM:
+
+[https://profedney.github.io/alunospalmira/](https://profedney.github.io/alunospalmira/)
+
+repositório Atividade página SCRUM:
+
+[https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
