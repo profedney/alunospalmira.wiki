@@ -127,4 +127,4 @@ $isabelly,thay
 
 [https://rabelaqbv.github.io/scrum/](https://rabelaqbv.github.io/scrum/)
 
-Giovanna e Thiago
+## Giovanna e Thiago
