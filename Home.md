@@ -15,7 +15,7 @@ repositório Atividade página SCRUM:
 
 [https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
 
-
+julia gomes julia brunetti
 
 ## amanda grazieli ana julia 
 
