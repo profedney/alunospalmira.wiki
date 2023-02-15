@@ -74,7 +74,8 @@ repositório Atividade página SCRUM:
 
 * Repositório: https://github.com/PortalSoap/pesquisa-scrum
 * Página: https://portalsoap.github.io/pesquisa-scrum/index.html
-## Otávio Marques E Wagner Willian
+
+## Otávio Marques, Wagner Willian e Abner Jezrrer
 
 Repositório GITHUB:
 https://github.com/otaviomd12
