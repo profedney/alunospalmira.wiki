@@ -16,7 +16,7 @@ repositório Atividade página SCRUM:
 
 
 
-amanda grazieli ana julia 
+## amanda grazieli ana julia 
 
 Repositório GITHUB:
 
