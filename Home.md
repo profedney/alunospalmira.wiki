@@ -1,6 +1,6 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
-Prof. Edney Rossi
+## Prof. Edney Rossi
 
 Repositório GITHUB:
 
@@ -13,6 +13,8 @@ página WEB atividade SCRUM:
 repositório Atividade página SCRUM:
 
 [https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
+
+
 
 amanda grazieli ana julia 
 
