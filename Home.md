@@ -113,6 +113,7 @@ Julia Lopes e Melissa
 
 
 ##Gabriel H.; Gabrielly; Amanda T.
+
 Atividade Página Html - GitHub
 Integrantes:
 Gabriel Henrique (github.com/kung332);
