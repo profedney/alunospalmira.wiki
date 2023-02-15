@@ -56,7 +56,7 @@ repositório Atividade página SCRUM:
 
 [https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
 
-## Gabriel Rodrigues 
+## Gabriel Rodrigues e Deivid Minelli
 
 Repositório GITHUB:
 
