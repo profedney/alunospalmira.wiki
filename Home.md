@@ -5,6 +5,9 @@ Prof. Edney Rossi
 Repositório GITHUB:
 
 [https://github.com/profedney/](https://github.com/profedney/)
+Prof. Edney Rossi
+
+Repositório GITHUB:
 
 página WEB atividade SCRUM:
 
@@ -22,6 +25,23 @@ Repositório GITHUB:
 página WEB atividade SCRUM:
 
 [https://amandaanaju68.github.io/amandaanaju/](https://amandaanaju68.github.io/amandaanaju/)
+repositório Atividade página SCRUM:
+
+[https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
+
+Prof. Edney Rossi
+
+Repositório GITHUB:
+
+[https://github.com/profedney/](https://github.com/profedney/)
+Prof. Edney Rossi
+
+Repositório GITHUB:
+
+página WEB atividade SCRUM:
+
+[https://profedney.github.io/alunospalmira/](https://profedney.github.io/alunospalmira/)
+
 repositório Atividade página SCRUM:
 
 [https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
