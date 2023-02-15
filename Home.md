@@ -29,7 +29,7 @@ repositório Atividade página SCRUM:
 
 [https://github.com/profedney/alunospalmira](https://github.com/profedney/alunospalmira)
 
-Prof. Edney Rossi
+Bruna Gonçalves, Raquel Honorato, Thiago Dantas
 
 Repositório GITHUB:
 
