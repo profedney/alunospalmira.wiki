@@ -105,3 +105,5 @@ repositório Atividade página SCRUM:
 [https://julescagomona12.github.io/SCRUM2/](https://julescagomona12.github.io/SCRUM2/)
 
 [https://github.com/julescagomona12/SCRUM2](https://github.com/julescagomona12/SCRUM2)
+
+Julia Lopes e Melissa
