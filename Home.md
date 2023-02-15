@@ -100,7 +100,7 @@ repositório Atividade página SCRUM:
 
 [https://analycinha.github.io/SCRUUM/](https://analycinha.github.io/SCRUUM/)
 
-Julia Gomes Julia Brunetti
+## ## Julia Gomes Julia Brunetti
 
 [https://julescagomona12.github.io/SCRUM2/](https://julescagomona12.github.io/SCRUM2/)
 
