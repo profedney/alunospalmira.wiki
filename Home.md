@@ -144,5 +144,4 @@ thiago dantas
 file:///C:/Users/usuario/Documents/grupo%20estrelinha/index.html?
 
 ## Amanda T., Gabrielly, Lucas e Otávio
-Atividade 11;
-Página Github: https://portalsoap.github.io/formulario-teste-js/Pasta%20do%20Lucas,%20Ot%C3%A1vio%20e%20Amanda/index.html
+Atividade 11 - Página Github: https://portalsoap.github.io/formulario-teste-js/Pasta%20do%20Lucas,%20Ot%C3%A1vio%20e%20Amanda/index.html
