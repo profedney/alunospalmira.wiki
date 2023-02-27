@@ -145,3 +145,16 @@ https://kekeldaquebrada.github.io/scriot.js/
 
 ## Amanda T., Gabrielly, Lucas e Otávio
 Atividade 11 - Página Github: https://portalsoap.github.io/formulario-teste-js/Pasta%20do%20Lucas,%20Ot%C3%A1vio%20e%20Amanda/index.html
+
+
+## Grupo A gente e o Pedro
+Atividade 11 
+Ana Alice
+Julia Lopes
+Julia Gomes
+Julia Brunetti
+Melissa Lima 
+Pedro Henrique 
+https://lopeslima.github.io/A-gente-e-o-Pedro/
+
+
