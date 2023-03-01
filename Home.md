@@ -15,7 +15,7 @@ repositório Atividade página SCRUM:
 
 [https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
 
-
+## Atividade 2 Talk show
 Kauan enthony
 Raquel
 Gabriel Rodrigues
