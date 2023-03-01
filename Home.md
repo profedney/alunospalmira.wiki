@@ -16,6 +16,17 @@ repositório Atividade página SCRUM:
 [https://github.com/enthony17/scrum/blob/main/index.html](https://github.com/enthony17/scrum/blob/main/index.html)
 
 
+Kauan enthony
+Raquel
+Gabriel Rodrigues
+Joao
+Ana Julia
+Amanda Grasiele
+Bruna
+Thiago Dantas
+Giovana
+https://kekeldaquebrada.github.io/talk-show/
+
 ## amanda grazieli ana julia 
 
 Repositório GITHUB:
