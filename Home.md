@@ -25,7 +25,7 @@ Amanda Grasiele
 Bruna
 Thiago Dantas
 Giovana
-https://kekeldaquebrada.github.io/talk-show/
+ https://kekeldaquebrada.github.io/talk-show-completo/
 
 ## amanda grazieli ana julia 
 
