@@ -1,11 +1,11 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
 ## Atividade 10 - consulta PHP SELECT
-* Kauan Enthony, Ana Julia, Amanda Grasielle
+* ### Kauan Enthony, Ana Julia, Amanda Grasielle
 
 * https://github.com/enthony17/kauandb/blob/main/kauan/index.php
 
-* Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
+* ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
 
 
