@@ -5,7 +5,8 @@
 
 * https://github.com/enthony17/kauandb/blob/main/kauan/index.php
 
-
+* Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
+* https://github.com/kekeldaquebrada/pizzaria-da-barbie
 
 
 ## Prof. Edney Rossi
