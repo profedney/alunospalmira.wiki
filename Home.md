@@ -1,5 +1,13 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
+## Atividade 10
+* Kauan Enthony, Ana Julia, Amanda Grasielle
+
+* https://github.com/enthony17/kauandb/blob/main/kauan/index.php
+
+
+
+
 ## Prof. Edney Rossi
 
 Repositório GITHUB:
