@@ -11,10 +11,14 @@
 * https://pizzariadabarbie.000webhostapp.com/
  
 
-## wagner otavio e gabriel
+## wagner, otavio, gabriel e nicolas
 
 * link do site: https://projeto69.000webhostapp.com/
 * link do código: https://github.com/wagnerxciv/pequenos-galitos
+
+## Amanda Terezinha, Deivid, Gabrielly e Lucas
+* Site: https://pagina-php-com-bd.000webhostapp.com/
+* Repositório: https://github.com/PortalSoap/php-sql-repository
 
 ## Prof. Edney Rossi
 
