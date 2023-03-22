@@ -11,10 +11,10 @@
 * https://pizzariadabarbie.000webhostapp.com/
  
 
-##wagner otavio e gabriel
+## wagner otavio e gabriel
 
-link do site: https://projeto69.000webhostapp.com/
-link do código: https://github.com/wagnerxciv/pequenos-galitos
+* link do site: https://projeto69.000webhostapp.com/
+* link do código: https://github.com/wagnerxciv/pequenos-galitos
 
 ## Prof. Edney Rossi
 
