@@ -19,6 +19,7 @@
 ## Amanda Terezinha, Deivid, Gabrielly e Lucas
 * Site: https://pagina-php-com-bd.000webhostapp.com/
 * Repositório: https://github.com/PortalSoap/php-sql-repository
+## Isabelly,Thaiany e Giovanna 
 
 ## Prof. Edney Rossi
 
