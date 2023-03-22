@@ -8,7 +8,13 @@
 
 * ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
-* https://pizzariadabarbie.000webhostapp.com/ 
+* https://pizzariadabarbie.000webhostapp.com/
+ 
+
+##wagner otavio e gabriel
+
+link do site: https://projeto69.000webhostapp.com/
+link do código: https://github.com/wagnerxciv/pequenos-galitos
 
 ## Prof. Edney Rossi
 
