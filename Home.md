@@ -8,7 +8,7 @@
 
 * ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
-
+* https://pizzariadabarbie.000webhostapp.com/ 
 
 ## Prof. Edney Rossi
 
