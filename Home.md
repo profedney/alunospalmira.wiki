@@ -3,7 +3,7 @@
 ## Atividade 10 - consulta PHP SELECT
 * ### Kauan Enthony, Ana Julia, Amanda Grasielle
 
-* https://kauandb.000webhostapp.com/
+*https://kauandb.000webhostapp.com/index.php
 * https://github.com/enthony17/kauandb/tree/main/kauan
 
 * ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
