@@ -4,7 +4,7 @@
 * ### Kauan Enthony, Ana Julia, Amanda Grasielle
 
 * https://kauandb.000webhostapp.com/index.php
-* https://github.com/enthony17/kauandb/tree/main/kauan
+* https://github.com/enthony17/kauandb
 
 * ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
