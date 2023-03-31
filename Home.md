@@ -31,6 +31,9 @@
 * https://github.com/K44aue/php-com-bancodedados
 * https://essa-merda-memo.000webhostapp.com/
 ## Prof. Edney Rossi
+### Agenda PHP e MySql: 
+* Repositório GitHub: https://github.com/profedney/phpselect
+* Demonstração Site: https://profedney3.000webhostapp.com/agenda/
 
 Repositório GITHUB:
 
