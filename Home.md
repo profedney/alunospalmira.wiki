@@ -1,7 +1,12 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
+
 ## Atividade 10 - consulta PHP SELECT
-* ### Kauan Enthony, Ana Julia, Amanda Grazieli, Kauan Alexandre
+*### anaju,amanda grazieli
+*https://github.com/amandaanaju23/phpselect
+*https://trufasdonegao.000webhostapp.com/index.php
+
+* ### Kauan Enthony,Kauan Alexandre
 
 * https://kauandb.000webhostapp.com/index.php
 * https://github.com/enthony17/kauandb
