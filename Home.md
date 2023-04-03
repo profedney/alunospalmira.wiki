@@ -2,7 +2,7 @@
 
 
 ## Atividade 10 - consulta PHP SELECT
-*### anaju,amanda grazieli
+ *### anaju,amanda grazieli
 *https://github.com/amandaanaju23/phpselect
 *https://trufasdonegao.000webhostapp.com/index.php
 
