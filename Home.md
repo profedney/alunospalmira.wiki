@@ -32,7 +32,7 @@
 ## Julia Gomes, Brunetti, Lopes, Melissa lima, Pedro Henrique
 * https://gomona157.000webhostapp.com/
 * https://github.com/lopeslima/espasso
-## KAUE SILVA,THIAGO RODRIGUES, João Vitor
+## KAUE SILVA,THIAGO RODRIGUES, JOÃO VITOR
 * https://github.com/K44aue/php-com-bancodedados
 * https://essa-merda-memo.000webhostapp.com/
 ## Prof. Edney Rossi
