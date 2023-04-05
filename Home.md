@@ -1,6 +1,11 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
 
+## atividade de apresentação de slides
+*# abner jezrrel
+**linkpowepoint:https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=sCW2tc
+
+
 ## Atividade 10 - consulta PHP SELECT
 * #  anaju,amanda grazieli
 *https://github.com/amandaanaju23/phpselect
