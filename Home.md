@@ -15,7 +15,8 @@
 * ### Kauan Enthony,Kauan Alexandre
 
 * https://kauandb.000webhostapp.com/index.php
-* https://github.com/enthony17/kauandb
+* https://github.com/enthony17/kauandb]
+* https://docs.google.com/presentation/d/1_sgEREIFdBG_iQ9XiZ8dY3xuIhpk423Rlr5aaR3P5_A/edit#slide=id.g1e16f07765b_0_796
 
 * ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
