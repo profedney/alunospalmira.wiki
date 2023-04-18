@@ -4,7 +4,7 @@
 ## atividade de apresentação de slides
 
 
-*# abner jezrrel
+# abner jezrrel
 **linkpowepoint:https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=fO8Arg
 
 ## Atividade 10 - consulta PHP SELECT
