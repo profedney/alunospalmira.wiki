@@ -30,21 +30,23 @@
 * link da apresentação: https://1drv.ms/p/s!An2EMBLL1SsAgTG9IAUdKiaXFbeV
 
 
-## Amanda Terezinha, Deivid, Gabrielly e Lucas
+### Amanda Terezinha, Deivid, Gabrielly e Lucas
 * Apresentação: https://docs.google.com/presentation/d/1AWDyQmesANCqanwAS5pAlnMHyqO369EG_peVCZz6XdY/edit?usp=sharing
 * Site: https://pagina-php-com-bd.000webhostapp.com/
 * Repositório: https://github.com/PortalSoap/php-sql-repository
 
-## Isabelly,Thaiany e Giovanna 
+### Isabelly,Thaiany e Giovanna 
 * Repositorio:https://github.com/Rabelaqbv/php
 * Site:https://rabelao.000webhostapp.com/
 
-## Julia Gomes, Brunetti, Lopes, Melissa lima, Pedro Henrique
+### Julia Gomes, Brunetti, Lopes, Melissa lima, Pedro Henrique
 * https://gomona157.000webhostapp.com/
 * https://github.com/lopeslima/espasso
-## KAUE SILVA,THIAGO RODRIGUES, JOÃO VITOR
+
+### KAUE SILVA,THIAGO RODRIGUES, JOÃO VITOR
 * https://github.com/K44aue/php-com-bancodedados
 * https://essa-merda-memo.000webhostapp.com/
+
 ## Prof. Edney Rossi
 ### Agenda PHP e MySql: 
 * Repositório GitHub: https://github.com/profedney/phpselect
