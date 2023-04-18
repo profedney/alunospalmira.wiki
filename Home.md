@@ -28,7 +28,7 @@
 * link do código: https://github.com/wagnerxciv/pequenos-galitos
 
 ## Amanda Terezinha, Deivid, Gabrielly e Lucas
-* Apresentação: https://docs.google.com/presentation/d/1_a5ASlnOiY3GEStW94ltThnNQ3ePwVzZpJhqPtKAt3k/edit?usp=sharing
+* Apresentação: https://docs.google.com/presentation/d/1_a5ASlnOiY3GESt94ltThnNQ3ePwVzZpJhqPtKAt3k/edit?usp=sharing
 * Site: https://pagina-php-com-bd.000webhostapp.com/
 * Repositório: https://github.com/PortalSoap/php-sql-repository
 
