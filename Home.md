@@ -23,10 +23,11 @@
 * https://pizzariadabarbie.000webhostapp.com/
  
 
-## wagner, otavio, gabriel e nicolas
+## Wagner Willian, Otavio Marques, Gabriel Henrique e Nicolas Assunção
 
-* link do site: https://projeto69.000webhostapp.com/
-* link do código: https://github.com/wagnerxciv/pequenos-galitos
+* link do site: https://extresse.000webhostapp.com/
+* link do código: https://github.com/kung332/metod.scrum
+
 
 ## Amanda Terezinha, Deivid, Gabrielly e Lucas
 * Apresentação: https://docs.google.com/presentation/d/1AWDyQmesANCqanwAS5pAlnMHyqO369EG_peVCZz6XdY/edit?usp=sharing
