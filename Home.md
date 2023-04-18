@@ -27,6 +27,7 @@
 
 * link do site: https://extresse.000webhostapp.com/
 * link do código: https://github.com/kung332/metod.scrum
+* link da apresentação: https://1drv.ms/p/s!An2EMBLL1SsAgTG9IAUdKiaXFbeV
 
 
 ## Amanda Terezinha, Deivid, Gabrielly e Lucas
