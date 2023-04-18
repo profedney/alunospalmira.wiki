@@ -4,26 +4,26 @@
 
 
 
-# abner jezrrel
+### abner jezrrel
 * linkpowepoint: https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=fO8Arg
 
 
-* #  anaju,amanda grazieli
+###  anaju,amanda grazieli
 * https://github.com/amandaanaju23/phpselect
 * https://trufasdonegao.000webhostapp.com/index.php
 
-* ### Kauan Enthony,Kauan Alexandre
+### Kauan Enthony,Kauan Alexandre
 
 * https://kauandb.000webhostapp.com/index.php
 * https://github.com/enthony17/kauandb]
 * https://docs.google.com/presentation/d/1_sgEREIFdBG_iQ9XiZ8dY3xuIhpk423Rlr5aaR3P5_A/edit#slide=id.g1e16f07765b_0_796
 
-* ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
+### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
 * https://pizzariadabarbie.000webhostapp.com/
  
 
-## Wagner Willian, Otavio Marques, Gabriel Henrique e Nicolas Assunção
+### Wagner Willian, Otavio Marques, Gabriel Henrique e Nicolas Assunção
 
 * link do site: https://extresse.000webhostapp.com/
 * link do código: https://github.com/kung332/metod.scrum
