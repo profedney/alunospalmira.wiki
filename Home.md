@@ -53,6 +53,7 @@
 ### KAUE SILVA,THIAGO RODRIGUES, JOÃO VITOR
 * https://github.com/K44aue/php-com-bancodedados
 * https://essa-merda-memo.000webhostapp.com/
+* https://docs.google.com/presentation/d/1kVzI45PAAQU2lmGCtDUc6Jh1ynOly-TBS1pB3ZtfAD4/edit?usp=sharing
 
 ## Prof. Edney Rossi
 ### Agenda PHP e MySql: 
