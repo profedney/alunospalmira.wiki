@@ -21,7 +21,7 @@
 ### Gabriel Rodrigues, Raquel, Bruna e Thiago Dantas
 * https://github.com/kekeldaquebrada/pizzaria-da-barbie
 * https://pizzariadabarbie.000webhostapp.com/
- 
+* https://docs.google.com/presentation/d/1D0LAJ5xHDqU3OofmdGZamC7jBQuhQfyJ/edit#slide=id.p1
 
 ### Wagner Willian, Otavio Marques, Gabriel Henrique e Nicolas Assunção
 
