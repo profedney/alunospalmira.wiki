@@ -20,8 +20,8 @@
 
 ## Amanda T
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/amanda2363
+* Wiki Pyhton:https://github.com/amanda2363/cadpython/wiki
 
 
 ## Ana Julia
