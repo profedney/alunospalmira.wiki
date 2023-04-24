@@ -1,5 +1,8 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
+* Wiki prof. Edney
+## Prof. Edney
+
 * Lista de Wiki dos Alunos:
 
 ## Abner
