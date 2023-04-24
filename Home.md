@@ -79,13 +79,13 @@
 
 ## J Brunetti
 
-* Repositório GitHub:
+* Repositório GitHub:https://github.com/julescagomona12/caderno.git
 * Wiki Pyhton:https://github.com/julescagomona12/caderno.wiki.git
 
 ## J Lopes
 
-* Repositório GitHub:  https://github.com/lopeslima?tab=repositories
-* Wiki Pyhton:  https://github.com/lopeslima/cadpython/wiki
+* Repositório GitHub: https://github.com/lopeslima?tab=repositories
+* Wiki Pyhton: https://lopeslima.github.io/scrum/
 
 ## Kauan A
 
