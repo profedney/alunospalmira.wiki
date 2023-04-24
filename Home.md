@@ -99,8 +99,8 @@
 
 ## Kaue
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/K44aue
+* Wiki Pyhton:https://github.com/K44aue/cadpython/wiki
 
 ## Lucas
 
