@@ -74,7 +74,7 @@
 
 ## J Gomes
 
-* Repositório GitHub:
+* Repositório GitHub:https://github.com/gomona157?tab=repositories
 * Wiki Pyhton:https://github.com/gomona157/caderno1.wiki.git
 
 ## J Brunetti
