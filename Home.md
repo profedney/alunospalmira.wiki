@@ -44,8 +44,8 @@
 
 ## Gabriel H
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub: https://github.com/kung332/caderno.nt.python
+* Wiki Pyhton: https://github.com/kung332/caderno.nt.python/wiki/caderno-PYTHON
 
 ## Gabriel R
 
