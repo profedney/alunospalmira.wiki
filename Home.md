@@ -1,7 +1,7 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
-* Wiki prof. Edney
 ## Prof. Edney
+
 * Repositório GitHub: https://github.com/profedney
 * Wiki Pyhton: https://github.com/profedney/cadpython/wiki
 
@@ -9,22 +9,48 @@
 
 ## Abner
 
+* Repositório GitHub:
+* Wiki Pyhton:
+
 
 ## Amanda G
+
+* Repositório GitHub:
+* Wiki Pyhton:
 
 
 ## Amanda T
 
+* Repositório GitHub:
+* Wiki Pyhton:
+
 
 ## Ana Julia
+
+* Repositório GitHub:
+* Wiki Pyhton:
 
 
 ## Bruna
 
+* Repositório GitHub:
+* Wiki Pyhton:
 
-## Deivid Gomes Minelli
-Gabriel Henrique de Sena Silva
-Gabriel Rodrigues dos Santos
+
+## Deivid
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Gabriel H
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Gabriel R
+
+* Repositório GitHub:
+* Wiki Pyhton:
 Gabrielly Silva do Nascimento
 Giovanna Maria Carvalho Rodrigues
 Isabelly lima Rabelo
