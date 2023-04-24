@@ -84,8 +84,8 @@
 
 ## J Lopes
 
-* Repositório GitHub: https://github.com/lopeslima?tab=repositories
-* Wiki Pyhton: https://lopeslima.github.io/scrum/
+* Repositório GitHub:  https://github.com/lopeslima?tab=repositories
+* Wiki Pyhton:  https://github.com/lopeslima/cadpython/wiki
 
 ## Kauan A
 
