@@ -32,7 +32,7 @@
 
 ## Bruna
 
-* Repositório GitHub:
+* Repositório GitHub:https://github.com/xxBrunisxx?tab=repositories
 * Wiki Pyhton:https://github.com/xxBrunisxx/cadernodabrubs/wiki
 
 
