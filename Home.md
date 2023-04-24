@@ -64,7 +64,7 @@
 ## Isabelly
 
 * Repositório GitHub:[https://github.com/Rabelaqbv?tab=repositories]
- Wiki Pyhton:(https://github.com/Rabelaqbv/Caderno-Python)*
+* Wiki Pyhton:(https://github.com/Rabelaqbv/Caderno-Python)*
 
 
 ## João
