@@ -69,8 +69,8 @@
 
 ## João
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/CATATAU06?tab=repositories
+* Wiki Pyhton:https://github.com/CATATAU06/Notebook-Phyton.git
 
 ## J Gomes
 
