@@ -1,8 +1,46 @@
 # Repositório dos Alunos da Escola Palmira Grassiotto Ferreira da Silva
 
+* Lista de Wiki dos Alunos:
+
+## Abner
 
 
+## Amanda G
 
+
+## Amanda T
+
+
+## Ana Julia
+
+
+## Bruna
+
+
+## Deivid Gomes Minelli
+Gabriel Henrique de Sena Silva
+Gabriel Rodrigues dos Santos
+Gabrielly Silva do Nascimento
+Giovanna Maria Carvalho Rodrigues
+Isabelly lima Rabelo
+João Vitor de Cerqueira
+Julia de Sousa Gomes
+Julia Dias Brunetti
+Julia Lopes da Silva
+Kauan Alexandre Ferreira dos Santos
+Kauan Enthony Martins Silva
+Kaue da Silva Ferreira
+Lucas Moreno Lacerda
+Melissa de Campos Lima
+Nicolas Assunção Moreira
+Otávio Marques Domingos
+Pedro Henrique Bernardes Silva
+Raquel Horonato Santana
+Rayssa Francisca Sousa Santos
+Thaiany de Sousa Furlan
+Thiago Dantas Rodrigues da Silva
+Thiago Rodrigues de Chagas
+Wagner Willian Santos
 
 ### abner jezrrel
 * linkpowepoint: https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=fO8Arg
