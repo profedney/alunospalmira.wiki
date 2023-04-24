@@ -58,8 +58,8 @@
 
 ## Giovanna
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/Gigiboia?tab=repositories
+* Wiki Pyhton:https://github.com/Gigiboia/Cadernp-Phyton/wiki
 
 ## Isabelly
 
