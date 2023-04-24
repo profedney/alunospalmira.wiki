@@ -27,7 +27,7 @@
 ## Ana Julia
 
 * Repositório GitHub:https://github.com/anaju68/cadernopython/wiki/caderninho.py
-* Wiki Pyhton:
+* Wiki Pyhton:https://github.com/anaju68/cadernopython.git
 
 
 ## Bruna
