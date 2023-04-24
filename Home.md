@@ -124,8 +124,8 @@
 
 ## Pedro
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub: https://github.com/Nego-05?tab=repositories
+* Wiki Pyhton: https://github.com/Nego-05/Caderno-do-Pedro.wiki.git
 
 ## Raquel
 
