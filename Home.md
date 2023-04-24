@@ -15,7 +15,7 @@
 ## Amanda G
 
 * Repositório GitHub:
-* Wiki Pyhton:https://github.com/amandaanaju23/cadernopython.git
+* Wiki Pyhton:
 
 
 ## Amanda T
@@ -26,7 +26,7 @@
 
 ## Ana Julia
 
-* Repositório GitHub:
+* Repositório GitHub:https://github.com/anaju68/cadernopython/wiki/caderninho.py
 * Wiki Pyhton:
 
 
