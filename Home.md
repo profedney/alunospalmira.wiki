@@ -110,7 +110,7 @@
 ## Melissa
 
 * Repositório GitHub:
-* Wiki Pyhton:
+* Wiki Pyhton:https://github.com/lopeslima/caderno-da-melissa.wiki.git
 
 ## Nicolas
 
