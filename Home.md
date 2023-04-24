@@ -129,8 +129,8 @@
 
 ## Raquel
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/kekeldaquebrada
+* Wiki Pyhton:https://github.com/kekeldaquebrada/caderno-da-kekel/wiki
 
 ## Rayssa
 
