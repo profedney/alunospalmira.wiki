@@ -53,8 +53,8 @@
 
 ## Gabrielly
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/blackwindow0000?tab=repositories
+* Wiki Pyhton:https://github.com/blackwindow0000/cadpython1/wiki
 
 ## Giovanna
 
