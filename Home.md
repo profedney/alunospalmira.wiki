@@ -80,7 +80,7 @@
 ## J Brunetti
 
 * Repositório GitHub:
-* Wiki Pyhton:
+* Wiki Pyhton:https://github.com/julescagomona12/caderno.wiki.git
 
 ## J Lopes
 
