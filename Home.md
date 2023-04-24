@@ -38,8 +38,8 @@
 
 ## Deivid
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:  https://github.com/Rabelaqbv/batata/wiki
+* Wiki Pyhton:  https://github.com/Rabelaqbv/batata/wiki
 
 ## Gabriel H
 
