@@ -15,7 +15,7 @@
 ## Amanda G
 
 * Repositório GitHub:
-* Wiki Pyhton:https://github.com/amandaanaju23/cadernopython.git
+* Wiki Pyhton:https://github.com/amandaanaju23/cadernopython.wiki.git
 
 
 ## Amanda T
