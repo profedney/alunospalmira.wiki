@@ -139,8 +139,8 @@
 
 ## Thaiany
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/thaythay21?tab=repositories
+* Wiki Pyhton:https://github.com/thaythay21/cadernopython/wiki
 
 ## Thiago D
 
