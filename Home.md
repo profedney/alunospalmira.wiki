@@ -118,8 +118,8 @@
 
 ## Otávio
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/otaviomd12?tab=repositories
+* Wiki Pyhton:https://github.com/otaviomd12/Caderno-Phyton/wiki
 
 ## Pedro
 
