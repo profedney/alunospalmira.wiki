@@ -2,6 +2,8 @@
 
 * Wiki prof. Edney
 ## Prof. Edney
+* Repositório GitHub: https://github.com/profedney
+* Wiki Pyhton: https://github.com/profedney/cadpython/wiki
 
 * Lista de Wiki dos Alunos:
 
