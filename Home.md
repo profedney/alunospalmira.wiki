@@ -104,8 +104,8 @@
 
 ## Lucas
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub: https://github.com/PortalSoap/anotacoes-python
+* Wiki Pyhton: https://github.com/PortalSoap/anotacoes-python/wiki
 
 ## Melissa
 
