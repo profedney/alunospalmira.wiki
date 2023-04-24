@@ -38,12 +38,12 @@
 
 ## Deivid
 
-* Repositório GitHub:  https://github.com/Rabelaqbv/batata/wiki
-* Wiki Pyhton:  https://github.com/Rabelaqbv/batata/wiki
+* Repositório GitHub:
+* Wiki Pyhton:
 
 ## Gabriel H
 
-* Repositório GitHub: https://github.com/kung332/caderno.nt.python
+* Repositório GitHub: https://github.com/kung332?tab=repositories
 * Wiki Pyhton: https://github.com/kung332/caderno.nt.python/wiki/caderno-PYTHON
 
 ## Gabriel R
