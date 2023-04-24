@@ -145,7 +145,7 @@
 ## Thiago D
 
 * Repositório GitHub:
-* Wiki Pyhton:
+* Wiki Pyhton:https://github.com/thiiagodantas/caderno-do-thii/wiki
 
 ## Thiago R
 
