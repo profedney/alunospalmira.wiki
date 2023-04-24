@@ -49,7 +49,7 @@
 
 ## Gabriel R
 
-* Repositório GitHub:
+* Repositório GitHub:[https://github.com/GLzinhu/Caderno-digital/wiki](https://github.com/GLzinhu/Caderno-digital/wiki)i
 * Wiki Pyhton:
 
 ## Gabrielly
