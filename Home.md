@@ -10,7 +10,7 @@
 ## Abner
 
 * Repositório GitHub:
-* Wiki Pyhton:
+* Wiki Pyhton:https://github.com/jezrreloriginal/python.wiki.git
 
 
 ## Amanda G
