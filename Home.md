@@ -51,27 +51,111 @@
 
 * Repositório GitHub:
 * Wiki Pyhton:
-Gabrielly Silva do Nascimento
-Giovanna Maria Carvalho Rodrigues
-Isabelly lima Rabelo
-João Vitor de Cerqueira
-Julia de Sousa Gomes
-Julia Dias Brunetti
-Julia Lopes da Silva
-Kauan Alexandre Ferreira dos Santos
-Kauan Enthony Martins Silva
-Kaue da Silva Ferreira
-Lucas Moreno Lacerda
-Melissa de Campos Lima
-Nicolas Assunção Moreira
-Otávio Marques Domingos
-Pedro Henrique Bernardes Silva
-Raquel Horonato Santana
-Rayssa Francisca Sousa Santos
-Thaiany de Sousa Furlan
-Thiago Dantas Rodrigues da Silva
-Thiago Rodrigues de Chagas
-Wagner Willian Santos
+
+## Gabrielly
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Giovanna
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Isabelly
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## João
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## J Gomes
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## J Brunetti
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## J Lopes
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Kauan A
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Kauan E
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Kaue
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Lucas
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Melissa
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Nicolas
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Otávio
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Pedro
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Raquel
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Rayssa
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Thaiany
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Thiago D
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Thiago R
+
+* Repositório GitHub:
+* Wiki Pyhton:
+
+## Wagner
+
+* Repositório GitHub:
+* Wiki Pyhton:
 
 ### abner jezrrel
 * linkpowepoint: https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=fO8Arg
