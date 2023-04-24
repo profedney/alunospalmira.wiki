@@ -33,7 +33,7 @@
 ## Bruna
 
 * Repositório GitHub:
-* Wiki Pyhton:
+* Wiki Pyhton:https://github.com/xxBrunisxx/cadernodabrubs/wiki
 
 
 ## Deivid
