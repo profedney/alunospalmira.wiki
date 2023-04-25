@@ -113,8 +113,8 @@
 
 ## Nicolas
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub: https://github.com/NICKAOO/cadernophynton
+* Wiki Pyhton: https://github.com/NICKAOO/cadernophynton/wiki
 
 ## Otávio
 
