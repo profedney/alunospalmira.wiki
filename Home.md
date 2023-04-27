@@ -88,8 +88,8 @@
 
 ## Kauan A
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/KAUAN7CR7?tab=repositories
+* Wiki Pyhton:https://github.com/KAUAN7CR7/Caderno-Python/wiki
 
 ## Kauan E
 
