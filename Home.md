@@ -93,8 +93,8 @@
 
 ## Kauan E
 
-* Repositório GitHub:
-* Wiki Pyhton:
+* Repositório GitHub:https://github.com/enthony17?tab=repositories
+* Wiki Pyhton:https://github.com/enthony17/CADERNO-PYTHON/wiki
 
 ## Kaue
 
