@@ -11,6 +11,7 @@
 
 * Repositório GitHub renpy:https://github.com/jezrreloriginal/guerrademc.git
 * Wiki Pyhton:https: https://github.com/jezrreloriginal/python/wiki/CADERNO-PYTHON
+* link game web renpy : https://jezrreloriginal.github.io/guerrademc/
 ## Amanda G
 
 * Repositório GitHub:https://github.com/amandaanaju23
