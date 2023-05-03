@@ -171,7 +171,7 @@ JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/jogu
 ## Wagner
 
 * Repositório GitHub:https:https://github.com/wagnerxciv?tab=repositories
-* Wiki Pyhton:https://github.com/wagnerxciv/cadernopython/wiki
+* Wiki Pyhton:https://wagnerxciv.github.io/jogo/
 
 ### abner jezrrel
 * linkpowepoint: https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=fO8Arg
