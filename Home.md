@@ -16,6 +16,7 @@
 
 * Repositório GitHub:https://github.com/amandaanaju23
 * Wiki Pyhton:https://github.com/amandaanaju23/cadernopython/wiki/caderno
+* Jogo RENPY: https://amandaanaju23.github.io/amandapy/
 
 
 ## Amanda T
