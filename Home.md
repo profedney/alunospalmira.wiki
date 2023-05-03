@@ -10,7 +10,7 @@
 
 ## Abner
 
-* Repositório GitHub renpy:https://github.com/jezrreloriginal/guerrademc.git
+*  GitHub renpy : https://jezrreloriginal.github.io/guerrademc/
 * Wiki Pyhton:https: https://github.com/jezrreloriginal/python/wiki/CADERNO-PYTHON
 ## Amanda G
 
