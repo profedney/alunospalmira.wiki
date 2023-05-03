@@ -50,7 +50,7 @@
 
 * Repositório GitHub:[https://github.com/GLzinhu?tab=repositories](https://github.com/GLzinhu?tab=repositories)
 * Wiki Pyhton:[https://github.com/GLzinhu/Caderno-digital/wiki](https://github.com/GLzinhu/Caderno-digital/wiki)
-* JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/joguinho/)_`
+JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/joguinho/)
 
 ## Gabrielly
 
@@ -148,7 +148,7 @@
 
 * Repositório GitHub:https://github.com/thiiagodantas?tab=repositories
 * Wiki Pyhton:https://github.com/thiiagodantas/caderno-do-thii/wiki
-
+* Jogo RENPY:http://127.0.0.1:8042/index.html
 ## Thiago R
 
 * Repositório GitHub:
