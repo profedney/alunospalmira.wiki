@@ -165,7 +165,7 @@ JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/jogu
 ## Thiago R
 
 * Repositório GitHub:http://threi085.github.io./vibes-jogo
-* Wiki Pyhton:
+* Wiki Pyhton: https://github.com/threi085/caderno-vibess-py/wiki/sipa-que-%C3%A9-meu-caderno-%22SIPA%22
 
 ## Wagner
 
