@@ -13,6 +13,7 @@
 
 *  GitHub renpy : https://jezrreloriginal.github.io/guerrademc/
 * Wiki Pyhton:https: https://github.com/jezrreloriginal/python/wiki/CADERNO-PYTHON
+* link fluxograma renpy : https://drive.google.com/file/d/1ICGaAmMWRvIdn5q2PGDfRBZmEMZ_19lq/view?usp=sharing
 ## Amanda G
 
 * Repositório GitHub:https://github.com/amandaanaju23
