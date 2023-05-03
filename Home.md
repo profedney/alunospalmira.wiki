@@ -42,7 +42,7 @@
 
 * Repositório GitHub:https://github.com/Rabelaqbv?tab=repositories
 * Wiki Pyhton:[https://github.com/Rabelaqbv/batata/wiki](https://github.com/Rabelaqbv/batata/wiki)
-* https://rabelaqbv.github.io/jogominelli/
+* Jogo RENPY: https://rabelaqbv.github.io/jogominelli/
 
 ## Gabriel H
 
