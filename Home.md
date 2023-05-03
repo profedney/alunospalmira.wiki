@@ -109,7 +109,7 @@ JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/jogu
 
 * Repositório GitHub: https://github.com/PortalSoap/anotacoes-python
 * Wiki Pyhton: https://github.com/PortalSoap/anotacoes-python/wiki
-* Distribuição Ren'Py: portalsoap.github.io/distribuicao-jogo-renpy
+* Distribuição Ren'Py: https://portalsoap.github.io/distribuicao-jogo-renpy
 
 ## Melissa
 
