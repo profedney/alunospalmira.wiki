@@ -159,7 +159,7 @@ JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/jogu
 
 ## Thiago R
 
-* Repositório GitHub:
+* Repositório GitHub:http://threi085.github.io./vibes-jogo
 * Wiki Pyhton:
 
 ## Wagner
