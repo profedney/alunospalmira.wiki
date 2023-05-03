@@ -93,7 +93,7 @@ JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/jogu
 
 * Repositório GitHub: https://github.com/lopeslima?tab=repositories
 * Wiki Pyhton: https://github.com/lopeslima/caderno-da-Lopes/wiki
-* https://lopeslima.github.io/jogoju/
+* Jogo RENPY: https://lopeslima.github.io/jogoju/
 
 ## Kauan A
 
