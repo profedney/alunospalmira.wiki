@@ -23,8 +23,7 @@
 
 * Repositório GitHub:https://github.com/amanda2363
 * Wiki Pyhton:https://github.com/amanda2363/cadpython/wiki
-* Jogo RENPY: http://127.0.0.1:8042/index.html
-
+* Jogo RENPY: https://amanda2363.github.io/Joguinho/
 
 ## Ana Julia
 
