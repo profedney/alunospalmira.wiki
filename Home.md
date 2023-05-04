@@ -188,7 +188,8 @@
 ## Thiago R
 
 * Repositório GitHub:http://threi085.github.io./vibes-jogo
-* Wiki Pyhton: https://github.com/threi085/caderno-vibess-py/wiki/sipa-que-%C3%A9-meu-caderno-%22SIPA%22
+* caderno phyton: https://github.com/threi085/caderno-vibess-py/wiki/sipa-que-%C3%A9-meu-caderno-%22SIPA%22
+* fluxograma : https://drive.google.com/file/d/1gUsE3l6Ag1UFc5F8xyQqQK_pc_7rFCiW/view?usp=sharing
 
 ## Wagner
 
