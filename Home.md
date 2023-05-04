@@ -70,7 +70,7 @@
 * Repositório GitHub:https://github.com/Gigiboia?tab=repositories
 * Wiki Pyhton:https://github.com/Gigiboia/Cadernp-Phyton/wiki
 * Jogo RENPY: https://gigiboia.github.io/jogorenpy/
-* * Fluxograma: https://drive.google.com/file/d/14oUBLHU5-umQAc2zymu97PzsqeMha3Qd/view?usp=sharing 
+* Fluxograma: https://drive.google.com/file/d/14oUBLHU5-umQAc2zymu97PzsqeMha3Qd/view?usp=sharing 
 
 ## Isabelly
 
