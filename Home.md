@@ -26,6 +26,7 @@
 * Repositório GitHub:https://github.com/amanda2363
 * Wiki Pyhton:https://github.com/amanda2363/cadpython/wiki
 * Jogo RENPY: https://amanda2363.github.io/Joguinho/
+* Fluxograma ranpy: https://drive.google.com/file/d/1Io-f-86ex4k962EhufVf4AN5u6bn170m/view?usp=sharing
 
 ## Ana Julia
 
