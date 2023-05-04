@@ -149,6 +149,7 @@ JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/jogu
 * Repositório GitHub:https://github.com/kekeldaquebrada
 * Wiki Pyhton:https://github.com/kekeldaquebrada/caderno-da-kekel/wiki
 * Jogo RENPY:https://kekeldaquebrada.github.io/ren/
+* Fluxograma: https://drive.google.com/file/d/1VLUljTwQO3JAGJTt8Jpk9Y20651c_8m6/view?usp=sharing
 
 ## Rayssa
 
