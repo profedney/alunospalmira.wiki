@@ -172,6 +172,7 @@
 
 * Repositório GitHub:https://github.com/thaythay21?tab=repositories
 * Wiki Pyhton:https://github.com/thaythay21/cadernopython/wiki
+* jogo REMPY:https://thaythay21.github.io/jogo/
 
 ## Thiago D
 
