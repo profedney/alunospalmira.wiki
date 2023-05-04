@@ -56,7 +56,8 @@
 
 * Repositório GitHub:[https://github.com/GLzinhu?tab=repositories](https://github.com/GLzinhu?tab=repositories)
 * Wiki Pyhton:[https://github.com/GLzinhu/Caderno-digital/wiki](https://github.com/GLzinhu/Caderno-digital/wiki)
-JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/joguinho/)
+* JOGO RENPY: [https://glzinhu.github.io/joguinho/](https://glzinhu.github.io/joguinho/)
+* Fluxograma: [https://drive.google.com/file/d/1HtTqjq2-jseQYVu-aCyASJPFu61C1US7/view?usp=sharing](https://drive.google.com/file/d/1HtTqjq2-jseQYVu-aCyASJPFu61C1US7/view?usp=sharing)
 
 ## Gabrielly
 
