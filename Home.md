@@ -39,7 +39,7 @@
 * Repositório GitHub:https://github.com/xxBrunisxx?tab=repositories
 * Wiki Pyhton:https://github.com/xxBrunisxx/cadernodabrubs/wiki
 * Jogo RENPY:https://xxbrunisxx.github.io/gamexuxapy/
-
+* Fluxograma:https://drive.google.com/file/d/1LwE2Rl7C9FoV58QL7Bb2YlMy7_Na7zWI/view?usp=sharing
 
 ## Deivid
 
