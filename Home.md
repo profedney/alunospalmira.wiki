@@ -35,7 +35,7 @@
 
 * Wiki Pyhton:https://github.com/anaju68/cadernopython.git
 
-*jogo renpy:https://anaju68.github.io/anajujogo/
+* jogo renpy:https://anaju68.github.io/anajujogo/
 
 * Fluxograma:https://drive.google.com/file/d/1c5mfb1u6ZXWbw4LxSbxOfTYOzH3xjy64/view?usp=sharing
 
