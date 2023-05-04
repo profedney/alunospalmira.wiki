@@ -19,7 +19,6 @@
 * Repositório GitHub:https://github.com/amandaanaju23
 * Wiki Pyhton:https://github.com/amandaanaju23/cadernopython/wiki/caderno
 * Jogo RENPY: https://amandaanaju23.github.io/amandapy/
-* fluxograma: https://drive.google.com/file/d/1Y_7_qMJGgzJw93p44Ayj-3kK-3cD39tk/view?usp=sharing
 
 
 ## Amanda T
@@ -139,10 +138,12 @@
 * Repositório GitHub:https://github.com/lopeslima?tab=repositories
 * Wiki Pyhton:https://github.com/lopeslima/caderno-da-melissa.wiki.git
 * Jogo Renpy:https://lopeslima.github.io/jogopy/
+
 ## Nicolas
 
 * Repositório GitHub: https://github.com/NICKAOO/cadernophynton
 * Wiki Pyhton: https://github.com/NICKAOO/cadernophynton/wiki
+* Primeiro Jogo:https://nickaoo.github.io/First-game/
 * link fluxoagrama: https://drive.google.com/file/d/1CPgapsp7d-2G14fm7Sc81izMt_dmWo6l/view?usp=sharing
 
 ## Otávio
