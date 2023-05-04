@@ -18,7 +18,7 @@
 
 * Repositório GitHub:https://github.com/amandaanaju23
 * Wiki Pyhton:https://github.com/amandaanaju23/cadernopython/wiki/caderno
-* Jogo RENPY: 
+* Jogo RENPY: https://amandaanaju23.github.io/jogorenpy/
 * fluxograma: https://drive.google.com/file/d/1Y_7_qMJGgzJw93p44Ayj-3kK-3cD39tk/view?usp=sharing
 
 
