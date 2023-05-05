@@ -14,6 +14,9 @@ Link: https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6
 
 ## Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
 
+## Grupo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
+* link docs:https://docs.google.com/document/d/1_Is20FuZaEwxmrwQGxMhnSMiT0n6ePqvwnPUY59ga34/edit?usp=sharing
+
 ## Abner
 
 *  GitHub renpy : https://jezrreloriginal.github.io/guerrademc/
