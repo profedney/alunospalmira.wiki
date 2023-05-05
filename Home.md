@@ -9,12 +9,14 @@
 
 * Lista de Wiki dos Alunos:
 
+## Grupo: Pedro Henrique, Julia Dias, Julia Lopes, Julia Gomes, João Vitor.
+* Roteiro Jogo: https://docs.google.com/document/d/1yfz2EdDnCJylqEl8ZzFRWDKeBq1Azan6ILLjF6hLq0o/edit?usp=sharing 
 
 ## Grupo: Amanda Grazieli, Ana Julia, Thiago R
 * link:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
 
 ## Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
-* Roteiro jogo: https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
+* Roteiro do Jogo: https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
 
 ## Grupo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
 * link docs:https://docs.google.com/document/d/1_Is20FuZaEwxmrwQGxMhnSMiT0n6ePqvwnPUY59ga34/edit?usp=sharing
