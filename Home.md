@@ -9,6 +9,11 @@
 
 * Lista de Wiki dos Alunos:
 
+
+Link: https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
+
+## Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
+
 ## Abner
 
 *  GitHub renpy : https://jezrreloriginal.github.io/guerrademc/
