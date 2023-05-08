@@ -14,6 +14,9 @@
 ## Grupo: Gabriel Henrique, Otávio Marques Domingos, Amanda Terezinha Mello de Souza, Gabrielly Silva do Nascimento E Wagner Willian
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
 
+* Kambam
+https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDAA/belos-ocultos
+
 
 ## Grupo: Pedro Henrique, Julia Dias, Julia Lopes, Julia Gomes, João Vitor.
 * Roteiro Jogo: https://docs.google.com/document/d/1yfz2EdDnCJylqEl8ZzFRWDKeBq1Azan6ILLjF6hLq0o/edit?usp=sharing 
