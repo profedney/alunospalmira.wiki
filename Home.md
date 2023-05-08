@@ -8,7 +8,7 @@
 * Fluxograma: https://drive.google.com/file/d/1ZRluNNVZvOYCYjjuc6jhgHSJEx92-86i/view?usp=sharing
 
 * Lista de Wiki dos Alunos:
-## Grupo: Deivid G. Minneli, Kauê Silva, Lucas M. Lacerda, Nicolas Assunção
+## Grupo: Deivid G. Minelli, Kauê Silva, Lucas M. Lacerda, Nicolas Assunção
 * Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
 
 ## Grupo: Gabriel Henrique, Otávio Marques Domingos, Amanda Terezinha Mello de Souza, Gabrielly Silva do Nascimento E Wagner Willian
