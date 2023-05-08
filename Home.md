@@ -9,7 +9,7 @@
 
 * Lista de Wiki dos Alunos:
 ## Grupo: Kauê Silva, Lucas M. Lacerda, Nicolas Assunção, Thiago Rodrigues
-* https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
+* Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
 
 ## Grupo: Gabriel Henrique, Otávio Marques Domingos, Amanda Terezinha Mello de Souza, Gabrielly Silva do Nascimento E Wagner Willian
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
