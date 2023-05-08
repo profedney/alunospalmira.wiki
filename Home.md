@@ -21,7 +21,7 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 ## Grupo: Pedro Henrique, Julia Dias, Julia Lopes, Julia Gomes, João Vitor.
 * Roteiro Jogo: https://docs.google.com/document/d/1yfz2EdDnCJylqEl8ZzFRWDKeBq1Azan6ILLjF6hLq0o/edit?usp=sharing 
 
-## Grupo: Amanda Grazieli, Ana Julia, Thiago R
+## Grupo: Amanda Grazieli, Ana Julia, Thiago R e Thaiany
 * Roteiro do jogo:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
 
 ## Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
