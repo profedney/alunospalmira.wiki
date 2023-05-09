@@ -9,7 +9,7 @@
 
 * Lista de Wiki dos Alunos:
 
-## Detetive: Deivid, Kauê, Lucas, Nicolas
+## Detetive: Abner, Deivid, Kauê, Lucas, Nicolas
 * Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
 
 ## Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
