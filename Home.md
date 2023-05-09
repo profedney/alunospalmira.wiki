@@ -8,7 +8,8 @@
 * Fluxograma: https://drive.google.com/file/d/1ZRluNNVZvOYCYjjuc6jhgHSJEx92-86i/view?usp=sharing
 
 * Lista de Wiki dos Alunos:
-## Grupo: Deivid G. Minelli, Kauê Silva, Lucas M. Lacerda, Nicolas Assunção
+
+## Detetive: Deivid, Kauê, Lucas, Nicolas
 * Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
 
 ## Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
