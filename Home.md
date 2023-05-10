@@ -81,6 +81,8 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 
 * Repositório GitHub: https://github.com/kung332?tab=repositories
 * Wiki Pyhton: https://github.com/kung332/caderno.nt.python/wiki/caderno-PYTHON
+* Fluxograma: https://drive.google.com/file/d/1-1uCf4MS8RL9rbHJwMTp2Qv6MqekZTEr/view?usp=sharing
+* link do JOGO REN´PY: 
 
 ## Gabriel R
 
