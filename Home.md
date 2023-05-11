@@ -33,6 +33,7 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 
 ## Grupo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
 * Roteiro do jogo:https://docs.google.com/document/d/1_Is20FuZaEwxmrwQGxMhnSMiT0n6ePqvwnPUY59ga34/edit?usp=sharing
+* kanbam:https://trello.com/invite/b/JvELiRPZ/ATTI4783b9c9a7f13e5591a7538030d30a7eDD2D30FE/kanban-pica-pau
 
 ## Abner
 
