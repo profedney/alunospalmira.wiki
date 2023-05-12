@@ -228,7 +228,6 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 * Wiki Pyhton:https:https://github.com/wagnerxciv/cadernopython/wiki
 * Link do jogo://wagnerxciv.github.io/jogo/
 * Link do fluxograma:https://drive.google.com/file/d/104ZJTxoAhmNatIwRa_zN8lh9kjacqRTW/view?usp=sharing
-* Link do dia das mães:https://wagnerxciv.github.io/pa_mamae/ 
 
 ### abner jezrrel
 * linkpowepoint: https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/ESOZ-v1wyN1IuMycYPb9JBgBdQERL4rfdU3lwaUY2QRMgQ?e=fO8Arg
