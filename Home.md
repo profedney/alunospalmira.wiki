@@ -35,7 +35,8 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 * Kambam : https://trello.com/b/xBfXzZuw/jogo-do-kauan-1-e-2-isa-gi
 * Slide : https://seducsp-my.sharepoint.com/:p:/g/personal/00001081755635sp_aluno_educacao_sp_gov_br/EdsHltxbgyNIk4ef50ivFXwBrlD2YjHSlaAV7GR7xxKVSQ?e=j2WYuz
 * Fluxograma :
-* Jogo : https://seducsp-my.sharepoint.com/:p:/g/personal/00001081755635sp_aluno_educacao_sp_gov_br/EdsHltxbgyNIk4ef50ivFXwBrlD2YjHSlaAV7GR7xxKVSQ?e=j2WYuz
+* Jogo : https://enthony17.github.io/MarkedMuder/
+* Arquivo do jogo : https://github.com/PortalSoap/paranoia
 
 ## 5 - Os azares de um corvo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
 * Roteiro do jogo:https://docs.google.com/document/d/1_Is20FuZaEwxmrwQGxMhnSMiT0n6ePqvwnPUY59ga34/edit?usp=sharing
