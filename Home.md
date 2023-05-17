@@ -17,6 +17,7 @@
 * SLIDE DO PROJETO : https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/EaCIflpVdihFgv1Q9VVK5V4BUaWoYeH3fBcqqR_sv3rnSQ?e=JckmI6&nav=eyJzSWQiOjMwNSwiY0lkIjoyNzQ3NzgzMDgxfQ
 ## 2 - Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
+*jogo no itch:https://gabi88.itch.io/belo-ocultos
 
 * Kambam
 https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDAA/belos-ocultos
