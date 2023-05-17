@@ -13,8 +13,7 @@
 * Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
 * Repositório dos Arquivos do Jogo: https://github.com/PortalSoap/paranoia
 * Distribuição Web do Jogo: https://portalsoap.github.io/paranoia-dist/index.html
-* Fluxograma de Projeto: https://drive.google.com/file/d/14IqmpjpHRQaHH-
-GME0lTFIMlzU8Ei5QQ/view?usp=share_link](https://drive.google.com/file/d/14IqmpjpHRQaHH-GME0lTFIMlzU8Ei5QQ/view?usp=share_link)
+* Fluxograma de Projeto: (https://drive.google.com/file/d/14IqmpjpHRQaHH-GME0lTFIMlzU8Ei5QQ/view?usp=share_link
 * SLIDE DO PROJETO : https://seducsp-my.sharepoint.com/:p:/g/personal/valdirv_professor_educacao_sp_gov_br/EaCIflpVdihFgv1Q9VVK5V4BUaWoYeH3fBcqqR_sv3rnSQ?e=JckmI6&nav=eyJzSWQiOjMwNSwiY0lkIjoyNzQ3NzgzMDgxfQ
 ## 2 - Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
