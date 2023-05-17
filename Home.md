@@ -9,8 +9,11 @@
 
 * Lista de Wiki dos Alunos:
 
-## Detetive: Abner, Deivid, Kauê, Lucas, Nicolas
+## Paranoia: Abner, Deivid, Kauê, Lucas, Nicolas
 * Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
+* Repositório dos Arquivos do Jogo: https://github.com/PortalSoap/paranoia
+* Distribuição Web do Jogo: https://portalsoap.github.io/paranoia-dist/index.html
+* Fluxograma de Projeto: https://drive.google.com/file/d/14IqmpjpHRQaHH-GME0lTFIMlzU8Ei5QQ/view?usp=share_link
 
 ## Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
