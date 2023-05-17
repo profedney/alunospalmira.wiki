@@ -29,6 +29,7 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 ## 3 - The Demons: Pedro, Julia Dias, Julia L, Gomona, Melissa, Katchau.
 * Roteiro Jogo: https://docs.google.com/document/d/1yfz2EdDnCJylqEl8ZzFRWDKeBq1Azan6ILLjF6hLq0o/edit?usp=sharing 
 * Slide do Projeto: https://www.canva.com/design/DAFjGS-jf9g/E7cKaw1STuPcks125W8QCg/edit?utm_content=DAFjGS-jf9g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+* Jogo: https://gomona157.itch.io/the-demons
 
 ## Grupo: Amanda Grazieli, Ana Julia, Thiago R e Thaiany
 * Roteiro do jogo:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
