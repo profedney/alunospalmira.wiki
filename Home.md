@@ -35,10 +35,13 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 * Roteiro do Jogo: https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
 * Kambam:https://trello.com/b/xBfXzZuw/jogo-do-kauan-1-e-2-isa-gi
 
-## 5 - Grupo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
+## 5 - Os azares de um corvo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
 * Roteiro do jogo:https://docs.google.com/document/d/1_Is20FuZaEwxmrwQGxMhnSMiT0n6ePqvwnPUY59ga34/edit?usp=sharing
 * kanbam:https://trello.com/invite/b/JvELiRPZ/ATTI4783b9c9a7f13e5591a7538030d30a7eDD2D30FE/kanban-pica-pau
-
+* link para baixar:https://gamesplay17.itch.io/pica-pau-os-azares-de-um-corvo
+* link para a web:https://gamesplay17.itch.io/pica-pau-os-azares-de-um-corvo
+* fluxogrma:https://app.diagrams.net/#G1zKW8fp-Ij9kks7YKXVgWZ0KkjMoQJBeJ
+* link slides:https://seducsp-my.sharepoint.com/:p:/g/personal/00001049088177sp_aluno_educacao_sp_gov_br/EYltxnyZufBCpPPfD7gt5PEBVMN9oeCScAc_cJN4Zj5C1w?e=jghEBR&nav=eyJzSWQiOjI4NCwiY0lkIjoxOTM4OTgyODd9
 ## Abner
 
 *  GitHub renpy : https://jezrreloriginal.github.io/guerrademc/
