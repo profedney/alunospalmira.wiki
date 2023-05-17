@@ -21,6 +21,13 @@
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
 *jogo no itch:https://gabi88.itch.io/belo-ocultos
 * apresentação: https://docs.google.com/presentation/d/1dLdYBdfLtqKZrNByCCkgCkNlzwdSzmoEawaUea5TNss/edit?usp=sharing
+* fluxograma
+> APRESENTAÇÃO: ()
+> EP1: ()
+> EP2: (https://drive.google.com/file/d/1uvIChqCnAqhdKpptad2nCTeUZ4Njqopb/view?usp=sharing)
+> EP4: ()
+> EP4: ()
+> DESFECHO: ()
 
 * Kambam
 https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDAA/belos-ocultos
