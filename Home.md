@@ -9,20 +9,20 @@
 
 * Lista de Wiki dos Alunos:
 
-## Paranoia: Abner, Deivid, Kauê, Lucas, Nicolas
+## 1 - Paranoia: Abner, Deivid, Kauê, Lucas, Nicolas
 * Roteiro do Jogo: https://docs.google.com/document/d/1VS8LQtOuDFGcCXs0D91h4b_KMYKwbSjXDKzkoXQNSvM/edit?usp=sharing
 * Repositório dos Arquivos do Jogo: https://github.com/PortalSoap/paranoia
 * Distribuição Web do Jogo: https://portalsoap.github.io/paranoia-dist/index.html
 * Fluxograma de Projeto: https://drive.google.com/file/d/14IqmpjpHRQaHH-GME0lTFIMlzU8Ei5QQ/view?usp=share_link
 
-## Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
+## 2 - Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
 
 * Kambam
 https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDAA/belos-ocultos
 
 
-## The Demons: Pedro, Julia Dias, Julia L, Gomona, Melissa, Katchau.
+## 3 - The Demons: Pedro, Julia Dias, Julia L, Gomona, Melissa, Katchau.
 * Roteiro Jogo: https://docs.google.com/document/d/1yfz2EdDnCJylqEl8ZzFRWDKeBq1Azan6ILLjF6hLq0o/edit?usp=sharing 
 
 ## Grupo: Amanda Grazieli, Ana Julia, Thiago R e Thaiany
@@ -30,11 +30,11 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 
 * Kambam:https://trello.com/b/MfsnOtUt/cinderela-game
 
-## Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
+## 4 - Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
 * Roteiro do Jogo: https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
 * Kambam:https://trello.com/b/xBfXzZuw/jogo-do-kauan-1-e-2-isa-gi
 
-## Grupo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
+## 5 - Grupo: Bruna Gonçalves, Gabriel Rodrigues, Raquel Honorato, Thiago Dantas
 * Roteiro do jogo:https://docs.google.com/document/d/1_Is20FuZaEwxmrwQGxMhnSMiT0n6ePqvwnPUY59ga34/edit?usp=sharing
 * kanbam:https://trello.com/invite/b/JvELiRPZ/ATTI4783b9c9a7f13e5591a7538030d30a7eDD2D30FE/kanban-pica-pau
 
