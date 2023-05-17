@@ -33,8 +33,9 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 
 ## Grupo: Amanda Grazieli, Ana Julia, Thiago R e Thaiany
 * Roteiro do jogo:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
-
 * Kambam:https://trello.com/b/MfsnOtUt/cinderela-game
+* slide:https://seducsp-my.sharepoint.com/:p:/g/personal/00001086784601sp_aluno_educacao_sp_gov_br/EYOiCNZi8BBHnnvI6RpSPzgBeeXjvQSUbVFYJr19GtdQ7w?e=fgR0Od
+* fluxograma:
 
 ## 4 - Grupo: Kauan Enthony Martins Silva, Giovanna Rodriguez, Isabelly LIma, Kauan Alexandre.
 * Roteiro do Jogo : https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
