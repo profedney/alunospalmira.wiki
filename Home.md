@@ -48,7 +48,7 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 * Roteiro do Jogo : https://docs.google.com/document/d/1ByLCTTdfO7jwUT3xicSJtZUZpsCdM8gxj6gIZ6f_P-M/edit?usp=sharing
 * Kambam : https://trello.com/b/xBfXzZuw/jogo-do-kauan-1-e-2-isa-gi
 * Slide : https://seducsp-my.sharepoint.com/:p:/g/personal/00001081755635sp_aluno_educacao_sp_gov_br/EdsHltxbgyNIk4ef50ivFXwBrlD2YjHSlaAV7GR7xxKVSQ?e=j2WYuz
-* Fluxograma :
+* Fluxograma :https://drive.google.com/file/d/1U9sqUr2jAh2Oqp6F0pI4LaUPE55gcuqU/view?usp=sharing
 * Jogo : https://enthony17.github.io/MarkedMuder/
 * Arquivo do jogo : https://github.com/PortalSoap/paranoia
 
