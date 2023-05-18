@@ -22,7 +22,7 @@
 *jogo no itch:https://gabi88.itch.io/belo-ocultos
 * apresentação: https://docs.google.com/presentation/d/1dLdYBdfLtqKZrNByCCkgCkNlzwdSzmoEawaUea5TNss/edit?usp=sharing
 * fluxograma
-> APRESENTAÇÃO: () <br/>
+> APRESENTAÇÃO: ( https://drive.google.com/file/d/1WksKRD9PRuCet12C8z0VONuUdXOxzBWX/view?usp=sharing ) <br/>
 > EP1: () <br/>
 > EP2: (https://drive.google.com/file/d/1uvIChqCnAqhdKpptad2nCTeUZ4Njqopb/view?usp=sharing) <br/>
 > EP4: () <br/>
