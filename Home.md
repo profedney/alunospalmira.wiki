@@ -231,7 +231,7 @@ https://trello.com/invite/b/f8yMD8l3/ATTI92655cd97cc61e6f59677800c717c8d8E55DFDA
 * Repositório GitHub:https://github.com/thaythay21?tab=repositories
 * Wiki Pyhton:https://github.com/thaythay21/cadernopython/wiki
 * jogo REMPY:https://thaythay21.github.io/jogo/
-*fluxograma:https://drive.google.com/file/d/1ZXweSlku2Ja6_kDm7Sb5k8P2xmEJbZTa/view?usp=sharing
+* fluxograma:https://drive.google.com/file/d/1ZXweSlku2Ja6_kDm7Sb5k8P2xmEJbZTa/view?usp=sharing
 
 ## Thiago D
 
