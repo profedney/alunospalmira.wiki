@@ -24,8 +24,8 @@
 * fluxograma
 > APRESENTAÇÃO: ( https://drive.google.com/file/d/1WksKRD9PRuCet12C8z0VONuUdXOxzBWX/view?usp=sharing ) <br/>
 > EP1: () <br/>
-> EP2: (https://drive.google.com/file/d/1uvIChqCnAqhdKpptad2nCTeUZ4Njqopb/view?usp=sharing) <br/>
-> EP3: () <br/>
+> EP2: ( https://drive.google.com/file/d/1uvIChqCnAqhdKpptad2nCTeUZ4Njqopb/view?usp=sharing ) <br/>
+> EP3: ( https://drive.google.com/file/d/1VWchOoGuuosC3HKXJ69A3TiCp6BL1iU8/view?usp=share_link ) <br/>
 > EP4: () <br/>
 > DESFECHO: ( https://drive.google.com/file/d/1TrHXsI2et_Dj3sxzUPrtMTaG9RxawVTe/view?usp=sharing ) <br/>
 
