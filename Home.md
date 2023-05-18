@@ -19,7 +19,7 @@
 
 ## 2 - Belos Ocultos: Gabriel H, Otávio, Amanda T, Gaby, Wagner
 * Roteiro do jogo: https://docs.google.com/document/d/1989GJ41oTCB21Qws9Uq_CA1LJdrhElndyh_ViTWHrgA/edit?usp=sharing
-*jogo no itch:https://gabi88.itch.io/belo-ocultos
+*jogo no itch:https://kung332.github.io/peloamordedeus/
 * apresentação: https://docs.google.com/presentation/d/1dLdYBdfLtqKZrNByCCkgCkNlzwdSzmoEawaUea5TNss/edit?usp=sharing
 * fluxograma
 > APRESENTAÇÃO: ( https://drive.google.com/file/d/1WksKRD9PRuCet12C8z0VONuUdXOxzBWX/view?usp=sharing ) <br/>
