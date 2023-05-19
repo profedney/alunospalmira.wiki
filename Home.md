@@ -57,7 +57,6 @@
 
 * Ativ 1: https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
 
-
 * Julia de Sousa Gomes
 
 * Ativ 1: 
