@@ -6,15 +6,45 @@
 ## Atividades Desenvolvimento Mobile
 
 * Abner Jezrrel Lopes dos Santos
+
+* Ativ 1: 
+
 * Amanda Grazieli da Silva
+
+* Ativ 1: 
+
 * Amanda Terezinha Melo de Sousa
+
+* Ativ 1: 
+
 * Ana Alice de Melo Moura
+
+* Ativ 1: 
+
 * Ana Julia Lopes Daboin
+
+* Ativ 1: 
+
 * Bruna Gonçalves da Cruz
+
+* Ativ 1: 
+
 * Deivid Gomes Minelli
+
+* Ativ 1: 
+
 * Gabriel Henrique de Sena Silva
+
+* Ativ 1: 
+
 * Gabriel Rodrigues dos Santos
+
+* Ativ 1: 
+
 * Gabrielly Silva do Nascimento
+
+* Ativ 1: 
+
 * Giovanna Maria Carvalho Rodrigues
 * Isabelly lima Rabelo
 * João Vitor de Cerqueira
