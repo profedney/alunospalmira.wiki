@@ -38,7 +38,7 @@
 
 * Gabriel Rodrigues dos Santos
 
-* Ativ 1: [https://docs.google.com/document/d/1PMpJJ1xycfH1-IH5J1MkcsIAusoDhy75LuFlwAYjlzo/edit?usp=sharing]
+* Ativ 1: https://docs.google.com/document/d/1PMpJJ1xycfH1-IH5J1MkcsIAusoDhy75LuFlwAYjlzo/edit?usp=sharing
 
 * Gabrielly Silva do Nascimento
 
