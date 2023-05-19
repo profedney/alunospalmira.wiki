@@ -91,14 +91,18 @@
 
 * Ativ 1: 
 
-
 * Nicolas Assunção Moreira
 
 * Ativ 1: 
 
-
 * Otávio Marques Domingos
+
+* Ativ 1:
+
 * Pedro Henrique Bernardes Silva
+
+* Ativ 1: https://docs.google.com/document/d/194fGcFRGSZ1P4AkZm0so-uEAtDzkV1B9NVigVk-B74E/edit?usp=sharing
+
 * Raquel Horonato Santana
 
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
