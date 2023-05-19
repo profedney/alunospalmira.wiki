@@ -61,10 +61,9 @@
 
 * Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit#
 
-
 * Julia Dias Brunetti
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing
 
 * Julia Lopes da Silva
 
