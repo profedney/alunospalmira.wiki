@@ -80,7 +80,7 @@
 
 * Kaue da Silva Ferreira
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
 
 * Lucas Moreno Lacerda
 
