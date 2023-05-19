@@ -17,9 +17,6 @@
 
 * Ativ 1: 
 
-* Ana Alice de Melo Moura
-
-* Ativ 1: 
 
 * Ana Julia Lopes Daboin
 
