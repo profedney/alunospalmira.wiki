@@ -91,6 +91,12 @@
 
 * Nicolas Assunção Moreira
 
+capa: https://docs.google.com/document/d/1ZZJhiT1ZUfSn7wnu9SOKFztuwYPmUATZcyngb5Suglc/edit
+
+folha de rosto: https://docs.google.com/document/d/1rl2rXzOWTHLrAXRvgrNebp5O10z4Zk80HJ2ONKWEaTI/edit
+
+O que é JVM: https://docs.google.com/document/d/1sgH6Asl3E3MRRFPdlMGB_u7B9sV3xVW_iOL8CBfMB4w/edit
+
 * Ativ 1: 
 
 * Otávio Marques Domingos
