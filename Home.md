@@ -87,7 +87,7 @@
 
 * Melissa de Campos Lima
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/1bz6LTlY_leqxKc9WzHDgnQSH4Kpb7IraYADRWZ8quCg/edit?usp=sharing
 
 * Nicolas Assunção Moreira
 
