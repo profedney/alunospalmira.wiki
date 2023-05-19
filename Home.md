@@ -3,7 +3,7 @@
 ## Prof. Edney
 
 * Repositório GitHub: https://github.com/profedney
-Atividades Desenvolvimento Mobile
+## Atividades Desenvolvimento Mobile
 
 * Abner Jezrrel Lopes dos Santos
 * Amanda Grazieli da Silva
