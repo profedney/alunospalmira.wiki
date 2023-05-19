@@ -27,7 +27,7 @@
 
 * Bruna Gonçalves da Cruz
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/1fwfQSN8_A77mwilUvfywsPXH6sxkdjkQDZev5f0RtzA/edit?usp=sharing
 
 * Deivid Gomes Minelli
 
