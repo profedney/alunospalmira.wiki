@@ -46,17 +46,57 @@
 * Ativ 1: 
 
 * Giovanna Maria Carvalho Rodrigues
+
+* Ativ 1: 
+
 * Isabelly lima Rabelo
+
+* Ativ 1: 
+
 * João Vitor de Cerqueira
+
+* Ativ 1: 
+
+
 * Julia de Sousa Gomes
+
+* Ativ 1: 
+
+
 * Julia Dias Brunetti
+
+* Ativ 1: 
+
 * Julia Lopes da Silva
+
+* Ativ 1: 
+
 * Kauan Alexandre Ferreira dos Santos
+
+* Ativ 1: 
+
 * Kauan Enthony Martins Silva
+
+* Ativ 1: 
+
 * Kaue da Silva Ferreira
+
+* Ativ 1: 
+
 * Lucas Moreno Lacerda
+
+* Ativ 1: 
+
 * Melissa de Campos Lima
+
+* Ativ 1: 
+
+
 * Nicolas Assunção Moreira
+
+* Ativ 1: 
+
+
 * Otávio Marques Domingos
 * Pedro Henrique Bernardes Silva
 * Raquel Horonato Santana
