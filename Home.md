@@ -43,7 +43,7 @@
 
 * Gabrielly Silva do Nascimento
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/1E4uGmkx4qUsqUVTn-DJuAJrh8e6qZIya4xVaRrwc4Jo/edit?usp=sharing
 
 * Giovanna Maria Carvalho Rodrigues
 
