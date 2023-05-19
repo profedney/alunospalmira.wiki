@@ -91,7 +91,7 @@
 
 * Nicolas Assunção Moreira
 
-* Ativ 1: https://docs.google.com/document/d/1ZZJhiT1ZUfSn7wnu9SOKFztuwYPmUATZcyngb5Suglc/edit
+* Ativ 1: https://docs.google.com/document/d/1rl2rXzOWTHLrAXRvgrNebp5O10z4Zk80HJ2ONKWEaTI/edit?usp=sharing
 
 * Otávio Marques Domingos
 
