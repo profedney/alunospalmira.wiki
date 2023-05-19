@@ -30,7 +30,7 @@
 
 * Deivid Gomes Minelli
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/1vprD7mMq7j01NIpn30uHtLolnjj-KL5pe5fLL-uQ-ao/edit?usp=sharing
 
 * Gabriel Henrique de Sena Silva
 
