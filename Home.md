@@ -47,7 +47,7 @@
 
 * Giovanna Maria Carvalho Rodrigues
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/116C4XimYtXNQGGVKPpScz8DrpeNlRBwbSVlhsomp1F0/edit?usp=sharing
 
 * Isabelly lima Rabelo
 
