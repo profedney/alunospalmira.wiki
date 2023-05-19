@@ -104,7 +104,7 @@
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
 
 * Rayssa Francisca Sousa Santos
-* Thaiany de Sousa Furlan * https://docs.google.com/document/d/1G1YABkXRDRhD4y2h2AahAoz6WiKywXNLin4bwsrEp8U/edit?usp=sharing
+* Thaiany de Souza Furlan * https://docs.google.com/document/d/1G1YABkXRDRhD4y2h2AahAoz6WiKywXNLin4bwsrEp8U/edit?usp=sharing
 * Thiago Dantas Rodrigues da Silva
 * Thiago Rodrigues de Chagas
 * Wagner Willian Santos
