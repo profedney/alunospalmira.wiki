@@ -58,7 +58,7 @@
 
 * Julia de Sousa Gomes
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit#
 
 
 * Julia Dias Brunetti
