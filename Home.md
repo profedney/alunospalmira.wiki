@@ -8,7 +8,6 @@
 * Abner Jezrrel Lopes dos Santos
 
 * Ativ 1: https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
-
 * Amanda Grazieli da Silva
 
 * Ativ 1: 
