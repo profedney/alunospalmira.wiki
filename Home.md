@@ -31,7 +31,7 @@
 
 ### Bruna
 
-* Ativ 1: https://docs.google.com/document/d/1fwfQSN8_A77mwilUvfywsPXH6sxkdjkQDZev5f0RtzA/edit?usp=sharing
+* Ativ 1: https://docs.google.com/document/d/1R0emWtIAXj21RAKwM1PA1ULHr7PgXOBFJW-h_zH7_hg/edit?usp=sharing
 
 
 ### Deivid
