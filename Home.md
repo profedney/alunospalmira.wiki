@@ -78,16 +78,13 @@ CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 
 * Ativ 1: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing
 
-
 ### J Lopes
 
 * Ativ 1: https://docs.google.com/document/d/1nBti55mjpyPSpd_FSjBCYYPKCM5oS9ddr87kgIOuilE/edit?usp=sharing
 
-
 ### Kauan A
 
 * Ativ 1: 
-
 
 ### Kauan E
 
