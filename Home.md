@@ -136,7 +136,7 @@
 
 ### Thiago D
 
-* Ativ 1: https://docs.google.com/document/d/17Ty9grURssGgpHJ5mV_BbVBh2viz_g8f6mmVLPeeECk/edit?usp=sharing
+* Ativ 1: https://docs.google.com/document/d/1vxZg0H_vcZMMyeGJpjKDVx-8JHw18GfrheXdLpaoTmo/edit?usp=sharing
 
 ### Thiago R
 
