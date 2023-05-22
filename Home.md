@@ -90,7 +90,7 @@
 * Ativ 1: https://docs.google.com/document/d/12VHKE0INnI0NFD5ctWF_pf75GseBpJzZmrAGag2JFrg/edit?usp=sharing
 
 
-### Kaue da Silva Ferreira
+### Kaue
 
 * Ativ 1: https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
 
