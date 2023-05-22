@@ -96,7 +96,7 @@
 
 ### Lucas
 
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
 
 
 ### Melissa
