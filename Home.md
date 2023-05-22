@@ -15,8 +15,7 @@
 
 ### Amanda G
 
-* Ativ 1: https://docs.google.com/document/d/1xFshMnpLXe9f9-JCGnNgeEgaZtvHMn1kPLuEU1LkqnI/edit?usp=sharing
-
+* Ativ 1: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
 
 ### Amanda T
 * Caderno java:https://github.com/amanda2363/yea/wiki
