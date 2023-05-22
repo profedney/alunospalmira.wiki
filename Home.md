@@ -18,7 +18,7 @@
 
 
 ### Amanda T
-*Caderno java:https://github.com/amanda2363/yea/wiki
+* Caderno java:https://github.com/amanda2363/yea/wiki
 
 * Ativ 1: 
 
