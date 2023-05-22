@@ -15,44 +15,53 @@
 
 * Ativ 1: https://docs.google.com/document/d/1xFshMnpLXe9f9-JCGnNgeEgaZtvHMn1kPLuEU1LkqnI/edit?usp=sharing
 
-* Amanda Terezinha Melo de Sousa
+
+### Amanda Terezinha Melo de Sousa
 
 * Ativ 1: 
 
 
-* Ana Julia Lopes Daboin
+### Ana Julia Lopes Daboin
 
 * Ativ 1: https://docs.google.com/document/d/15x1lukTlKPy_rb2_bfjPZtcWhB6t4Xz3TyAsst5KEqk/edit?usp=sharing
 
-* Bruna Gonçalves da Cruz
+
+### Bruna Gonçalves da Cruz
 
 * Ativ 1: https://docs.google.com/document/d/1fwfQSN8_A77mwilUvfywsPXH6sxkdjkQDZev5f0RtzA/edit?usp=sharing
 
-* Deivid Gomes Minelli
+
+### Deivid Gomes Minelli
 
 * Ativ 1: https://docs.google.com/document/d/1vprD7mMq7j01NIpn30uHtLolnjj-KL5pe5fLL-uQ-ao/edit?usp=sharing
 
-* Gabriel Henrique de Sena Silva
+
+### Gabriel Henrique de Sena Silva
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
 
-* Gabriel Rodrigues dos Santos
+
+### Gabriel Rodrigues dos Santos
 
 * Ativ 1: https://docs.google.com/document/d/1PMpJJ1xycfH1-IH5J1MkcsIAusoDhy75LuFlwAYjlzo/edit?usp=sharing
 
-* Gabrielly Silva do Nascimento
+
+### Gabrielly Silva do Nascimento
 
 * Ativ 1: https://docs.google.com/document/d/1E4uGmkx4qUsqUVTn-DJuAJrh8e6qZIya4xVaRrwc4Jo/edit?usp=sharing
 
-* Giovanna Maria Carvalho Rodrigues
+
+### Giovanna Maria Carvalho Rodrigues
 
 * Ativ 1: https://docs.google.com/document/d/116C4XimYtXNQGGVKPpScz8DrpeNlRBwbSVlhsomp1F0/edit?usp=sharing
 
-* Isabelly lima Rabelo
+
+### Isabelly lima Rabelo
 
 * Ativ 1: https://docs.google.com/document/d/1_DLodXOl8DiYu1VKDOLiZHD70FDB60rL-_HhIbyzrEQ/edit?usp=sharing
 
-* João Vitor de Cerqueira
+
+### João Vitor de Cerqueira
 
 * Ativ 1: https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
 
