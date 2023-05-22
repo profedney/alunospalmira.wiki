@@ -139,6 +139,7 @@
 ### Thiago D
 
 * Ativ 1: https://docs.google.com/document/d/1vxZg0H_vcZMMyeGJpjKDVx-8JHw18GfrheXdLpaoTmo/edit?usp=sharing
+* CadernoJava: https://github.com/thiiagodantas/CadernoJava/wiki/_new
 
 ### Thiago R
 
