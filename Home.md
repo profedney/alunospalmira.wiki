@@ -26,7 +26,6 @@
 ### Ana
 
 * Ativ 1: https://docs.google.com/document/d/15x1lukTlKPy_rb2_bfjPZtcWhB6t4Xz3TyAsst5KEqk/edit?usp=sharing
-* Caderno JAVA:https://github.com/anaju68/cadernoJava.wiki.git
 
 
 ### Bruna
@@ -93,7 +92,7 @@
 * Ativ 1:https://docs.google.com/document/d/1uefpeQsw8hCV7dv1suyjAgxoEIceeZls9VX0Dd5NWDs/edit?usp=sharing
 
 ### Kaue
-
+* caderno java:https://github.com/K44aue/anata-oes-java
 * Ativ 1: https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
 
 
