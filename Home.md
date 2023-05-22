@@ -120,7 +120,7 @@ CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 
 ### Pedro
 
-* Ativ 1: https://docs.google.com/document/d/194fGcFRGSZ1P4AkZm0so-uEAtDzkV1B9NVigVk-B74E/edit?usp=sharing
+* Ativ 1: https://docs.google.com/document/d/1NjCMIOaNPdRDuZP4P642z0z3pdUdvkQLxv-PT-2ipUs/edit?usp=sharing
 
 
 ### Raquel
