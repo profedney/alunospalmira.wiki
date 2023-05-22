@@ -6,10 +6,12 @@
 * modelo ABNT: https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit?usp=sharing
 ## Atividades Desenvolvimento Mobile
 
-* Abner Jezrrel Lopes dos Santos
+### Abner Jezrrel Lopes dos Santos
 
 * Ativ 1: https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
-* Amanda Grazieli da Silva
+
+
+### Amanda Grazieli da Silva
 
 * Ativ 1: https://docs.google.com/document/d/1xFshMnpLXe9f9-JCGnNgeEgaZtvHMn1kPLuEU1LkqnI/edit?usp=sharing
 
