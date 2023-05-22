@@ -71,7 +71,7 @@
 ### J Gomes
 
 * Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
-
+CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 
 ### J Brunetti
 
