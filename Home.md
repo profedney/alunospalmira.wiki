@@ -87,8 +87,7 @@
 
 ### Kauan E
 
-* Ativ 1: https://docs.google.com/document/d/12VHKE0INnI0NFD5ctWF_pf75GseBpJzZmrAGag2JFrg/edit?usp=sharing
-
+* Ativ 1:
 
 ### Kaue
 
