@@ -105,7 +105,7 @@
 ### Melissa
 
 * Ativ 1: https://docs.google.com/document/d/1bz6LTlY_leqxKc9WzHDgnQSH4Kpb7IraYADRWZ8quCg/edit?usp=sharing
-
+* Caderno Java: https://github.com/lopeslima/cadernojava/wiki
 
 ### Nicolas
 
