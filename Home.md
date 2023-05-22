@@ -143,6 +143,6 @@
 
 * Ativ 1:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
 
-### Wagner Willian Santos
+### Wagner
 
 * Ativ 1:https://docs.google.com/document/d/1NnGt6lduOWPDRz7iEwi3qGE-yV4P6MSHidrMFkvWGws/edit?usp=sharing
