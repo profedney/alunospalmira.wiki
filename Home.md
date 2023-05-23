@@ -116,7 +116,7 @@
 
 * Ativ 1: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
 * Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
-* Aplicativo MIT App Inventor 2: https://github.com/PortalSoap/mit-ai2-app
+* Aplicativo MIT App Inventor 2: https://github.com/PortalSoap/mit-ai2-app-dis
 
 ### Melissa
 
