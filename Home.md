@@ -98,7 +98,7 @@ CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 ### Lucas
 
 * Ativ 1: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
-
+* Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
 
 ### Melissa
 
