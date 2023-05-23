@@ -17,10 +17,10 @@
 
 * Ativ 1: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
 * Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
+
 ### Amanda T
 * Caderno java:https://github.com/amanda2363/yea/wiki
-
-* Ativ 1: 
+* Ativ 1: https://docs.google.com/document/d/18QU86CJ0mB8QiSY1xUO-7CuvpQ56W2d1r7tyZNIA4nc/edit#heading=h.cjwp2n26pqqo
 
 
 ### Ana
