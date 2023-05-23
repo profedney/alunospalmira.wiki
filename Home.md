@@ -74,6 +74,8 @@
 * Ativ 1: https://docs.google.com/document/d/1_DLodXOl8DiYu1VKDOLiZHD70FDB60rL-_HhIbyzrEQ/edit?usp=sharing
 
 * Caderno Java: https://github.com/Rabelaqbv/Caderno-Java/wiki
+
+* Mit app inventor hello : https://github.com/Rabelaqbv/JOGOMOBILE
 ### João
 
 * Ativ 1: https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
