@@ -37,7 +37,7 @@
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1vprD7mMq7j01NIpn30uHtLolnjj-KL5pe5fLL-uQ-ao/edit?usp=sharing
-* Cderno Java: https://github.com/Rabelaqbv/Caderno-Java/wiki
+* Caderno Java: https://github.com/Rabelaqbv/Caderno-Java/wiki
 
 
 ### Gabriel H
