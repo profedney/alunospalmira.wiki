@@ -85,6 +85,7 @@ CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 ### J Brunetti
 
 * Ativ 1: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing
+* mit app interverto hello: https://github.com/Nego-05/brunettimiau
 
 ### J Lopes
 
@@ -130,6 +131,7 @@ CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 ### Pedro
 
 * Ativ 1: https://docs.google.com/document/d/1NjCMIOaNPdRDuZP4P642z0z3pdUdvkQLxv-PT-2ipUs/edit?usp=sharing
+* mit app interverto hello: https://github.com/Nego-05/brunettimiau
 
 
 ### Raquel
