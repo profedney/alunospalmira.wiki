@@ -138,6 +138,7 @@ CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
 * caderno java:https://github.com/kekeldaquebrada/cadernojava/wiki/_new
+* jogo mit:https://github.com/kekeldaquebrada/appandroid
 
 ### Rayssa
 
