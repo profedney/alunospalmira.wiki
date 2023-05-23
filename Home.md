@@ -37,7 +37,6 @@
 
 * Ativ 1: https://docs.google.com/document/d/1R0emWtIAXj21RAKwM1PA1ULHr7PgXOBFJW-h_zH7_hg/edit?usp=sharing
 * Caderno java:https://github.com/xxBrunisxx/CadernoJAVA/wiki/_new
-* jogo mobile: https://github.com/xxBrunisxx/jogomobile
 
 
 ### Deivid
@@ -81,7 +80,7 @@
 ### J Gomes
 
 * Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
-CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
+* CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 * mit app interverto hello :https://github.com/gomona157/gomes.miaw
 ### J Brunetti
 
