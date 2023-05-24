@@ -77,7 +77,7 @@
 * Ativ 1: https://docs.google.com/document/d/116C4XimYtXNQGGVKPpScz8DrpeNlRBwbSVlhsomp1F0/edit?usp=sharing
 * Caderno Java : https://github.com/Gigiboia/Caderno-Java/wiki
 *  mit app inverto hello:https://github.com/Gigiboia/Caderno-Java/blob/main/gi.apk
-* atividade 4 : https://github.com/Gigiboia/Caderno-Java
+* atividade 4 :https://github.com/Gigiboia/Caderno-Java
 
 ### Isabelly
 
