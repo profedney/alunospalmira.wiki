@@ -90,7 +90,7 @@
 
 * Mit app inventor hello : https://github.com/Rabelaqbv/JOGOMOBILE
 
-* Ativ4:https://github.com/Rabelaqbv/Caderno-Java
+* Ativ4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
 
 ### João
 
