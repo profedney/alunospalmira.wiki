@@ -138,6 +138,7 @@
 ### Pedro
 
 * Ativ 1: https://docs.google.com/document/d/1NjCMIOaNPdRDuZP4P642z0z3pdUdvkQLxv-PT-2ipUs/edit?usp=sharing
+* Caderno Java: https://github.com/Nego-05/Caderno_Java/wiki
 * mit app interverto hello: https://github.com/Nego-05/brunettimiau
 
 
