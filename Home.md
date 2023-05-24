@@ -70,7 +70,6 @@
 * Ativ 1: https://docs.google.com/document/d/1E4uGmkx4qUsqUVTn-DJuAJrh8e6qZIya4xVaRrwc4Jo/edit?usp=sharing
 * Caderno Java: https://github.com/blackwindow0000/cadernojava/wiki
 * mit app interverto hello :https://github.com/blackwindow0000/appandroid
-* Ativ 4: https://github.com/blackwindow0000/cadernojava
 
 
 ### Giovanna
@@ -172,7 +171,7 @@
 
 * Ativ 1: https://docs.google.com/document/d/1G1YABkXRDRhD4y2h2AahAoz6WiKywXNLin4bwsrEp8U/edit?usp=sharing
 * caderno java:https://github.com/thaythay21/cadernojava.wiki.git
-* jogo mit: http://ai2.appinventor.mit.edu/#5496331668684800
+* jogo mit: https://github.com/thaythay21/cadernojava
 * atv 4: https://github.com/thaythay21/cadernojava
 
 ### Thiago D
