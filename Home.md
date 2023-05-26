@@ -182,7 +182,7 @@
 * CadernoJava: https://github.com/thiiagodantas/CadernoJava/wiki/_new
 * App: https://github.com/thiiagodantas/appandroid
 * jogo bolinha: https://github.com/thiiagodantas/CadernoJava
-* Ativ 5: https://github.com/thiiagodantas/CadernoJava/wiki
+* Ativ 5: https://github.com/thiiagodantas/CadernoJava
 ### Thiago R
 
 * Ativ 1:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
