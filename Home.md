@@ -126,6 +126,10 @@
 ### Kauan A
 
 * Ativ 1: 
+* caderno java : https://github.com/Gigiboia/Caderno-Java
+* gatinho : https://github.com/KAUAN7CR7/cadernojava/blob/main/HelloPurr.apk
+* bolinha : https://github.com/KAUAN7CR7/cadernojava/blob/main/DigitalDoodle.apk
+* desenho : https://github.com/KAUAN7CR7/cadernojava/blob/main/BallBounce.apk
 
 ### Kauan E
 
