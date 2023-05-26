@@ -59,9 +59,10 @@
 ### Gabriel H
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
-* CADERNO JAVA: https://github.com/kung332/cad-java/wiki/CAD-JAVA
-* jogo gatito-mia: https://github.com/kung332/gatitomia
-* jogo da bolinha: https://github.com/kung332/cad-java
+* Ativ 2: CADERNO JAVA: https://github.com/kung332/cad-java/wiki/CAD-JAVA
+* Ativ 3: jogo gatito-mia: https://github.com/kung332/gatitomia
+* Ativ 4: jogo da bolinha: https://github.com/kung332/cad-java
+* Ativ 5: 
 
 ### Gabriel R
 
