@@ -111,7 +111,7 @@
 * Ativ 1 - JVM: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing 
 * Ativ 2 - Caderno Java: 
 * Ativ 3 - MITAPP Hello: https://github.com/Nego-05/brunettimiau
-* Ativ 4 - MITAPP Ball:
+* Ativ 4 - MITAPP Ball: https://github.com/Nego-05/Caderno_Java
 * Ativ 5 - MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
 
 
