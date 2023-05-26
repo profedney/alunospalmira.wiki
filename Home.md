@@ -92,14 +92,11 @@
 * Ativ4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
 
 ### João
-
-* Ativ 1: https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
-
-* Caderno Java:https://github.com/CATATAU06/JAVA.git
-
-* mit app inverto hello:https://github.com/CATATAU06/JAVA
-
-* Ativ 4:https://github.com/CATATAU06/JAVA/blob/main/main%20(1).kt
+Atv 1 - JVM:
+Atv 2 - Caderno Java: 
+Atv 3 - MITAPP Heloo:
+Atv 4 - MITAPP Ball:
+Atv 5 -
 
 ### J Gomes
 
