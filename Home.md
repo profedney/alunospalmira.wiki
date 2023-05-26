@@ -141,7 +141,7 @@
 ### Kaue
 * caderno java:https://github.com/K44aue/anata-oes-java
 * Ativ 1: https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
-* app :https://github.com/K44aue/miai22-app
+* MITAPP :https://github.com/K44aue/miai22-app
 
 ### Lucas
 
