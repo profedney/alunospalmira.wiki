@@ -112,7 +112,7 @@
 * Ativ 2 - Caderno Java: 
 * Ativ 3 - MITAPP Hello: https://github.com/Nego-05/brunettimiau
 * Ativ 4 - MITAPP Ball:
-* Ativ 5 - 
+* Ativ 5 - MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
 
 
 ### J Lopes
@@ -165,6 +165,7 @@
 * Ativ 2: Caderno Java: https://github.com/Nego-05/Caderno_Java/wiki
 * Ativ 3: MITAPP Hello: https://github.com/Nego-05/brunettimiau
 * Ativ 4: MITAPP Ball: https://github.com/Nego-05/Caderno_Java
+* Ativ 5: MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
 
 ### Raquel
 
