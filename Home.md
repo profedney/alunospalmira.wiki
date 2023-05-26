@@ -94,8 +94,11 @@
 * Ativ: https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/BallBounce.apk
 ### João
 Atv 1 - JVM:
-Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git 
+
+Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git
+ 
 Atv 3 - MITAPP Heloo:
+
 Atv 4 - MITAPP Ball:
 Atv 5 -
 
