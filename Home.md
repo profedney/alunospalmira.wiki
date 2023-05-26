@@ -148,9 +148,9 @@ Atv 5 -
 ### Melissa
 
 * Ativ 1: https://docs.google.com/document/d/1bz6LTlY_leqxKc9WzHDgnQSH4Kpb7IraYADRWZ8quCg/edit?usp=sharing
-* Caderno Java: https://github.com/lopeslima/cadernojava/wiki
-* mit app inverto hello:https://github.com/lopeslima/gatinho/tree/main
-* Atividade 5: https://github.com/lopeslima/melissona
+* Ativ 2: Caderno Java- https://github.com/lopeslima/cadernojava/wiki
+* Ativ 3: mit app inverto hello-https://github.com/lopeslima/gatinho/tree/main
+* Ativ 5: https://github.com/lopeslima/melissona
 
 ### Nicolas
 
