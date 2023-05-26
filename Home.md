@@ -147,7 +147,11 @@
 
 * Ativ 1: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
 * Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
-* Aplicativo MIT App Inventor 2: https://github.com/PortalSoap/mit-ai2-app-dis
+* Primeiro Aplicativo: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
+* Tipos de Dados Java: https://replit.com/@PortalSoap/java-data-types?v=1
+* Ball Bouncer: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
+* Tipos de Dados Kotlin: https://replit.com/@PortalSoap/hello-kotlin?v=1
+* Doodle App: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
 
 ### Melissa
 
