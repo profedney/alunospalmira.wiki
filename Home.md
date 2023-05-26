@@ -102,15 +102,21 @@
 * mit app inverto hello:
 
 * Ativ 4:https://github.com/CATATAU06/JAVA/blob/main/main%20(1).kt
+
 ### J Gomes
 
 * Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
 * CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 * mit app interverto hello :https://github.com/gomona157/gomes.miaw
+
 ### J Brunetti
 
-* Ativ 1: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing
-* mit app interverto hello: https://github.com/Nego-05/brunettimiau
+* Ativ 1: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing 
+* Ativ 2 - Caderno Java: 
+* Ativ 3 - MITAPP Hello: https://github.com/Nego-05/brunettimiau
+* Ativ 4 - MITAPP Ball:
+* Ativ 5 - 
+
 
 ### J Lopes
 
