@@ -96,6 +96,7 @@
 ### João
 
 * Ativ 1: https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
+*mit app inverto hello:
 * Ativ 4:https://github.com/CATATAU06/JAVA/blob/main/main%20(1).kt
 ### J Gomes
 
