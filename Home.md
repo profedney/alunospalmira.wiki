@@ -23,9 +23,9 @@
 
 ### Amanda G
 
-* Ativ 1: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
-* Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
-* mit app inverto hello:https://github.com/amandaanaju23/appandroid
+* ativ 1: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
+* ativ 2:Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
+* ativ 3: mit app inverto hello:https://github.com/amandaanaju23/appandroid
 * ativ 4:https://github.com/amandaanaju23/cadernoJava/blob/main/BallBounce.apk
 * ativ 5: https://github.com/amandaanaju23/cadernoJava/blob/main/DigitalDoodle.apk
 
