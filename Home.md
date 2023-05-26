@@ -94,11 +94,11 @@
 * Ativ4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
 * Ativ: https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/BallBounce.apk
 ### João
-Atv 1 - JVM:https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
-Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git
- Atv 3 - MITAPP Heloo:https://github.com/CATATAU06/JAVA/blob/main/main%20(1).kt
-Atv 4 - MITAPP Ball:https://github.com/CATATAU06/JAVA/blob/main/BallBounce.apk
-Atv 5 -
+*Atv 1 - JVM:https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
+*Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git
+*Atv 3 - MITAPP Heloo:https://github.com/CATATAU06/JAVA/blob/main/main%20(1).kt
+*Atv 4 - MITAPP Ball:https://github.com/CATATAU06/JAVA/blob/main/BallBounce.apk
+*Atv 5 -
 
 ### J Gomes
 
