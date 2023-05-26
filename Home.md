@@ -83,14 +83,9 @@
 
 ### Isabelly
 
-* atividade 4 : https://github.com/Gigiboia/Caderno-Java
-
 * Ativ 1: https://docs.google.com/document/d/1_DLodXOl8DiYu1VKDOLiZHD70FDB60rL-_HhIbyzrEQ/edit?usp=sharing
-
 * Caderno Java: https://github.com/Rabelaqbv/Caderno-Java/wiki
-
 * Mit app inventor hello : https://github.com/Rabelaqbv/JOGOMOBILE
-
 * Ativ4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
 
 ### João
