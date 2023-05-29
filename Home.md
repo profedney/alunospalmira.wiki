@@ -9,7 +9,7 @@
 * Atv 2 - Caderno Java: https://github.com/profedney/cadernojava/wiki
 * Atv 3 - MITAPP Heloo:https://github.com/profedney/appandroid
 * Atv 4 - MITAPP Ball:
-* Atv 5 - 
+* Atv 5 - Digital Dooodle:
 
 ## Atividades Desenvolvimento Mobile
 
@@ -62,9 +62,9 @@
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
 * Ativ 2: CADERNO JAVA: https://github.com/kung332/cad-java/wiki/CAD-JAVA
-* Ativ 3: jogo gatito-mia: https://github.com/kung332/gatitomia
+* Ativ 3: jogo gatito-mia: https://github.com/kung332/cad-java
 * Ativ 4: jogo da bolinha: https://github.com/kung332/cad-java
-* Ativ 5: 
+* Ativ 5: jogo do pintar gatito: https://github.com/kung332/cad-java
 
 ### Gabriel R
 
