@@ -102,6 +102,7 @@
 * Mit app inventor hello : https://github.com/Rabelaqbv/JOGOMOBILE
 * Ativ4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
 * Ativ: https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/BallBounce.apk
+
 ### João
 * Atv 1 - JVM:https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
 * Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git
@@ -109,12 +110,14 @@
 * Atv 4 - MITAPP Ball:https://github.com/CATATAU06/JAVA/blob/main/BallBounce.apk
 * Atv 5 - MITAPP DigitalDoodle:https://github.com/CATATAU06/JAVA/blob/main/DigitalDoodle.apk
 * Atv 6 - https://docs.google.com/document/d/14bLLhX54lHftA23xA2UCloFZlEJHbHlo_PLBOe85fNc/edit?usp=sharing
+
 ### J Gomes
 
 * Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
 * CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
 * mit app interverto hello :https://github.com/gomona157/gomes.miaw
 * Ativ 5 - MITAPP Estrela:https://github.com/gomona157/gomes.estrela
+
 ### J Brunetti
 
 * Ativ 1 - JVM: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing 
@@ -132,6 +135,7 @@
 * Mit app inventor: https://github.com/lopeslima/gatinho-lopes
 * Ativ 5: https://github.com/lopeslima/caderno-java-lopes/blob/main/DigitalDooBle.apk
 * https://github.com/lopeslima/caderno-java-lopes/blob/main/main.kt
+* Ativ 6: https://docs.google.com/document/d/1YB8QE6dnlMiRuBdojZ4NNufEL62UF_G7VqBMnFhgRF0/edit?usp=sharing
 
 ### Kauan A
 
