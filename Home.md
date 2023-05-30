@@ -48,6 +48,7 @@
 * mit app inventor hello:https://github.com/anaju68/mitapp
 * atividade 4:https://github.com/anaju68/cadernoJava/blob/main/Ballbouce.apk
 * atividade 5:https://github.com/anaju68/cadernoJava/blob/main/DigitalDoodle.apk
+* atividade 6:https://docs.google.com/document/d/1fuchE0rJXSpSlLO31SIyaRUz-SKiQmhyVs64F-ERyek/edit?usp=sharing
 
 ### Bruna
 
