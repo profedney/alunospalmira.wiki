@@ -222,6 +222,8 @@
 * App: https://github.com/thiiagodantas/appandroid
 * jogo bolinha: https://github.com/thiiagodantas/CadernoJava
 * Ativ 5: https://github.com/thiiagodantas/CadernoJava
+*Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
+
 ### Thiago R
 
 * Ativ 1:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
