@@ -205,7 +205,7 @@
 ### Thaiany
 
 * Ativ 1: https://docs.google.com/document/d/1G1YABkXRDRhD4y2h2AahAoz6WiKywXNLin4bwsrEp8U/edit?usp=sharing
-* caderno java:https://github.com/thaythay21/cadernojava.wiki.git
+* caderno java:https://github.com/thaythay21/cadernojava/wiki
 * jogo hello:https://github.com/thaythay21/cadernojava/blob/main/HelloPurr.apk
 * atv 4: https://github.com/thaythay21/cadernojava
 
