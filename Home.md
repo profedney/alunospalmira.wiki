@@ -177,7 +177,7 @@
 * Ativ 2: Caderno Java- https://github.com/lopeslima/cadernojava/wiki
 * Ativ 3: mit app inverto hello-https://github.com/lopeslima/gatinho/tree/main
 * Ativ 5: https://github.com/lopeslima/melissona
-* Ativ 6:
+* Ativ 6:https://docs.google.com/document/d/1uRC4K8Btx3aj2QEzOWfC1S2cmCBx0NUH_GRS9TcMUHA/edit?usp=sharing
 
 ### Nicolas
 
