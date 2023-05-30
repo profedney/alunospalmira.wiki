@@ -222,7 +222,7 @@
 * App: https://github.com/thiiagodantas/appandroid
 * jogo bolinha: https://github.com/thiiagodantas/CadernoJava
 * Ativ 5: https://github.com/thiiagodantas/CadernoJava
-*Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
+* Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
 
 ### Thiago R
 
