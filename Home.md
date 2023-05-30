@@ -72,7 +72,8 @@
 
 * Ativ 1: https://docs.google.com/document/d/1PMpJJ1xycfH1-IH5J1MkcsIAusoDhy75LuFlwAYjlzo/edit?usp=sharing
 * Caderno Java: https://github.com/GLzinhu/Caderno-Java/wiki
-* Ativ 5 DigitalDoodle: https://github.com/GLzinhu/Caderno-Java/blob/main/DigitalDoodle%20(1).apk
+* Ativ 5: DigitalDoodle: https://github.com/GLzinhu/Caderno-Java/blob/main/DigitalDoodle%20(1).apk
+* ativ 6: https://docs.google.com/document/d/1CcORnn-vfKYzdG7T_IF9TI3xxEcCT-rBT95UPfqRSWI/edit?usp=sharing
 
 
 ### Gabrielly
