@@ -16,10 +16,11 @@
 
 ### Abner
 
-* Ativ 1: https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
-* CADERNO JAVA https://github.com/jezrreloriginal/-java/wiki/caderno-java
-* jogo mobile : https://github.com/jezrreloriginal/JOGOMOBILE
-* jogo de pinta mobile : https://github.com/jezrreloriginal/tela
+* Ativ 1 -  JVM : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
+* Ativ 2 - Caderno java : https://github.com/jezrreloriginal/-java/wiki/caderno-java
+* Ativ's 3 e 4 - Jogo mobile : https://github.com/jezrreloriginal/JOGOMOBILE
+* Ativ 5v - Jogo de pinta mobile : https://github.com/jezrreloriginal/tela
+* Ativ 6 - Questões : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
 
 
 
