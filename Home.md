@@ -31,7 +31,7 @@
 * ativ 3- Mit app inverto hello:https://github.com/amandaanaju23/appandroid
 * ativ 4- BallBounce: https://github.com/amandaanaju23/cadernoJava/blob/main/BallBounce.apk
 * ativ 5- DigitalDoodle: https://github.com/amandaanaju23/cadernoJava/blob/main/DigitalDoodle.apk
-https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/edit
+* ativ 6- https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/edit
 
 ### Amanda T
 * Ativ 1 -Caderno java:https://github.com/amanda2363/yea/wiki
@@ -179,7 +179,7 @@ https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/
 * Ativ 2: Caderno Java- https://github.com/lopeslima/cadernojava/wiki
 * Ativ 3: mit app inverto hello-https://github.com/lopeslima/gatinho/tree/main
 * Ativ 5: https://github.com/lopeslima/melissona
-* Ativ 6: https://docs.google.com/document/d/1uRC4K8Btx3aj2QEzOWfC1S2cmCBx0NUH_GRS9TcMUHA/edit?usp=sharing
+* Ativ 6:https://docs.google.com/document/d/1uRC4K8Btx3aj2QEzOWfC1S2cmCBx0NUH_GRS9TcMUHA/edit?usp=sharing
 
 ### Nicolas
 
