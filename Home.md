@@ -91,6 +91,7 @@
 * mit app interverto hello :https://github.com/blackwindow0000/appandroid
 * Ativ 4 :https://github.com/blackwindow0000/cadernojava/blob/main/BallBounce.apk
 * Ativ 5:https://github.com/blackwindow0000/appandroid/blob/main/DigitalDoodle%20(1).apk
+* Ativ 6:https://docs.google.com/document/d/1lyVjXwElGAdLAvy88UVzkJ-8oxYS3M7n6jsC1khznjE/edit?usp=sharing
 
 
 ### Giovanna
