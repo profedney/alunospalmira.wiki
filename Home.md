@@ -64,6 +64,7 @@
 * Caderno Java: https://github.com/Rabelaqbv/caderno-java-minelli/wiki
 * Atv5: https://github.com/Rabelaqbv/Main.Java/blob/main/main.kt
 
+
 ### Gabriel H
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
@@ -71,6 +72,8 @@
 * Ativ 3: jogo gatito-mia: https://github.com/kung332/cad-java
 * Ativ 4: jogo da bolinha: https://github.com/kung332/cad-java
 * Ativ 5: jogo do pintar gatito: https://github.com/kung332/cad-java
+* Ativ 6: https://docs.google.com/document/d/1qFbnzwa3LuaXhmzNnJIcodDIbJ6z4qGr-aFEtCAp5w4/edit?usp=sharing
+
 
 ### Gabriel R
 
