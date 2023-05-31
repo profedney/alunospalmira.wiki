@@ -161,6 +161,7 @@
 *  ativ4-bolinha: https://github.com/enthony17/appandroid
 * ativ 5- DigitalDoodle:https://github.com/enthony17/appandroid
 * ativ 6- https://docs.google.com/document/d/1F7PlJ5R7Rmjvtqdo3OK5Rfu1caE2W3-Q6B2l46CVEcE/edit?usp=sharing
+* ativ 7-Mole https://github.com/enthony17/appandroid
 
 ### Kaue
 * caderno java:https://github.com/K44aue/anata-oes-java
