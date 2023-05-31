@@ -31,7 +31,8 @@
 * ativ 3- Mit app inverto hello:https://github.com/amandaanaju23/appandroid
 * ativ 4- BallBounce: https://github.com/amandaanaju23/cadernoJava/blob/main/BallBounce.apk
 * ativ 5- DigitalDoodle: https://github.com/amandaanaju23/cadernoJava/blob/main/DigitalDoodle.apk
-* ativ 6- https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/edit
+* ativ 6- Questões: https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/edit
+* ativ 7- Mole Mash:https://github.com/amandaanaju23/cadernoJava/blob/main/Mole_Mash.apk
 
 ### Amanda T
 * Ativ 1 -Caderno java:https://github.com/amanda2363/yea/wiki
