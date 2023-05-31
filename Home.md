@@ -21,6 +21,7 @@
 * Ativ's 3 e 4 - Jogo mobile : https://github.com/jezrreloriginal/JOGOMOBILE
 * Ativ 5v - Jogo de pinta mobile : https://github.com/jezrreloriginal/tela
 * Ativ 6 - Questões : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
+* Ativ 7 - jogo mickey mei : https://github.com/jezrreloriginal/mickeymei
 
 
 
