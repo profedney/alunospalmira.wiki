@@ -57,7 +57,7 @@
 * jogo mobile: https://github.com/xxBrunisxx/jogomobile
 * jogo da bolinha: https://github.com/xxBrunisxx/CadernoJAVA
 * ativ 5 - https://github.com/xxBrunisxx/CadernoJAVA
-* AtIv 6 - Questões:  https://docs.google.com/document/d/1SoMk3jIrdX977A3dHDxoDzuDm3fDbqPTqZCBYIlyHCY/edit?usp=sharing
+* AtIv 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
 
 ### Deivid
 
