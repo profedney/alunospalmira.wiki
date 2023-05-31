@@ -73,11 +73,11 @@
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
 * Ativ 2: CADERNO JAVA: https://github.com/kung332/cad-java/wiki/CAD-JAVA
-* Ativ 3: jogo gatito-mia: https://github.com/kung332/cad-java
-* Ativ 4: jogo da bolinha: https://github.com/kung332/cad-java
-* Ativ 5: jogo do pintar gatito: https://github.com/kung332/cad-java
+* Ativ 3: jogo gatito-mia: https://github.com/kung332/appmobili
+* Ativ 4: jogo da bolinha: https://github.com/kung332/appmobili
+* Ativ 5: jogo do pintar gatito: https://github.com/kung332/appmobili
 * Ativ 6: https://docs.google.com/document/d/1qFbnzwa3LuaXhmzNnJIcodDIbJ6z4qGr-aFEtCAp5w4/edit?usp=sharing
-
+* Ativ 7: jogo da topeira: https://github.com/kung332/appmobili
 
 ### Gabriel R
 
