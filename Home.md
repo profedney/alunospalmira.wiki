@@ -200,7 +200,8 @@
 * Ativ 1:https://docs.google.com/document/d/1YNII14P2z-I9kAIMbcUcSqojorKGfiL-Jz_P1rMAEUg/edit?usp=sharing
 * CAderno Java: https://github.com/otaviomd12/CadernoJava/wiki/Caderno-Java
 * Jogo Android: https://github.com/otaviomd12/appandroid
-Atv.6 : https://docs.google.com/document/d/1QgOB0jv40A8uYclo1l0BtjkKyM76IY_9s6kvDCBU16Q/edit?usp=sharing
+* Atv.6 : https://docs.google.com/document/d/1QgOB0jv40A8uYclo1l0BtjkKyM76IY_9s6kvDCBU16Q/edit?usp=sharing
+
 ### Pedro
 
 * Ativ 1 - JVM: https://docs.google.com/document/d/1NjCMIOaNPdRDuZP4P642z0z3pdUdvkQLxv-PT-2ipUs/edit?usp=sharing
