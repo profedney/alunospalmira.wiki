@@ -170,7 +170,7 @@
 
 ### Lucas
 
-* Ativ 1: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
+* Pesquisa JVM: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
 * Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
 * Primeiro Aplicativo: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
 * Tipos de Dados Java: https://replit.com/@PortalSoap/java-data-types?v=1
@@ -178,6 +178,7 @@
 * Tipos de Dados Kotlin: https://replit.com/@PortalSoap/hello-kotlin?v=1
 * Doodle App: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
 * Questionário: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
+* Mole Mash: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
 
 ### Melissa
 
