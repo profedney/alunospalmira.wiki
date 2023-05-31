@@ -108,9 +108,9 @@
 * Ativ 1: https://docs.google.com/document/d/1_DLodXOl8DiYu1VKDOLiZHD70FDB60rL-_HhIbyzrEQ/edit?usp=sharing
 * Ativ 2: CADERNO JAVA: https://github.com/Rabelaqbv/Caderno-Java/wiki
 * Ativ 3 : MITAPP hello : https://github.com/Rabelaqbv/JOGOMOBILE
-* Ativ4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
-* Ativ5: https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/BallBounce.apk
-* Ativ6: https://docs.google.com/document/d/12FZ-CsuXQ6eV13QGAVOFioZHIb38xj2x5fz1PpW1yfs/edit
+* Ativ 4:https://github.com/Rabelaqbv/Jogo-Caderno-Java
+* Ativ 5: https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/BallBounce.apk
+* Ativ 6: https://docs.google.com/document/d/12FZ-CsuXQ6eV13QGAVOFioZHIb38xj2x5fz1PpW1yfs/edit
 ### João
 * Atv 1 - JVM:https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
 * Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git
