@@ -201,7 +201,7 @@
 * caderno JAVA https://github.com/NICKAOO/caderno-Java
 * Ativ 2:https://replit.com/@NICKAOO1/Entrada-de-dados?v=1
 * Tipos de dados Kotlin: https://replit.com/@NICKAOO1/Entrada-de-dados#prime%20cod%20kotlin
-* Ativ: https://docs.google.com/document/d/1RiJaBzOX2EqqafPx-j9W7lKpvpDegilPTWFh9G-KR2I/edit?usp=sharing
+* Ativ 6: https://docs.google.com/document/d/1RiJaBzOX2EqqafPx-j9W7lKpvpDegilPTWFh9G-KR2I/edit?usp=sharing
 
 ### Otávio
 
