@@ -46,13 +46,13 @@
 
 ### Ana
 
-* Ativ 1: https://docs.google.com/document/d/15x1lukTlKPy_rb2_bfjPZtcWhB6t4Xz3TyAsst5KEqk/edit?usp=sharing
-* caderno java:https://github.com/anaju68/cadernoJava/wiki/caderninho.java
-* mit app inventor hello:https://github.com/anaju68/mitapp
-* atividade 4:https://github.com/anaju68/cadernoJava/blob/main/Ballbouce.apk
-* atividade 5:https://github.com/anaju68/cadernoJava/blob/main/DigitalDoodle.apk
-* atividade 6:https://docs.google.com/document/d/1fuchE0rJXSpSlLO31SIyaRUz-SKiQmhyVs64F-ERyek/edit?usp=sharing
-* atividade 7:https://github.com/anaju68/cadernoJava/blob/main/moleMash.apk
+* Ativ 1- jvm: https: //docs.google.com/document/d/15x1lukTlKPy_rb2_bfjPZtcWhB6t4Xz3TyAsst5KEqk/edit?usp=sharing
+* Ativ 2- caderno java: https://github.com/anaju68/cadernoJava/wiki/caderninho.java
+* Ativ 3- mit app inventor hello: https://github.com/anaju68/mitapp
+* Ativ 4: BallBouce:https: //github.com/anaju68/cadernoJava/blob/main/Ballbouce.apk
+* Ativ 5: DigitalDoodle:https: //github.com/anaju68/cadernoJava/blob/main/DigitalDoodle.apk
+* Ativ 6: Questões:https: //docs.google.com/document/d/1fuchE0rJXSpSlLO31SIyaRUz-SKiQmhyVs64F-ERyek/edit?usp=sharing
+* Ativ 7: MoleSmah: https://github.com/anaju68/cadernoJava/blob/main/moleMash.apk
 
 ### Bruna
 
