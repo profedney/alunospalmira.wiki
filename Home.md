@@ -52,7 +52,7 @@
 * Ativ 4: BallBouce: https://github.com/anaju68/cadernoJava/blob/main/Ballbouce.apk
 * Ativ 5: DigitalDoodle: https://github.com/anaju68/cadernoJava/blob/main/DigitalDoodle.apk
 * Ativ 6: Questões: https://docs.google.com/document/d/1fuchE0rJXSpSlLO31SIyaRUz-SKiQmhyVs64F-ERyek/edit?usp=sharing
-* Ativ 7: MoleSmah: https://github.com/anaju68/cadernoJava/blob/main/moleMash.apk
+* Ativ 7: Mole Mash: https://github.com/anaju68/cadernoJava/blob/main/moleMash.apk
 
 ### Bruna
 
