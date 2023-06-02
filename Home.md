@@ -291,6 +291,7 @@
 * Ativ 4 jogo da bolinha:https://github.com/threi085/jogos-mobile
 * Ativ 6:https://docs.google.com/document/d/1HRuHRiVCA5fxV94UGegImXN9ZBvOBgYaEn4JxXrpA4U/edit?usp=sharing
 * Caderno java:https://github.com/threi085/caderno-java-novo2/tree/main
+* Ativ 9:https://replit.com/@threi085/metodos-java?v=1
 ### Wagner
 
 * Ativ 1:https:https://docs.google.com/document/d/1NnGt6lduOWPDRz7iEwi3qGE-yV4P6MSHidrMFkvWGws/edit?usp=sharing
