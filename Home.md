@@ -106,6 +106,9 @@
 * Ativ 4 :https://github.com/blackwindow0000/cadernojava/blob/main/BallBounce.apk
 * Ativ 5:https://github.com/blackwindow0000/appandroid/blob/main/DigitalDoodle%20(1).apk
 * Ativ 6:https://docs.google.com/document/d/1lyVjXwElGAdLAvy88UVzkJ-8oxYS3M7n6jsC1khznjE/edit?usp=sharing
+* Ativ 7:https://github.com/blackwindow0000/appandroid/blob/main/Toupeira.apk
+* Aviv 8:https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
+* Ativ 9:https://github.com/blackwindow0000/cadernojava/blob/main/Metodojv
 
 
 ### Giovanna
