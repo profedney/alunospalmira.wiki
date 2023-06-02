@@ -192,7 +192,7 @@
 * Ativ 6: https://docs.google.com/document/d/1X3vmuQnzXT5Mdv9ge-vVTD2qQr9nZL3a1IR9neEyJNY/edit?usp=sharing
 * Mitiapp MoleMash :https://github.com/K44aue/miai22-app/blob/main/mole_mash.apk
 * Métodos java: https://replit.com/@K44aue/sla?v=1
-* Doodle App: https://github.com/K44aue/miai22-app/blob/main/doodleapp.apk
+
 
 ### Lucas
 
