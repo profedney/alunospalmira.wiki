@@ -86,6 +86,8 @@
 * Ativ 5: jogo do pintar gatito: https://github.com/kung332/appmobili
 * Ativ 6: https://docs.google.com/document/d/1qFbnzwa3LuaXhmzNnJIcodDIbJ6z4qGr-aFEtCAp5w4/edit?usp=sharing
 * Ativ 7: jogo da topeira: https://github.com/kung332/appmobili
+* Ativ 8: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
+* Ativ 9: https://github.com/kung332/cad-java/blob/main/MetodosJ.java
 
 ### Gabriel R
 
