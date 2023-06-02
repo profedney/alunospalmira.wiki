@@ -40,13 +40,14 @@
 * ativ 7- Mole Mash:https://github.com/amandaanaju23/cadernoJava/blob/main/Mole_Mash.apk
 
 ### Amanda T
-* Atv 1 -Caderno java:https://github.com/amanda2363/yea/wiki
-* Atv 2- https://docs.google.com/document/d/18QU86CJ0mB8QiSY1xUO-7CuvpQ56W2d1r7tyZNIA4nc/edit#heading=h.cjwp2n26pqqo
-* Atv 3 -Jogo mobile:https://github.com/amanda2363/Jogomobile
+* Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
+* Atv 2 - https://docs.google.com/document/d/18QU86CJ0mB8QiSY1xUO-7CuvpQ56W2d1r7tyZNIA4nc/edit#heading=h.cjwp2n26pqqo
+* Atv 3 - Jogo mobile:https://github.com/amanda2363/Jogomobile
 * Atv 4 - MITAPP Ball:https://github.com/amanda2363/yea
 * Atv 5 - https://github.com/amanda2363/yea
 * Atv 6 - https://docs.google.com/document/d/100MRvStRuVjF0m39Te6FWtl2_egKJg2nIVI8gCP-LVA/edit?usp=sharing
 * Atv 7 - https://github.com/amanda2363/Jogomobile/blob/main/MoleMash.apk
+* Atv 8 - https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
 * Atv 9 - https://github.com/amanda2363/yea/blob/main/Main.java
 
 ### Ana
