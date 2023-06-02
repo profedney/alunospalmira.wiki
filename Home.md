@@ -117,7 +117,8 @@
 * Ativ 5 - Digital Doodle : https://github.com/Gigiboia/Caderno-Java/blob/main/DigitalDoodle.apk
 * Ativ 6 - Questões : https://docs.google.com/document/d/1T73l5YRC8WxWWVUcyq2rGBpkhej8BHtD65dY_b98WUA/edit
 * Ativ 7 - Mole Mash : 
-* Ativ 8 - Caderno JAVA Métodos : https://github.com/Gigiboia/Caderno-Java/blob/main/Main%20(1).java
+* ATiv 8 - TCC - Fiz
+* Ativ 9 - Caderno JAVA Métodos : https://github.com/Gigiboia/Caderno-Java/blob/main/Main%20(1).java
 
 ### Isabelly
 
