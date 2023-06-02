@@ -263,9 +263,6 @@
 * jogo hello:https://github.com/thaythay21/cadernojava/blob/main/HelloPurr.apk
 * atv 4: https://github.com/thaythay21/cadernojava
 * Atv 5 - Digital Dooodle:http://ai2.appinventor.mit.edu/#6330872604000256
-* Ativ 6-
-* Ativ 7-
-* Ativ 8- https://github.com/thaythay21/cadernojava/blob/main/Metodojava
 
 ### Thiago D
 
@@ -275,7 +272,6 @@
 * jogo bolinha: https://github.com/thiiagodantas/CadernoJava
 * Ativ 5: https://github.com/thiiagodantas/CadernoJava
 * Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
-
 
 ### Thiago R
 
