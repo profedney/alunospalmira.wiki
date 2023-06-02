@@ -66,6 +66,7 @@
 * jogo da bolinha: https://github.com/xxBrunisxx/CadernoJAVA
 * ativ 5 - https://github.com/xxBrunisxx/CadernoJAVA
 * AtIv 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
+* Ativ 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
 
 ### Deivid
 
