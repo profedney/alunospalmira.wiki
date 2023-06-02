@@ -25,7 +25,8 @@
 * Ativ 5v - Jogo de pinta mobile : https://github.com/jezrreloriginal/tela
 * Ativ 6 - Questões : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
 * Ativ 7 - jogo mickey mei : https://github.com/jezrreloriginal/mickeymei
-
+* Ativ 8- TCC : https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
+* Ativ 9 - metódos : https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java
 
 
 ### Amanda G
