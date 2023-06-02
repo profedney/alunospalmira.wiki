@@ -11,7 +11,7 @@
 * Atv 4 - MITAPP Ball:
 * Atv 5 - Digital Dooodle:
 * Atv 6 - Questões:
-* Atv 7 - 
+* Atv 7 - Mole Mash ( MITAPPINVENTOR)
 * Atv 8 - TCC
 * Atv 9 - Caderno JAVA Métodos: https://github.com/profedney/cadernojava/blob/main/Metodosj.java
 
