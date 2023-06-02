@@ -288,8 +288,6 @@
 * Ativ 1-JVM:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
 * Ativ 2-CADERNO JAVA:https://github.com/threi085/caderno-java-novo2/tree/main
 * Ativ 3-MITAPP HELOO:
-*
-* Tipos de Dados:https://replit.com/@threi085/thxuzz?v=1
 * Entrada de Dados: https://replit.com/@threi085/mae-do-susu?v=1
 * Ativ 4- jogo da bolinha:https://github.com/threi085/jogos-mobile
 * Ativ 6:https://docs.google.com/document/d/1HRuHRiVCA5fxV94UGegImXN9ZBvOBgYaEn4JxXrpA4U/edit?usp=sharing
