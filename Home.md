@@ -108,12 +108,14 @@
 
 ### Giovanna
 
-* Ativ 1 : https://docs.google.com/document/d/17LyPwh6ZpNA71LXTa1KkZEp4dSax_z7oRL0CoDoL7Q4/edit
-* Caderno Java : https://github.com/Gigiboia/Caderno-Java/wiki
-* Mit app inverto hello: https://github.com/Gigiboia/Caderno-Java/blob/main/gi.apk
-* Atividade 4 : https://github.com/Gigiboia/Caderno-Java
-* Olá K : https://github.com/Gigiboia/Caderno-Java/wiki
-* Digital Doodle : https://github.com/Gigiboia/Caderno-Java/blob/main/DigitalDoodle.apk
+* Ativ 1 - JMV : https://docs.google.com/document/d/17LyPwh6ZpNA71LXTa1KkZEp4dSax_z7oRL0CoDoL7Q4/edit
+* Ativ 2 - Caderno Java : https://github.com/Gigiboia/Caderno-Java/wiki
+* Ativ 3 - MITAPP: https://github.com/Gigiboia/Caderno-Java/blob/main/gi.apk
+* AtiV 4 - MITAPP Ball : https://github.com/Gigiboia/Caderno-Java
+* Ativ 5 - Digital Doodle : https://github.com/Gigiboia/Caderno-Java/blob/main/DigitalDoodle.apk
+* Ativ 6 - Questões : https://docs.google.com/document/d/1T73l5YRC8WxWWVUcyq2rGBpkhej8BHtD65dY_b98WUA/edit
+* Ativ 7 - Mole Mash : 
+* Ativ 8 - Caderno JAVA Métodos : https://github.com/Gigiboia/Caderno-Java/blob/main/Main%20(1).java
 
 ### Isabelly
 
