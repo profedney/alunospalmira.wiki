@@ -142,7 +142,7 @@
 * Atv 4 - MITAPP Ball:https://github.com/CATATAU06/JAVA/blob/main/BallBounce.apk
 * Atv 5 - MITAPP DigitalDoodle:https://github.com/CATATAU06/JAVA/blob/main/DigitalDoodle.apk
 * Atv 6 - https://docs.google.com/document/d/14bLLhX54lHftA23xA2UCloFZlEJHbHlo_PLBOe85fNc/edit?usp=sharing
-
+* Atv 7 - https://github.com/CATATAU06/JAVA/blob/main/Mole_Mash.apk
 ### J Gomes
 
 * Ativ 1: https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
