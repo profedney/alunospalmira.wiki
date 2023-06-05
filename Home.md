@@ -145,6 +145,7 @@
 * Atv 7 - https://github.com/CATATAU06/JAVA/blob/main/Mole_Mash.apk
 * Atv 8 - 
 * Atv 9 - https://github.com/CATATAU06/JAVA/blob/main/MetodosJ.java
+
 ### J Gomes
 
 * Ativ 1 - https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
@@ -176,7 +177,7 @@
 * Ativ 6: https://docs.google.com/document/d/1YB8QE6dnlMiRuBdojZ4NNufEL62UF_G7VqBMnFhgRF0/edit?usp=sharing
 * Ativ 7:
 * Ativ 8: https://docs.google.com/document/d/1Eu8kHXu7z5D65oalY_hf1i3N5P7a6uKj/edit?usp=sharing&ouid=114820920047374036547&rtpof=true&sd=true
-* Ativ 9:
+* Ativ 9: https://github.com/lopeslima/cadernojava/blob/main/Main.java
 
 ### Kauan A
 
