@@ -169,6 +169,8 @@
 
 ### J Lopes
 
+Repositório GitHub: https://github.com/lopeslima
+
 * Ativ 1: https://docs.google.com/document/d/1nBti55mjpyPSpd_FSjBCYYPKCM5oS9ddr87kgIOuilE/edit?usp=sharing
 * Caderno Java: https://github.com/lopeslima/caderno-java-lopes/wiki
 * Mit app inventor: https://github.com/lopeslima/gatinho-lopes
