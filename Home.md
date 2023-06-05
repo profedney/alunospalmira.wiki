@@ -251,6 +251,7 @@
 * Ativ 4 - MITAPP Ball: https://github.com/Nego-05/Caderno_Java
 * Ativ 5 - MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
 * Ativ 6 - Questôes: https://docs.google.com/document/d/1PXMKJZcTJpxPNBSVw_XPaRjuTarOrq2NBmpx_njypLw/edit?usp=sharing
+* Ativ 7 - Mole Mash:  https://github.com/amandaanaju23/cadernoJava/blob/main/Mole_Mash.apk
 
 ### Raquel
 
