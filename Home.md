@@ -226,9 +226,10 @@
 * Ball Bouncer: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
 * Tipos de Dados Kotlin: https://replit.com/@PortalSoap/hello-kotlin?v=1
 * Doodle App: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
-* Questionário: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
+* Questionário JAVA: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
 * Mole Mash: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
 * Métodos Java: https://replit.com/@PortalSoap/JavaMethods?v=1
+* Questionário sobre Arquitetura de Sistemas Mobile: https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
 
 ### Melissa
 
