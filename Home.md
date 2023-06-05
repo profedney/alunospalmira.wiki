@@ -28,7 +28,7 @@
 * Ativ 7 - jogo mickey mei : https://github.com/jezrreloriginal/mickeymei
 * Ativ 8- TCC : https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
 * Ativ 9 - metódos : https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java
-
+*Ativ 10 - respostas : https://docs.google.com/document/d/1iuVCjw5CXdXrKNpZwKaLQIONcgc06fLpNV7BtxPZxKo/edit?usp=sharing
 
 ### Amanda G
 
