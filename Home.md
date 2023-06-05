@@ -111,6 +111,7 @@
 * Ativ 7:https://github.com/blackwindow0000/appandroid/blob/main/Toupeira.apk
 * Aviv 8:https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
 * Ativ 9:https://github.com/blackwindow0000/cadernojava/blob/main/Metodojv
+* Ativ 10:https://docs.google.com/document/d/1IFm_OcqSM69BzkY-pwZ3tJHAh7g37prhMqxHPusioVY/edit?usp=sharing
 
 
 ### Giovanna
