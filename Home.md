@@ -72,7 +72,7 @@
 
 ### Deivid
 
-* Ativ 1: https://docs.google.com/document/d/1vprD7mMq7j01NIpn30uHtLolnjj-KL5pe5fLL-uQ-ao/edit?usp=sharing
+* Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
 * Caderno Java: https://github.com/Rabelaqbv/caderno-java-minelli/wiki
 * Atv5: https://github.com/Rabelaqbv/Main.Java/blob/main/main.kt
 
