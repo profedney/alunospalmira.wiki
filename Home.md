@@ -20,15 +20,15 @@
 
 ### Abner
 
-* Ativ 1 -  JVM : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
-* Ativ 2 - Caderno java : https://github.com/jezrreloriginal/-java/wiki/caderno-java
-* Ativ's 3 e 4 - Jogo mobile : https://github.com/jezrreloriginal/JOGOMOBILE
-* Ativ 5v - Jogo de pinta mobile : https://github.com/jezrreloriginal/tela
-* Ativ 6 - Questões : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing
-* Ativ 7 - jogo mickey mei : https://github.com/jezrreloriginal/mickeymei
-* Ativ 8- TCC : https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
-* Ativ 9 - metódos : https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java
-*Ativ 10 - respostas : https://docs.google.com/document/d/1iuVCjw5CXdXrKNpZwKaLQIONcgc06fLpNV7BtxPZxKo/edit?usp=sharing
+* Ativ 1 -  JVM : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing<br/>
+* Ativ 2 - Caderno java : https://github.com/jezrreloriginal/-java/wiki/caderno-java<br/>
+* Ativ's 3 e 4 - Jogo mobile : https://github.com/jezrreloriginal/JOGOMOBILE<br/>
+* Ativ 5v - Jogo de pinta mobile : https://github.com/jezrreloriginal/tela<br/>
+* Ativ 6 - Questões : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing<br/>
+* Ativ 7 - jogo mickey mei : https://github.com/jezrreloriginal/mickeymei<br/>
+* Ativ 8- TCC : https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing<br/>
+* Ativ 9 - metódos : https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java<br/>
+*Ativ 10 - respostas :https://docs.google.com/document/d/1iuVCjw5CXdXrKNpZwKaLQIONcgc06fLpNV7BtxPZxKo/edit?usp=sharing <br/>
 
 ### Amanda G
 
