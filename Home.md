@@ -68,6 +68,9 @@
 * Ativ 9: Métodos java:https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
 * Ativ 10: Questões "Arquitetura de sistemas mobile":https://docs.google.com/document/d/1m7wnWTulEVxsoJjTN8zv258L5fjyXDVgupdn-1HJ12E/edit?usp=sharing
 
+
+
+
 ### Bruna
 
 * Ativ 1 - https://docs.google.com/document/d/1R0emWtIAXj21RAKwM1PA1ULHr7PgXOBFJW-h_zH7_hg/edit?usp=sharing
