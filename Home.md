@@ -323,9 +323,9 @@
 ### Thiago D
 
 * Ativ 1: https://docs.google.com/document/d/1vxZg0H_vcZMMyeGJpjKDVx-8JHw18GfrheXdLpaoTmo/edit?usp=sharing
-* CadernoJava: https://github.com/thiiagodantas/CadernoJava/wiki/_new
-* App: https://github.com/thiiagodantas/appandroid
-* jogo bolinha: https://github.com/thiiagodantas/CadernoJava
+* Ativ 2 CadernoJava: https://github.com/thiiagodantas/CadernoJava/wiki/_new
+* Ativ 3 App: https://github.com/thiiagodantas/appandroid
+* Ativ 4 jogo bolinha: https://github.com/thiiagodantas/CadernoJava
 * Ativ 5: https://github.com/thiiagodantas/CadernoJava
 * Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
 * Ativ 10 Questões: https://docs.google.com/document/d/1Os2Iljys6z7UOIE9wRPTp9DPJfwHFp2qinsMGTindmE/edit?usp=sharing
