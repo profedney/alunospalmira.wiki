@@ -344,7 +344,8 @@
 
 * atv9- metodo java:https://github.com/kekeldaquebrada/cadernojava/blob/main/metodojava
 * ATIVIDADE 10:https://docs.google.com/document/d/10TP_3ymk95ZSdUeuhbGVr2B7wzUH88bjHSlrCoRgVoU/edit?usp=sharing
-* at11: https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
+* at11 variaveis e funçoes kt: https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
+https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 ### Rayssa
 
 * Ativ 1:
