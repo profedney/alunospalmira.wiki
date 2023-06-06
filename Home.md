@@ -240,17 +240,16 @@
 
 ### Lucas
 
-* Pesquisa JVM: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
-* Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
-* Primeiro Aplicativo: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
-* Tipos de Dados Java: https://replit.com/@PortalSoap/java-data-types?v=1
-* Ball Bouncer: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
-* Tipos de Dados Kotlin: https://replit.com/@PortalSoap/hello-kotlin?v=1
-* Doodle App: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
-* Questionário JAVA: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
-* Mole Mash: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
-* Métodos Java: https://replit.com/@PortalSoap/JavaMethods?v=1
-* Questionário sobre Arquitetura de Sistemas Mobile: https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
+* Ativ. 1 - JVM: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
+* Ativ. 2 - Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
+* Ativ. 3 - Aplicativo "Hello": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
+* Ativ. 4 - Aplicativa "Ball Bounce": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
+* Ativ. - Aplicativo "Doodle App": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
+* Ativ. 6 - Questionário Java: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
+* Ativ. 7 - Aplicativo "Mole Mash": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
+* Ativ. 8 - TCC: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit
+* Ativ. 9 - Exemplo de Métodos em Java: https://replit.com/@PortalSoap/JavaMethods?v=1#Main.java
+* Ativ. 10 - Questionário "Arquitetura de Sistemas Mobile": https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
 
 ### Melissa
 
