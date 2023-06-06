@@ -371,7 +371,7 @@
 * Ativ 2-CADERNO JAVA:https://github.com/threi085/caderno-java-novo2/tree/main
 * Ativ 3-MITAPP HELOO:
 * Ativ 4-MITAPP BALL:https://github.com/threi085/jogos-mobile
-* Ativ 5-DIGITAL DOODLE:
+* Ativ 5-DIGITAL DOODLE:https://github.com/threi085/jogos-mobile
 * Ativ 6-QUESTOES:https://docs.google.com/document/d/1HRuHRiVCA5fxV94UGegImXN9ZBvOBgYaEn4JxXrpA4U/edit?usp=sharing
 * Ativ 7-MOLE MASH(MITAPPINVENTOR):
 * Ativ 8-TCC:
