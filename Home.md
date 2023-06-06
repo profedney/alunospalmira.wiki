@@ -298,13 +298,14 @@
 ### Raquel
 
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
-* caderno java:https://github.com/kekeldaquebrada/cadernojava/wiki/_new
-* jogo mit:https://github.com/kekeldaquebrada/appandroid
-* jogo mit bolinha:https://github.com/kekeldaquebrada/bolinha
+* at2-caderno java:https://github.com/kekeldaquebrada/cadernojava/wiki/_new
+* atv3-jogo mit:https://github.com/kekeldaquebrada/appandroid
+* atv4-jogo mit bolinha:https://github.com/kekeldaquebrada/bolinha
 * atv 5:https://github.com/kekeldaquebrada/appandroid
 * atv 6:https://docs.google.com/document/d/10HjXRi8yawTJxbLueBZItb5Rh_0_gbVdm1VWNtNl5Tc/edit?usp=sharing
 * atv7 :https://github.com/kekeldaquebrada/appandroid
-* metodo java:https://github.com/kekeldaquebrada/cadernojava/blob/main/metodojava
+* atv8 tcc
+* atv9- metodo java:https://github.com/kekeldaquebrada/cadernojava/blob/main/metodojava
 * ATIVIDADE 10:https://docs.google.com/document/d/10TP_3ymk95ZSdUeuhbGVr2B7wzUH88bjHSlrCoRgVoU/edit?usp=sharing
 ### Rayssa
 
