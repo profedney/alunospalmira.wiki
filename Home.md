@@ -296,6 +296,8 @@
 
 * Ativ 6: https://docs.google.com/document/d/1RiJaBzOX2EqqafPx-j9W7lKpvpDegilPTWFh9G-KR2I/edit?usp=sharing
 
+* Ativ 7: https://github.com/NICKAOO/-attack-the-mole
+
 * Ativ 8 TCC: https://www.figma.com/file/34N5QsV4y8iNhEqj1r0ITV/projetos?type=design&node-id=0-1&t=oiVR2zSpGKAT2ouH-0
 
 * Ativ 9: https://replit.com/@NICKAOO1/metodos-java?v=1
