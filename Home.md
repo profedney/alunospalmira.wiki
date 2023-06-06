@@ -234,13 +234,16 @@
 * ativ 10-Questões- https://docs.google.com/document/d/17PX8S4_69pv04f8n8KJrNweu7LsIph3u3YnewP696fM/edit?usp=sharing
 
 ### Kaue
-* caderno java:https://github.com/K44aue/anata-oes-java
-* Ativ 1: https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
-* Mitapp ballbonce:https://github.com/K44aue/miai22-app/blob/main/ballbounce.apk
-* Mitiapp doodleapp:https://github.com/K44aue/miai22-app/blob/main/doodleapp.apk
-* Ativ 6: https://docs.google.com/document/d/1X3vmuQnzXT5Mdv9ge-vVTD2qQr9nZL3a1IR9neEyJNY/edit?usp=sharing
-* Mitiapp MoleMash :https://github.com/K44aue/miai22-app/blob/main/mole_mash.apk
-* Métodos java: https://replit.com/@K44aue/sla?v=1
+* Ativ 1 - JVM :https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
+* Ativ 2 - CADERNO JAVA :https://github.com/K44aue/anata-oes-java
+* Ativ 3 - MITAPP Hello:https://github.com/K44aue/miai22-app/blob/main/jogo2.apk
+* Ativ 4 - MITAPP Ball:https://github.com/K44aue/miai22-app/blob/main/ballbounce.apk
+* Ativ 5 - Digital Dooodle:https://github.com/K44aue/miai22-app/blob/main/doodleapp.apk
+* Ativ 6 - Questões:https://docs.google.com/document/d/1X3vmuQnzXT5Mdv9ge-vVTD2qQr9nZL3a1IR9neEyJNY/edit?usp=sharing
+* Ativ 7 - MITAPP Mole Mash:https://github.com/K44aue/miai22-app/blob/main/mole_mash.apk
+* Ativ 8 - TCC:https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
+* Ativ 9 - Caderno JAVA Métodos:https://replit.com/@K44aue/sla?v=1
+* Ativ 10 - Questionário sobre arquitetura de sistemas:https://docs.google.com/document/d/14vBIpA33qaZcJipfk_0mjMjI46mnIO8rkRu93Gnw1S0/edit?usp=sharing
 
 
 ### Lucas
