@@ -194,7 +194,7 @@
 * Ativ 4 - MITAPP Ball: https://github.com/Nego-05/Caderno_Java
 * Ativ 5 - MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
 * Ativ 6- https://docs.google.com/document/d/1MFD45I7WNKTWjrh7TyE_QNfumQXJgYDZHw2LBSZL3yI/edit?usp=sharing 
-* Ativ 7- 
+* Ativ 7- https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
 * Ativ 8- TCC: https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
 * Ativ 9- Caderno Java Métodos: https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
 * Ativ 10 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EfXi0ixew2FHqOJSc1FItGsBeL5IUn6q9d1QpsERHwxf4w?e=Xwh25a
