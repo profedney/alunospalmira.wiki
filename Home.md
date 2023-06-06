@@ -290,9 +290,9 @@
 
 * Ativ 3: Aplicativo-Hello: https://github.com/NICKAOO/Hello
 
-* Ativ 4 Ballbounce: https://github.com/NICKAOO/Ballbounce
+* Ativ 4: Ballbounce: https://github.com/NICKAOO/Ballbounce
 
-* Tipos de dados Kotlin: https://replit.com/@NICKAOO1/Entrada-de-dados#prime%20cod%20kotlin
+* Ativ 5:
 
 * Ativ 6: https://docs.google.com/document/d/1RiJaBzOX2EqqafPx-j9W7lKpvpDegilPTWFh9G-KR2I/edit?usp=sharing
 
