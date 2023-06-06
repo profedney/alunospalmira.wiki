@@ -90,6 +90,9 @@
 * Atv5: https://github.com/Rabelaqbv/Main.Java/blob/main/main.kt
 * Atv6: https://docs.google.com/document/d/1mwdJ6doHsaKaTujwiMW1rFYCdJLEoYwbTHHlQJeX5fs/edit?usp=sharing
 * Atv7: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/Mole_Mash.apk
+* Atv8: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit
+* Atv9:
+* Atv10:
 
 ### Gabriel H
 
