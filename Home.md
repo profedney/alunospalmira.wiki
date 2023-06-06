@@ -77,7 +77,6 @@
 * Ativ 5 - https://github.com/xxBrunisxx/CadernoJAVA
 * Ativ 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
 * Ativ 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
-* Ativ 8 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Mole_Mash.apk
 * Ativ 10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing
 
 ### Deivid
@@ -109,6 +108,7 @@
 * Ativ 5: DigitalDoodle: https://github.com/GLzinhu/Caderno-Java/blob/main/DigitalDoodle%20(1).apk
 * ativ 6: https://docs.google.com/document/d/1CcORnn-vfKYzdG7T_IF9TI3xxEcCT-rBT95UPfqRSWI/edit?usp=sharing
 * ativ 7: https://github.com/GLzinhu/Caderno-Java/blob/main/MoleMash.apk
+* TCC The Farmes: https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit
 * ativ 10:https://docs.google.com/document/d/1CcORnn-vfKYzdG7T_IF9TI3xxEcCT-rBT95UPfqRSWI/edit?usp=sharing
 
 ### Gabrielly
