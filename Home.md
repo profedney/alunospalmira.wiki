@@ -57,6 +57,7 @@
 * Atv 9 - https://github.com/amanda2363/yea/blob/main/Main.java
 * Atv 10 - https://docs.google.com/document/d/1i4tuU9xIFQuw2mrSF7JLJWoMj9PavbN-VMdPe40gzCY/edit?usp=sharing
 * Atv 11 - https://github.com/amanda2363/yea/wiki
+
 ### Ana
 
 * Ativ 1- jvm: https://docs.google.com/document/d/15x1lukTlKPy_rb2_bfjPZtcWhB6t4Xz3TyAsst5KEqk/edit?usp=sharing
@@ -69,6 +70,7 @@
 * Ativ 8: TCC:https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
 * Ativ 9: Métodos java:https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
 * Ativ 10: Questões "Arquitetura de sistemas mobile":https://docs.google.com/document/d/1m7wnWTulEVxsoJjTN8zv258L5fjyXDVgupdn-1HJ12E/edit
+* Ativ 11: variaveis booleana e funções kotlin:https://github.com/anaju68/cadernoJava/wiki/caderninho.java
 
 
 
