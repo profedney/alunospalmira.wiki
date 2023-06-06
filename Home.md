@@ -66,7 +66,7 @@
 * Ativ 7: Mole Mash: https://github.com/anaju68/cadernoJava/blob/main/moleMash.apk
 * Ativ 8: TCC:https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
 * Ativ 9: Métodos java:https://github.com/anaju68/cadernoJava/blob/main/m%C3%A9todos%20java
-* Ativ 10: Questões "Arquitetura de sistemas mobile": https://docs.google.com/document/d/1m7wnWTulEVxsoJjTN8zv258L5fjyXDVgupdn-1HJ12E/edit?usp=sharing
+* Ativ 10: Questões "Arquitetura de sistemas mobile": https://docs.google.com/document/d/1m7wnWTulEVxsoJjTN8zv258L5fjyXDVgupdn-1HJ12E/edit
 
 
 
