@@ -339,6 +339,7 @@
 * Ativ 7-MOLE MASH(MITAPPINVENTOR):
 * Ativ 8-TCC:
 * Ativ 9-CADERNO JAVA METODOS:https://replit.com/@threi085/metodos-java?v=1
+* Ativ 10-QUESTOES:https://docs.google.com/document/d/1UBOI0jTyKCJbZ_OqXDB13w4aKOBcHNjS-SSBbGr4L70/edit?usp=sharing
 ### Wagner
 
 * Ativ 1:https:https://docs.google.com/document/d/1NnGt6lduOWPDRz7iEwi3qGE-yV4P6MSHidrMFkvWGws/edit?usp=sharing
