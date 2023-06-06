@@ -288,7 +288,7 @@
 
 * Ativ 2: caderno JAVA https://github.com/NICKAOO/caderno-Java
 
-* Ativ 3:
+* Ativ 3: Aplicativo-Hello: https://github.com/NICKAOO/Hello
 
 * Ativ 4 Ballbounce: https://github.com/NICKAOO/Ballbounce
 
