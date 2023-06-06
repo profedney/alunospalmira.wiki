@@ -78,8 +78,8 @@
 * Ativ 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
 * Ativ 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Mole_Mash.apk
 * Ativ 8 - TCC
-* Atv 9 -
- s.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing
+* Atv 9 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
+* Ativ - 
 
 ### Deivid
 
