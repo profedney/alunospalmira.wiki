@@ -40,6 +40,7 @@
 * ativ 6- Questões: https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/edit
 * ativ 7- Mole Mash:https://github.com/amandaanaju23/cadernoJava/blob/main/Mole_Mash.apk
 * ativ 8- TCC:https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
+* ativ 9- https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
 * ativ 10- Questões:https://docs.google.com/document/d/1iVPPzwIYWFiISwkZ3lO_XuulvphyPMUqVWF8DwxO1oE/edit
 
 ### Amanda T
