@@ -219,11 +219,16 @@
 
 ### Kauan A
 
-* Ativ 1: 
-* caderno java : https://github.com/KAUAN7CR7/cadernojava/wiki
-* gatinho : https://github.com/KAUAN7CR7/cadernojava/blob/main/HelloPurr.apk
-* bolinha : https://github.com/KAUAN7CR7/cadernojava/blob/main/DigitalDoodle.apk
-* desenho : https://github.com/KAUAN7CR7/cadernojava/blob/main/BallBounce.apk
+* Atv 1: 
+* Atv 2 : https://github.com/KAUAN7CR7/cadernojava/wiki
+* Atv 3 : https://github.com/KAUAN7CR7/cadernojava/blob/main/HelloPurr.apk
+* Atv 4 : https://github.com/KAUAN7CR7/cadernojava/blob/main/DigitalDoodle.apk
+* Atv 5 : https://github.com/KAUAN7CR7/cadernojava/blob/main/BallBounce.apk
+* Atv 6 : https://docs.google.com/document/d/1__wjAuOvhP4cQbpcsukJJHYzUIRNNAxs2XCjHCNHJ7M/edit#heading=h.gjdgxs
+* Atv 7 : 
+* Atv 8 : https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit
+* Atv 9 : https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(5).kt
+* Atv 10 : https://docs.google.com/document/d/1PyUguzHvNHLVmtyACFIcU1mQAD7oRYu-W5TyZtHhJdA/edit
 
 ### Kauan E
 
