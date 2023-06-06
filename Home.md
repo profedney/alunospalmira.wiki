@@ -76,15 +76,16 @@
 * Ativ 4 - https://github.com/xxBrunisxx/CadernoJAVA
 * Ativ 5 - https://github.com/xxBrunisxx/CadernoJAVA
 * Ativ 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
-* Ativ 7 - 
+* Ativ 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
 * Ativ 8 - TCC
-* Ativ 9 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
 * Ativ 10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing
 
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
 * Caderno Java: https://github.com/Rabelaqbv/caderno-java-minelli/wiki
+* Atv3 miau: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/gi.apk
+* Atv4 bola: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/BallBounce.apk
 * Atv5: https://github.com/Rabelaqbv/Main.Java/blob/main/main.kt
 
 
@@ -201,7 +202,7 @@
 * Ativ 5: https://github.com/lopeslima/caderno-java-lopes/blob/main/DigitalDooBle.apk
 * https://github.com/lopeslima/caderno-java-lopes/blob/main/main.kt
 * Ativ 6: https://docs.google.com/document/d/1YB8QE6dnlMiRuBdojZ4NNufEL62UF_G7VqBMnFhgRF0/edit?usp=sharing
-* Ativ 7: https://github.com/lopeslima/caderno-java-lopes/blob/main/molesmach.apk
+* Ativ 7:
 * Ativ 8: https://docs.google.com/document/d/1Eu8kHXu7z5D65oalY_hf1i3N5P7a6uKj/edit?usp=sharing&ouid=114820920047374036547&rtpof=true&sd=true
 * Ativ 9: https://github.com/lopeslima/cadernojava/blob/main/Main.java
 * Ativ 10: https://docs.google.com/document/d/1JyTdShfm6g_E47hpIf7C_kalmqaDl_yyGx_0-92YpaM/edit?usp=sharing
@@ -239,17 +240,17 @@
 
 ### Lucas
 
-* Atividade 1 - JVM: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
-* Atividade 2 - Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
-* Atividade 3 - Aplicativo "Hello": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
-* Atividade 4 - Aplicativa "Ball Bounce": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
-* Atividade 5 - Aplicativo "Doodle App": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
-* Atividade 6 - Questionário Java: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
-* Atividade 7 - Aplicativo "Mole Mash": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
-* Atividade 8 - TCC: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit
-* Atividade 9 - Exemplo de Métodos em Java: https://replit.com/@PortalSoap/JavaMethods?v=1#Main.java
-* Atividade 10 - Questionário "Arquitetura de Sistemas Mobile": https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
-
+* Pesquisa JVM: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
+* Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
+* Primeiro Aplicativo: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
+* Tipos de Dados Java: https://replit.com/@PortalSoap/java-data-types?v=1
+* Ball Bouncer: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
+* Tipos de Dados Kotlin: https://replit.com/@PortalSoap/hello-kotlin?v=1
+* Doodle App: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
+* Questionário JAVA: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
+* Mole Mash: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
+* Métodos Java: https://replit.com/@PortalSoap/JavaMethods?v=1
+* Questionário sobre Arquitetura de Sistemas Mobile: https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
 
 ### Melissa
 
@@ -328,11 +329,11 @@
 
 ### Thiago D
 
-* Ativ 1 JVM: https://docs.google.com/document/d/1vxZg0H_vcZMMyeGJpjKDVx-8JHw18GfrheXdLpaoTmo/edit?usp=sharing
+* Ativ 1: https://docs.google.com/document/d/1vxZg0H_vcZMMyeGJpjKDVx-8JHw18GfrheXdLpaoTmo/edit?usp=sharing
 * Ativ 2 CadernoJava: https://github.com/thiiagodantas/CadernoJava/wiki/_new
 * Ativ 3 App: https://github.com/thiiagodantas/appandroid
 * Ativ 4 jogo bolinha: https://github.com/thiiagodantas/CadernoJava
-* Ativ 5 Digital Doudle : https://github.com/thiiagodantas/CadernoJava/blob/main/DigitalDoodle.apk
+* Ativ 5: https://github.com/thiiagodantas/CadernoJava
 * Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
 * Ativ 7 Mole Mash: https://github.com/thiiagodantas/CadernoJava/blob/main/Mole_Mash.apk
 * Ativ 8 TCC: https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit
