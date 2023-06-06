@@ -63,6 +63,8 @@
 * Ativ 5: DigitalDoodle: https://github.com/anaju68/cadernoJava/blob/main/DigitalDoodle.apk
 * Ativ 6: Questões: https://docs.google.com/document/d/1fuchE0rJXSpSlLO31SIyaRUz-SKiQmhyVs64F-ERyek/edit?usp=sharing
 * Ativ 7: Mole Mash: https://github.com/anaju68/cadernoJava/blob/main/moleMash.apk
+* Ativ 8: TCC:https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
+
 
 ### Bruna
 
