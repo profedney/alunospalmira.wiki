@@ -211,7 +211,7 @@
 * Ativ 5: https://github.com/lopeslima/caderno-java-lopes/blob/main/DigitalDooBle.apk
 * https://github.com/lopeslima/caderno-java-lopes/blob/main/main.kt
 * Ativ 6: https://docs.google.com/document/d/1YB8QE6dnlMiRuBdojZ4NNufEL62UF_G7VqBMnFhgRF0/edit?usp=sharing
-* Ativ 7:
+* Ativ 7: https://github.com/lopeslima/caderno-java-lopes/blob/main/molesmach.apk
 * Ativ 8: https://docs.google.com/document/d/1Eu8kHXu7z5D65oalY_hf1i3N5P7a6uKj/edit?usp=sharing&ouid=114820920047374036547&rtpof=true&sd=true
 * Ativ 9: https://github.com/lopeslima/cadernojava/blob/main/Main.java
 * Ativ 10: https://docs.google.com/document/d/1JyTdShfm6g_E47hpIf7C_kalmqaDl_yyGx_0-92YpaM/edit?usp=sharing
