@@ -103,6 +103,8 @@
 
 * Ativ 1: https://docs.google.com/document/d/1PMpJJ1xycfH1-IH5J1MkcsIAusoDhy75LuFlwAYjlzo/edit?usp=sharing
 * Caderno Java: https://github.com/GLzinhu/Caderno-Java/wiki
+* Ativ 3: Miau:https://github.com/GLzinhu/Caderno-Java/blob/main/test.apk
+* Ativ 4: BallBaounce:https://github.com/GLzinhu/Caderno-Java/blob/main/BallBounce.apk
 * Ativ 5: DigitalDoodle: https://github.com/GLzinhu/Caderno-Java/blob/main/DigitalDoodle%20(1).apk
 * ativ 6: https://docs.google.com/document/d/1CcORnn-vfKYzdG7T_IF9TI3xxEcCT-rBT95UPfqRSWI/edit?usp=sharing
 * ativ 7: https://github.com/GLzinhu/Caderno-Java/blob/main/MoleMash.apk
