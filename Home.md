@@ -281,11 +281,9 @@
 
 * Ativ 1: https://docs.google.com/document/d/1rl2rXzOWTHLrAXRvgrNebp5O10z4Zk80HJ2ONKWEaTI/edit?usp=sharing
 
-* caderno JAVA https://github.com/NICKAOO/caderno-Java
+* Ativ 2: caderno JAVA https://github.com/NICKAOO/caderno-Java
 
-* Ativ 2: https://replit.com/@NICKAOO1/Entrada-de-dados?v=1
-
-* Ativ 2: https://github.com/NICKAOO/test.apk
+* Ativ 3:
 
 * Ativ 4 Ballbounce: https://github.com/NICKAOO/Ballbounce
 
