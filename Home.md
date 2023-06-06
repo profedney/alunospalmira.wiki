@@ -244,7 +244,7 @@
 * Ativ. 2 - Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
 * Ativ. 3 - Aplicativo "Hello": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
 * Ativ. 4 - Aplicativa "Ball Bounce": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
-* Ativ. - Aplicativo "Doodle App": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
+* Ativ. 5 - Aplicativo "Doodle App": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
 * Ativ. 6 - Questionário Java: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
 * Ativ. 7 - Aplicativo "Mole Mash": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
 * Ativ. 8 - TCC: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit
