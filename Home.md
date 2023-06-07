@@ -112,7 +112,8 @@
 * Ativ 8: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
 * Ativ 9: https://github.com/kung332/cad-java/blob/main/MetodosJ.java
 * ATIV 10: https://docs.google.com/document/d/17qJZjLHcDFW92I9z5Q0OlY-PBfhB5-pAinyvqZz9bUw/edit?usp=sharing
-* Ativ 11 variaveis booleanas e funçoes: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-006-06-06-23
+* Ativ 11 variaveis booleanas e funções: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-006-06-06-23
+* Ativ 12 FunçõesK: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-007-07-06-23
 
 ### Gabriel R
 
