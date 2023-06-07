@@ -335,6 +335,7 @@
 * Ativ 8 - TCC: https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
 * Ativ 9 - Caderno Java Métodos: https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
 * Ativ 10 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZchfGnLagpGjUEZUSfrjCcBJCgiEhe_DjVVnneQVeyl7A?e=qDimLz
+* Ativ 11 - Variaveis Booleanas e Funçoes Kotlin: https://github.com/Nego-05/Caderno_Java/wiki
 
 ### Raquel
 
