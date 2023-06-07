@@ -57,6 +57,7 @@
 * Atv 9 - https://github.com/amanda2363/yea/blob/main/Main.java
 * Atv 10 - https://docs.google.com/document/d/1i4tuU9xIFQuw2mrSF7JLJWoMj9PavbN-VMdPe40gzCY/edit?usp=sharing
 * Atv 11 - https://github.com/amanda2363/yea/wiki
+* Atv 12 - https://github.com/amanda2363/yea/blob/main/main.kt
 
 ### Ana
 
