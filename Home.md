@@ -248,6 +248,7 @@
 * ativ 8-TCC-https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit#
 * ativ 9-Metodos Java-https://github.com/enthony17/CADERNO-JAVA/wiki
 * ativ 10-Questões- https://docs.google.com/document/d/17PX8S4_69pv04f8n8KJrNweu7LsIph3u3YnewP696fM/edit?usp=sharing
+* ativ 11 - variáveis ​​booleanas e funções kotlin:
 
 ### Kaue
 * Ativ 1 - JVM :https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
