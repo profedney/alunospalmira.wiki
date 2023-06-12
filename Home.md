@@ -58,7 +58,6 @@
 * Atv 10 - https://docs.google.com/document/d/1i4tuU9xIFQuw2mrSF7JLJWoMj9PavbN-VMdPe40gzCY/edit?usp=sharing
 * Atv 11 - https://github.com/amanda2363/yea/wiki
 * Atv 12 - https://github.com/amanda2363/yea/blob/main/main.kt
-* Atv 13 - https://docs.google.com/document/d/1N0uySQ95RYkXcvxIqGHIs0mCb65BLGgWEDLvX1B6wW0/edit?usp=sharing
 
 ### Ana
 
@@ -411,6 +410,7 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * Ativ 8-TCC:https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?rtime=VSPdlctm20g
 * Ativ 9-CADERNO JAVA METODOS:https://replit.com/@threi085/metodos-java?v=1
 * Ativ 10-QUESTOES:https://docs.google.com/document/d/1UBOI0jTyKCJbZ_OqXDB13w4aKOBcHNjS-SSBbGr4L70/edit?usp=sharing
+* ATIV 13- QUESTOES:https://docs.google.com/document/d/12D67BK-xYKoOuf7MmeUkpXHe0Qco9e0RIr6h0GfD3RU/edit#
 ### Wagner
 
 * Ativ 1:https:https://docs.google.com/document/d/1NnGt6lduOWPDRz7iEwi3qGE-yV4P6MSHidrMFkvWGws/edit?usp=sharing
