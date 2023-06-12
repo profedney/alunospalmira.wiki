@@ -121,6 +121,9 @@
 * Ativ 11 variaveis booleanas e funções: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-006-06-06-23
 * Ativ 12 FunçõesK: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-007-07-06-23
 * Ativ 13: https://docs.google.com/document/d/1tpz__WPOMSTMnlNksPqYBfaURV6hhS6ASds13TpLfxc/edit?usp=sharing
+* Ativ 14 ClassesK2: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-008-12-06-23
+
+
 
 ### Gabriel R
 
