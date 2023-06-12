@@ -30,7 +30,7 @@
 * Ativ 8- TCC : https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing<br/>
 * Ativ 9 - metódos : https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java<br/>
 *Ativ 10 - respostas :https://docs.google.com/document/d/1iuVCjw5CXdXrKNpZwKaLQIONcgc06fLpNV7BtxPZxKo/edit?usp=sharing <br/>
-* Ativ 11 - variáveis booleanas e funçoes kotlin:https://github.com/profedney/cadernojava/wiki
+* Ativ 11 - variáveis booleanas e funções: https://github.com/jezrreloriginal/-java/blob/main/variaveisbolleana.kt
 * Ativ 12 - Respostas :  https://docs.google.com/document/d/1WncYfDB-62RNlIPDTMScnYz12oaUXQxUwGbrp8oIP-E/edit?usp=sharing
 ### Amanda G
 
