@@ -263,9 +263,7 @@
 * ativ 10-Questões- https://docs.google.com/document/d/17PX8S4_69pv04f8n8KJrNweu7LsIph3u3YnewP696fM/edit?usp=sharing
 * ativ 11 - variáveis ​​booleanas e funções kotlin-https://github.com/enthony17/CADERNO-JAVA/blob/main/fun%C3%A7oeskt3.kt
 * ativ 12-funções kotlin2-https://github.com/enthony17/CADERNO-JAVA/blob/main/funçoeskt3.kt
-* ativ 13-Questões- https://docs.google.com/document/d/147IKVOJts-TaAiZiruaBvK0NVGURAa-iinlnrfNYxLc/edit
-
-### Kaue
+* ativ 13-Questões- https://docs.google.com/document/d/147IKVOJts-TaAiZiruaBvK0NVGURAa-iinlnrfNYxLc/edit?usp=sharing
 * Ativ 1 - JVM :https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
 * Ativ 2 - CADERNO JAVA :https://github.com/K44aue/anata-oes-java
 * Ativ 3 - MITAPP Hello:https://github.com/K44aue/miai22-app/blob/main/jogo2.apk
