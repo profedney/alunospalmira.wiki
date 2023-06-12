@@ -313,7 +313,8 @@
 * Ativ 9:https://github.com/lopeslima/cadernojava/blob/main/Main%20(1).java
 * Ativ 10:https://docs.google.com/document/d/13ZfEIP24zKo7Tt4tJt88IDz-0YzjDxQa2zQZP71pOIc/edit?usp=sharing
 * Ativ 11: https://github.com/lopeslima/cadernojava/wiki
-* Ativ 12 Questões : https://docs.google.com/document/d/11onHOdw98NNHHhuqJVOu_gdU6c1zeOGOlPJfuv__x3A/edit?usp=sharing
+* Ativ 12: https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20par%C3%A2metros.kt
+* Ativ 13 Questões : https://docs.google.com/document/d/11onHOdw98NNHHhuqJVOu_gdU6c1zeOGOlPJfuv__x3A/edit?usp=sharing
 
 ### Nicolas
 
