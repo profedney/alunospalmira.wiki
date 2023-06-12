@@ -423,3 +423,4 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * Ativ 8: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
 * Ativ 9: https://github.com/wagnerxciv/cadernojava/blob/main/m%C3%A9todos.java
 * aTIV 10: https://docs.google.com/document/d/1vzJeM2-2j49WQjVI_nzxXJudTt1yrUTCwAo7jb4viZ8/edit?usp=sharing
+* aTIV 13: https://docs.google.com/document/d/1tZcDIr3qI7C9Lf-yg_PRusCZ5bqderQPV4T33tSS5Oc/edit?usp=sharing
