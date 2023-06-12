@@ -396,6 +396,7 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * Ativ 9 Métodos Java: https://github.com/thiiagodantas/CadernoJava/blob/main/metodosj.java
 * Ativ 10 Questões: https://docs.google.com/document/d/1Os2Iljys6z7UOIE9wRPTp9DPJfwHFp2qinsMGTindmE/edit?usp=sharing
 * Ativ 11 - variaveis booleanas e funçoes: https://github.com/thiiagodantas/CadernoJava/wiki
+* Ativ 12 - https://docs.google.com/document/d/1lHwN2bKgA9FsJtrVFBkJf6neWGIIQTdTRaqrkPvSbTI/edit?usp=sharing
 
 ### Thiago R
 
