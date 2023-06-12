@@ -421,6 +421,7 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * Ativ 8-TCC:https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?rtime=VSPdlctm20g
 * Ativ 9-CADERNO JAVA METODOS:https://replit.com/@threi085/metodos-java?v=1
 * Ativ 10-QUESTOES:https://docs.google.com/document/d/1UBOI0jTyKCJbZ_OqXDB13w4aKOBcHNjS-SSBbGr4L70/edit?usp=sharing
+* Ativ 11-VARIAVEIS BOOLEANAS E FUNÇOES:https://github.com/threi085/caderno-java-novo2/wiki
 * ATIV 13- QUESTOES:https://docs.google.com/document/d/12D67BK-xYKoOuf7MmeUkpXHe0Qco9e0RIr6h0GfD3RU/edit#
 ### Wagner
 
