@@ -193,6 +193,7 @@
 * Atv 9 - https://github.com/CATATAU06/JAVA/blob/main/MetodosJ.java
 * Atv 10 - https://docs.google.com/document/d/12e00K4d8V-poR8rvy9Adh2lplJ7mgL9GT7W752ERRos/edit?usp=sharing
 * Atv 11 - https://github.com/CATATAU06/JAVA/blob/main/funcoesk.kt
+
 ### J Gomes
 
 * Ativ 1 - https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
@@ -206,6 +207,7 @@
 * Ativ 9 - Caderno Java Métodos: https://github.com/gomona157/cadernojava/blob/main/metodojava.java
 * Ativ 10 - https://docs.google.com/document/d/1DtN9aLk5d9ocQiNmDDx6RtnyiNFWqQ-_dssEnUuwqjM/edit
 * Ativ 11 - https://github.com/gomona157/cadernojava/wiki
+* Ativ 12 - https://github.com/gomona157/cadernojava/blob/main/fun%C3%A7oes2.kt
 * Ativ 13 - https://docs.google.com/document/d/1q8CyHjf7uNRDhPwxjn_InniQ4CqGeU0DaIPCblSRwSM/edit#
 
 ### J Brunetti
