@@ -45,7 +45,8 @@
 * ativ 9- Metodos:https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
 * ativ 10- Questões:https://docs.google.com/document/d/1iVPPzwIYWFiISwkZ3lO_XuulvphyPMUqVWF8DwxO1oE/edit
 * ativ 11- Variáveis ​​Booleanas e Funções Kotlin:https://github.com/amandaanaju23/cadernoJava
-* ATV 12 - Respostas : https://docs.google.com/document/d/1WncYfDB-62RNlIPDTMScnYz12oaUXQxUwGbrp8oIP-E/edit?usp=sharing
+* ativ 12- Questões: https://docs.google.com/document/d/1HZbVE8mAEz5WBvKobsC197sy_2sQ1DWeynZ4IkEPzmU/edit?usp=sharing
+
 ### Amanda T
 * Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
 * Atv 2 - https://docs.google.com/document/d/18QU86CJ0mB8QiSY1xUO-7CuvpQ56W2d1r7tyZNIA4nc/edit#heading=h.cjwp2n26pqqo
