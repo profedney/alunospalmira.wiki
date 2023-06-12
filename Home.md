@@ -368,6 +368,7 @@
 * at11 variaveis e funçoes kt: https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
 https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * at 12- https://github.com/kekeldaquebrada/cadernojava/blob/main/funcoes3kt
+* at 13: https://docs.google.com/document/d/1_1YCAlvpBD9cTQfTiIXLnwMRw9e97Jy3wpv6Ds4NjHc/edit?usp=sharing
 ### Rayssa
 
 * Ativ 1:
