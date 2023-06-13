@@ -186,8 +186,8 @@
 * Ativ 1- https://docs.google.com/document/d/1_DLodXOl8DiYu1VKDOLiZHD70FDB60rL-_HhIbyzrEQ/edit?usp=sharing
 * Ativ 2- CADERNO JAVA: https://github.com/Rabelaqbv/Caderno-Java/wiki
 * Ativ 3- MITAPP hello : https://github.com/Rabelaqbv/JOGOMOBILE
-* Ativ 4- BallBounce: https://github.com/Rabelaqbv/Jogo-Caderno-Java
-* Ativ 5- DigitalDoodle: https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/BallBounce.apk
+* Ativ 4- BallBounce: https://github.com/Rabelaqbv/Mit-inventor/blob/main/BallBounce.apk
+* Ativ 5- DigitalDoodle:https://github.com/Rabelaqbv/Mit-inventor/blob/main/DigitalDoodle.apk
 * Ativ 6- Questões: https://docs.google.com/document/d/12FZ-CsuXQ6eV13QGAVOFioZHIb38xj2x5fz1PpW1yfs/edit
 * Ativ 7- Jogomolemach: https://github.com/Rabelaqbv/Jogomolemsh/blob/main/molesmach.apk
 * Ativ 8 - TCC
