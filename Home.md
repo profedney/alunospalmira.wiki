@@ -46,6 +46,7 @@
 * ativ 10- Questões:https://docs.google.com/document/d/1iVPPzwIYWFiISwkZ3lO_XuulvphyPMUqVWF8DwxO1oE/edit
 * ativ 11- Variáveis ​​Booleanas e Funções Kotlin:https://github.com/amandaanaju23/cadernoJava
 * ativ 12- Questões: https://docs.google.com/document/d/1HZbVE8mAEz5WBvKobsC197sy_2sQ1DWeynZ4IkEPzmU/edit?usp=sharing
+* ativ 13- Calculadora:https://github.com/amandaanaju23/cadernoJava/blob/main/calculadora.apk
 
 ### Amanda T
 * Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
