@@ -411,11 +411,12 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 
 * Ativ 1: https://docs.google.com/document/d/1G1YABkXRDRhD4y2h2AahAoz6WiKywXNLin4bwsrEp8U/edit?usp=sharing
 * caderno java:https://github.com/thaythay21/cadernojava/wiki
-* jogo hello:https://github.com/thaythay21/cadernojava/blob/main/HelloPurr.apk
-* atv 4: https://github.com/thaythay21/cadernojava
-* Atv 5 - Digital Dooodle:http://ai2.appinventor.mit.edu/#6330872604000256
-* Atv 9 -https://github.com/thaythay21/cadernojava/blob/main/Metodojava
-* Atv 10 -
+* jogo hello- https://github.com/thaythay21/cadernojava/blob/main/HelloPurr.apk
+* atv 4-  https://github.com/thaythay21/cadernojava
+* Atv 5- Digital Dooodle:http://ai2.appinventor.mit.edu/#6330872604000256
+* Atv 6- https://docs.google.com/document/d/1za4vZGETrYl5nY3fL3HAXlmWD5zesqccy0YuonjFiUs/edit
+* Atv 9- https://github.com/thaythay21/cadernojava/blob/main/Metodojava
+* Atv 10- 
 * Atv 11-
 * Atv 12-
 
