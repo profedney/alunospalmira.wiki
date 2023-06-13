@@ -213,9 +213,9 @@
 ### J Gomes
 
 * Ativ 1 - https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
-* Ativ 2 - CADERNO JAVA:https://github.com/gomona157/cadernojava/wiki
-* Ativ 3 - mit app interverto hello :https://github.com/gomona157/gomes.miaw
-* Ativ 4 - MITAPP Ball:https://github.com/gomona157/gomes.estrela
+* Ativ 2 - https://github.com/gomona157/cadernojava/wiki
+* Ativ 3 - https://github.com/gomona157/gomes.miaw
+* Ativ 4 - https://github.com/gomona157/gomes.estrela
 * Ativ 5- https://github.com/gomona157/cadernojava/blob/main/Digitaldoodle.apk
 * Ativ 6 - https://docs.google.com/document/d/1X_7gjzngYdh2HKo4CpyOf9bLGJ_MwHtI5GWe3RO9n-I/edit
 * Ativ 7 - https://github.com/gomona157/cadernojava/blob/main/Digitaldoodle%20(4).apk
@@ -225,6 +225,7 @@
 * Ativ 11 - https://github.com/gomona157/cadernojava/wiki
 * Ativ 12 - https://github.com/gomona157/cadernojava/blob/main/fun%C3%A7oes2.kt
 * Ativ 13 - https://docs.google.com/document/d/1q8CyHjf7uNRDhPwxjn_InniQ4CqGeU0DaIPCblSRwSM/edit#
+* Ativ 14 - https://github.com/gomona157/cadernojava/blob/main/Calculadora.apk
 
 ### J Brunetti
 
