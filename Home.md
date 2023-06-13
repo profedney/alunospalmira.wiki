@@ -309,6 +309,7 @@
 * Ativ. 9 - Exemplo de Métodos em Java: https://replit.com/@PortalSoap/JavaMethods?v=1#Main.java
 * Ativ. 10 - Questionário "Arquitetura de Sistemas Mobile": https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
 * Ativ. 13 - Questionário "Padrões de Design Mobile": https://docs.google.com/document/d/1j8vh7l1iOynTcpaBIH0N6TS3fquZuI04k1LNYzP0A5s/edit?usp=sharing
+* Ativ. 14 - Calculadora de Soma: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/SumApp.apk
 
 ### Melissa
 
