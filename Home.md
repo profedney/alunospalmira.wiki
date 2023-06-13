@@ -97,6 +97,7 @@
 * Ativ10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing 
 * Ativ13 - https://docs.google.com/document/d/19TRqEJ4cIKMTam4baA5W_4iBNS3m81py4o7YBU8f89o/edit?usp=sharing
 * Atv 14 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
+
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
@@ -112,7 +113,8 @@
 * Atv11: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv11
 2-https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv11trueorfalse
 * Atv12: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv12
-* Atv 14: https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
+* Atv14: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/Calculadora_minelli.apk
+
 ### Gabriel H
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
