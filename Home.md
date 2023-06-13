@@ -101,18 +101,32 @@
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
+
 * Caderno Java: https://github.com/Rabelaqbv/caderno-java-minelli/wiki
+
 * Atv3 miau: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/gi.apk
+
 * Atv4 bola: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/BallBounce.apk
+
 * Atv5: https://github.com/Rabelaqbv/Main.Java/blob/main/main.kt
+
 * Atv6: https://docs.google.com/document/d/1mwdJ6doHsaKaTujwiMW1rFYCdJLEoYwbTHHlQJeX5fs/edit?usp=sharing
+
 * Atv7: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/Mole_Mash.apk
+
 * Atv8: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit
+
 * Atv9: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv9
+
 * Atv10: https://docs.google.com/document/d/1PVFPMV0QtJAb0EUHL92S93G2sfhNOBRm-B90Hg8eq5A/edit?usp=sharing
+
 * Atv11: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv11
 2-https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv11trueorfalse
+
 * Atv12: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv12
+
+* Atv13: https://docs.google.com/document/d/1AgsIxhYac_Hk1mF0X-M5fx99r4E_F6OD3Hr6D0-EbOQ/edit?usp=sharing
+
 * Atv14: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/Calculadora_minelli.apk
 
 ### Gabriel H
