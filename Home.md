@@ -227,7 +227,7 @@
 * Ativ 8- TCC: https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
 * Ativ 9- Caderno Java Métodos: https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
 * Ativ 10- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EfXi0ixew2FHqOJSc1FItGsBeL5IUn6q9d1QpsERHwxf4w?e=Xwh25a
-*Ativ 12- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZWomi2d73hDjJHnhVGIgy0B3q3swzYFnO1z31xK9yJ8Hg?e=86XJqJ
+* Ativ 12- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZWomi2d73hDjJHnhVGIgy0B3q3swzYFnO1z31xK9yJ8Hg?e=86XJqJ
 
 ### J Lopes
 
@@ -376,6 +376,7 @@
 * Ativ 10 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZchfGnLagpGjUEZUSfrjCcBJCgiEhe_DjVVnneQVeyl7A?e=qDimLz
 * Ativ 11 - Variaveis Booleanas e Funçoes Kotlin: https://github.com/Nego-05/Caderno_Java/wiki
 * Ativ 12 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EUyC3JhFLK9DhXiPaKvMZC0BRh2zADxKcImoTjZLLOu3Sw?e=nImxAa
+* Ativ 13 - Classek2: https://github.com/Nego-05/Caderno_Java/blob/main/classek2.kt
 ### Raquel
 
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
