@@ -387,6 +387,7 @@
 * Ativ 12 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EUyC3JhFLK9DhXiPaKvMZC0BRh2zADxKcImoTjZLLOu3Sw?e=nImxAa
 * Ativ 13 - Classek2: https://github.com/Nego-05/Caderno_Java/blob/main/classek2.kt
 ### Raquel
+* Ativ 14 - MITAPP Calculadora: https://github.com/Nego-05/Caderno_Java/blob/main/Calculadora.apk
 
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
 * at2-caderno java:https://github.com/kekeldaquebrada/cadernojava/wiki/_new
