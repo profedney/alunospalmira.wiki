@@ -394,6 +394,7 @@
 https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * at 12- https://github.com/kekeldaquebrada/cadernojava/blob/main/funcoes3kt
 * at 13: https://docs.google.com/document/d/1_1YCAlvpBD9cTQfTiIXLnwMRw9e97Jy3wpv6Ds4NjHc/edit?usp=sharing
+* AT 14 CALCULADORA:https://github.com/kekeldaquebrada/appandroid/blob/main/Calculadora.apk
 ### Rayssa
 
 * Ativ 1:
