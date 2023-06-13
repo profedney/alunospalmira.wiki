@@ -330,6 +330,7 @@
 * Ativ 12: https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20par%C3%A2metros.kt
 * Ativ 13 Questões : https://docs.google.com/document/d/11onHOdw98NNHHhuqJVOu_gdU6c1zeOGOlPJfuv__x3A/edit?usp=sharing
 * Ativ 14 : https://github.com/lopeslima/cadernojava/blob/main/calculadora.apk
+
 ### Nicolas
 
 * Ativ 1: https://docs.google.com/document/d/1rl2rXzOWTHLrAXRvgrNebp5O10z4Zk80HJ2ONKWEaTI/edit?usp=sharing
