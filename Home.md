@@ -108,7 +108,7 @@
 * Atv11: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv11
 2-https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv11trueorfalse
 * Atv12: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv12
-
+* Atv 14: https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
 ### Gabriel H
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
