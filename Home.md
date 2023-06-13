@@ -375,7 +375,7 @@
 * Ativ 9 - Caderno Java Métodos: https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
 * Ativ 10 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZchfGnLagpGjUEZUSfrjCcBJCgiEhe_DjVVnneQVeyl7A?e=qDimLz
 * Ativ 11 - Variaveis Booleanas e Funçoes Kotlin: https://github.com/Nego-05/Caderno_Java/wiki
-
+* Ativ 12 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EUyC3JhFLK9DhXiPaKvMZC0BRh2zADxKcImoTjZLLOu3Sw?e=nImxAa
 ### Raquel
 
 * Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
