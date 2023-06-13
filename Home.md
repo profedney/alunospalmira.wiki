@@ -165,6 +165,7 @@
 * Ativ 9:https://github.com/blackwindow0000/cadernojava/blob/main/Metodojv
 * Ativ 10:https://docs.google.com/document/d/1IFm_OcqSM69BzkY-pwZ3tJHAh7g37prhMqxHPusioVY/edit?usp=sharing
 * Ativ 12:https://docs.google.com/document/d/14WhjqOUMAv1576DIKFS70vgAOnm8Lhd0YoctKNmpgrw/edit?usp=sharing
+* Ativ 11:https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
 * Ativ 13:https://github.com/blackwindow0000/cadernojava/blob/main/classekt2
 * Ativ 14:https://github.com/blackwindow0000/appandroid/blob/main/Calculadora.apk
 
