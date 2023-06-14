@@ -33,9 +33,9 @@
 *Ativ 10 - respostas :https://docs.google.com/document/d/1iuVCjw5CXdXrKNpZwKaLQIONcgc06fLpNV7BtxPZxKo/edit?usp=sharing <br/>
 * Ativ 11 - variáveis booleanas e funções: https://github.com/jezrreloriginal/-java/blob/main/variaveisbolleana.kt
 * Ativ 12 - Respostas :  https://docs.google.com/document/d/1WncYfDB-62RNlIPDTMScnYz12oaUXQxUwGbrp8oIP-E/edit?usp=sharing
-* ATIV 13 : CALCULADORA : https://github.com/jezrreloriginal/CAL/blob/main/calculadora.apk
+* Ativ 13 : CALCULADORA : https://github.com/jezrreloriginal/CAL/blob/main/calculadora.apk
 ### Amanda G
-
+* Atv 15 : calculadora Kotlin : https://github.com/jezrreloriginal/-java/blob/main/14/06
 * ativ 1- JVM: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
 * ativ 2- Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
 * ativ 3- Mit app inverto hello:https://github.com/amandaanaju23/appandroid
