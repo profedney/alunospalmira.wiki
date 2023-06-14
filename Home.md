@@ -418,6 +418,8 @@
 * Ativ 11 - Variaveis Booleanas e Funçoes Kotlin: https://github.com/Nego-05/Caderno_Java/wiki
 * Ativ 12 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EUyC3JhFLK9DhXiPaKvMZC0BRh2zADxKcImoTjZLLOu3Sw?e=nImxAa
 * Ativ 13 - Classek2: https://github.com/Nego-05/Caderno_Java/blob/main/classek2.kt
+* ATiv 14 - Inputk: https://github.com/Nego-05/Caderno_Java/commit/fc875de73d55bd490d3ac43cf6935ab1ad2eae0f
+
 ### Raquel
 * Ativ 14 - MITAPP Calculadora: https://github.com/Nego-05/Caderno_Java/blob/main/Calculadora.apk
 
