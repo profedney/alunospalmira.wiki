@@ -478,6 +478,7 @@ inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 * Ativ 12 - https://docs.google.com/document/d/1lHwN2bKgA9FsJtrVFBkJf6neWGIIQTdTRaqrkPvSbTI/edit?usp=sharing
 * Ativ 13 Calculadora: https://github.com/thiiagodantas/CadernoJava/blob/main/Calculadora.apk
 * Ativ 14: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadora
+input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 
 ### Thiago R
 
