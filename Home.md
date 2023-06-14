@@ -526,3 +526,4 @@ input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 * ativ 12: https://github.com/wagnerxciv/cadernojava/blob/main/main%20(1).kt
 * aTIV 13: https://docs.google.com/document/d/1tZcDIr3qI7C9Lf-yg_PRusCZ5bqderQPV4T33tSS5Oc/edit?usp=sharing
 * Ativ 14: https://github.com/wagnerxciv/cadernojava/blob/main/Classes%20K2.kt
+* Ativ 15: https://github.com/wagnerxciv/cadernojava/blob/main/inputK.kt
