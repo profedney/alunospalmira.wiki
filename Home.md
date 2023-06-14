@@ -207,6 +207,11 @@
 * ATiv 8 - TCC : https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit#heading=h.gjdgxs
 * Ativ 9 - Caderno JAVA Métodos : https://github.com/Gigiboia/Caderno-Java/blob/main/Main%20(1).java
 * Ativ 10 - https://docs.google.com/document/d/1huOn-r1Opaxk5JQ4DmMpsopavJyZDNwv2keGi6RMycQ/edit
+* Ativ 11 - 
+* Ativ 12 - 
+* Ativ 13 -
+* Ativ 14 - http://ai2.appinventor.mit.edu/?locale=pt_BR#4853803722342400
+* Ativ 15 - https://replit.com/@GiovannaRodri15/inputk-kt
 
 ### Isabelly
 
