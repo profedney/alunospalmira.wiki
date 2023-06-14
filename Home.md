@@ -153,6 +153,7 @@
 * Ativ 13: https://docs.google.com/document/d/1tpz__WPOMSTMnlNksPqYBfaURV6hhS6ASds13TpLfxc/edit?usp=sharing
 * Ativ 14 ClassesK2: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-008-12-06-23
 * Ativ 15 app calculadora: https://github.com/kung332/appmobili
+* Ativ 16 InputKt: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-010-14-06-23
 
 
 
