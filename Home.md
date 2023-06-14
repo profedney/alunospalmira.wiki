@@ -129,7 +129,7 @@
 
 * Atv14: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/Calculadora_minelli.apk
 
-*Atv15: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv15
+* Atv15: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv15
 
 ### Gabriel H
 
