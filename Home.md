@@ -498,20 +498,21 @@ input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 
 ### Thiago R
 
-* Ativ 1-JVM:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
-* Ativ 2-CADERNO JAVA:https://github.com/threi085/caderno-java-novo2/tree/main
-* Ativ 3-MITAPP HELOO:https://github.com/threi085/jogos-mobile/blob/main/gatinho.jfif
-* Ativ 4-MITAPP BALL:https://github.com/threi085/jogos-mobile
-* Ativ 5-DIGITAL DOODLE:https://github.com/threi085/jogos-mobile
-* Ativ 6-QUESTOES:https://docs.google.com/document/d/1HRuHRiVCA5fxV94UGegImXN9ZBvOBgYaEn4JxXrpA4U/edit?usp=sharing
-* Ativ 7-MOLE MASH(MITAPPINVENTOR):https://github.com/threi085/jogos-mobile/blob/main/atv_7.apk
-* Ativ 8-TCC:https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?rtime=VSPdlctm20g
-* Ativ 9-CADERNO JAVA METODOS:https://replit.com/@threi085/metodos-java?v=1
-* Ativ 10-QUESTOES:https://docs.google.com/document/d/1UBOI0jTyKCJbZ_OqXDB13w4aKOBcHNjS-SSBbGr4L70/edit?usp=sharing
-* Ativ 11-VARIAVEIS BOOLEANAS E FUNÇOES:https://github.com/threi085/caderno-java-novo2/wiki
-* Ativ 12-FUNÇOES KOTLIN:https://github.com/threi085/caderno-java-novo2/blob/main/funcoeskotlin.kt
+* Ativ 1- JVM:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
+* Ativ 2- CADERNO JAVA:https://github.com/threi085/caderno-java-novo2/tree/main
+* Ativ 3- MITAPP HELOO:https://github.com/threi085/jogos-mobile/blob/main/gatinho.jfif
+* Ativ 4- MITAPP BALL:https://github.com/threi085/jogos-mobile
+* Ativ 5- DIGITAL DOODLE:https://github.com/threi085/jogos-mobile
+* Ativ 6- QUESTOES:https://docs.google.com/document/d/1HRuHRiVCA5fxV94UGegImXN9ZBvOBgYaEn4JxXrpA4U/edit?usp=sharing
+* Ativ 7- MOLE MASH(MITAPPINVENTOR):https://github.com/threi085/jogos-mobile/blob/main/atv_7.apk
+* Ativ 8- TCC:https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?rtime=VSPdlctm20g
+* Ativ 9- CADERNO JAVA METODOS:https://replit.com/@threi085/metodos-java?v=1
+* Ativ 10- QUESTOES:https://docs.google.com/document/d/1UBOI0jTyKCJbZ_OqXDB13w4aKOBcHNjS-SSBbGr4L70/edit?usp=sharing
+* Ativ 11- VARIAVEIS BOOLEANAS E FUNÇOES:https://github.com/threi085/caderno-java-novo2/wiki
+* Ativ 12- FUNÇOES KOTLIN:https://github.com/threi085/caderno-java-novo2/blob/main/funcoeskotlin.kt
 * Ativ 13- QUESTOES:https://docs.google.com/document/d/12D67BK-xYKoOuf7MmeUkpXHe0Qco9e0RIr6h0GfD3RU/edit#
 * Ativ 14- CALCULADORA:https://github.com/threi085/jogos-mobile/blob/main/projeto_calculadora.apk
+* Ativ 15- CALCULADORA KT:https://github.com/threi085/caderno-java-novo2/wiki
 
 ### Wagner
 
