@@ -361,7 +361,8 @@
 * Ativ. 10 - Questionário "Arquitetura de Sistemas Mobile": https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
 * Ativ. 13 - Questionário "Padrões de Design Mobile": https://docs.google.com/document/d/1j8vh7l1iOynTcpaBIH0N6TS3fquZuI04k1LNYzP0A5s/edit?usp=sharing
 * Ativ. 14 - Calculadora de Soma: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/SumApp.apk
-
+* Ativ. 15 - Entrada de Dados: https://replit.com/@PortalSoap/InputKotlin?v=1#main.kt
+* Ativ. 16 - Equação de 2º Grau: https://replit.com/@PortalSoap/EquacaoSegundoGrauKotlin?v=1#main.kt
 ### Melissa
 
 * Ativ 1: https:https://docs.google.com/document/d/13QmCG-TMIeC3z1o0W0RklRSQjQcmZ7cCH8yDLUyUjTw/edit?usp=sharing
