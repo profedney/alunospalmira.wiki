@@ -460,6 +460,7 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * AT 14 CALCULADORA:https://github.com/kekeldaquebrada/appandroid/blob/main/Calculadora.apk
 * atv 15 :https://github.com/kekeldaquebrada/cadernojava/blob/main/calculadora
 inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
+* atv 16 equaçaok:https://github.com/kekeldaquebrada/cadernojava/blob/main/equa%C3%A7aoko
 
 ### Rayssa
 
