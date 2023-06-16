@@ -135,6 +135,8 @@
 
 * Atv15: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/atv15
 
+* Atv16: https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/equa%C3%A7%C3%A3o
+
 ### Gabriel H
 
 * Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
