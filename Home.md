@@ -497,7 +497,8 @@ inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 * Ativ 13 Calculadora: https://github.com/thiiagodantas/CadernoJava/blob/main/Calculadora.apk
 * Ativ 14: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadora
 input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
-
+* Ativ 15 equacoesk: https://github.com/thiiagodantas/CadernoJava/blob/main/equacaok
+ 
 ### Thiago R
 
 * Ativ 1- JVM:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
