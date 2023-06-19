@@ -346,6 +346,7 @@
 * Ativ 13 - Questionário: https://docs.google.com/document/d/1C8APqSJ5m7hssWAG8jNCO4VwmPQ3dsDFN5Layob1hPU/edit?usp=sharing
 * Ativ 14 - MITAPP Calculadora:https://github.com/K44aue/miai22-app/blob/main/calculadora.apk
 * Ativ 15 - https://replit.com/@K44aue/imput?v=1
+* Ativ 16 - Equação de segundo grau:https://replit.com/@K44aue/equacaosegundograu?v=1
 
 
 
