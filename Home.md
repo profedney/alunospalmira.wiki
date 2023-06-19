@@ -176,6 +176,7 @@
 * ativ 13:https://docs.google.com/document/d/1UUZWD9CQA7XExcFvxu52NiwiaUcndeIa8lJANEujU9w/edit?usp=sharing
 * ativ 14: Calculadora: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
 * ativ 15: calcladora kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
+* ativ 17: Equação kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/equa%C3%A7%C3%A3o2%C2%B0grau 
 
 
 ### Gabrielly
