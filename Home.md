@@ -514,6 +514,7 @@ inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 * Ativ 14: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadora
 input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 * Ativ 15 equacoesk: https://github.com/thiiagodantas/CadernoJava/blob/main/equacaok
+* Ativ 16 funcoes.k: https://github.com/thiiagodantas/CadernoJava/blob/main/raizes.k
  
 ### Thiago R
 
