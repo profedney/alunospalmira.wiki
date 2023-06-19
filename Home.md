@@ -331,7 +331,8 @@
 * ativ 12-funções kotlin2-https://github.com/enthony17/CADERNO-JAVA/blob/main/funçoeskt3.kt
 * ativ 13-Questões- https://docs.google.com/document/d/147IKVOJts-TaAiZiruaBvK0NVGURAa-iinlnrfNYxLc/edit?usp=sharing
 * ativ 14- Calculadora- https://github.com/enthony17/appandroid
-* ativ 15-https://github.com/enthony17/CADERNO-JAVA/wiki
+* ativ 15-https://github.com/enthony17/CADERNO-JAVA/blob/main/calculadorakotlin.kt
+* ativ 16-
 
 ### Kauê
 
