@@ -65,6 +65,7 @@
 * Atv 13 - https://docs.google.com/document/d/1N0uySQ95RYkXcvxIqGHIs0mCb65BLGgWEDLvX1B6wW0/edit?usp=sharing
 * Atv 14 - https://github.com/amanda2363/Calculadora/blob/main/Calculadora.apk
 * Atv 15 - https://github.com/amanda2363/yea/blob/main/main%20(2).kt
+* Atv 16 - https://github.com/amanda2363/yea/blob/main/equacaok
 
 ### Ana
 
