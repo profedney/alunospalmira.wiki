@@ -103,7 +103,7 @@
 * Ativ13 - https://docs.google.com/document/d/19TRqEJ4cIKMTam4baA5W_4iBNS3m81py4o7YBU8f89o/edit?usp=sharing
 * Atv 14 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
 * Atv 15 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Calculadora
-
+* Atv 16 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/RAIZES.K
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
