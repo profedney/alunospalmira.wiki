@@ -49,7 +49,7 @@
 * ativ 11- Variáveis ​​Booleanas e Funções Kotlin:https://github.com/amandaanaju23/cadernoJava
 * ativ 12- Questões: https://docs.google.com/document/d/1HZbVE8mAEz5WBvKobsC197sy_2sQ1DWeynZ4IkEPzmU/edit?usp=sharing
 * ativ 13- Calculadora:https://github.com/amandaanaju23/cadernoJava/blob/main/calculadora.apk
-https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
+* ativ 14- raizes equação 2° grau: https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
 
 ### Amanda T
 * Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
@@ -84,7 +84,7 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
 * Ativ 11: variaveis booleana e funções kotlin:https://github.com/anaju68/cadernoJava/wiki/caderninho.java
 * Ativ 12: questões:https://docs.google.com/document/d/1xdnGdDTZkzFDBjjBoG-8dDXCq02unmr_jP8nZXyXu3c/edit?usp=sharing
 * Ativ 13: app mit calculadora:https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
-* Ativ 14:https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
+* Ativ 14: raizes equação 2° grau https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
 
 
 
