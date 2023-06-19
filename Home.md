@@ -84,6 +84,7 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
 * Ativ 11: variaveis booleana e funções kotlin:https://github.com/anaju68/cadernoJava/wiki/caderninho.java
 * Ativ 12: questões:https://docs.google.com/document/d/1xdnGdDTZkzFDBjjBoG-8dDXCq02unmr_jP8nZXyXu3c/edit?usp=sharing
 * Ativ 13: app mit calculadora:https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
+* Ativ 14:https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
 
 
 
