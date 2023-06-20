@@ -92,10 +92,11 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 10: Questões "Arquitetura de sistemas mobile":https://docs.google.com/document/d/1iVPPzwIYWFiISwkZ3lO_XuulvphyPMUqVWF8DwxO1oE/edit?usp=sharing
 * Ativ 11: variaveis booleana e funções kotlin:https://github.com/anaju68/cadernoJava/wiki/caderninho.java
 * Ativ 12: questões:https://docs.google.com/document/d/1xdnGdDTZkzFDBjjBoG-8dDXCq02unmr_jP8nZXyXu3c/edit?usp=sharing
-* Ativ 13:
-* Ativ 13: app mit calculadora:https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
-* Ativ 14: raizes equação 2° grau https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
-* Ativ 15:questionario-menu android:https://docs.google.com/document/d/1o2wNy0tB0vAiqUlilQC78PTKEPRJPVnnIjSWy1yD-5I/edit?usp=sharing
+* Ativ 13: classes kotlin: https://github.com/anaju68/cadernoJava/blob/main/classes%20em%20kotlin
+* Ativ 14: input kotlin: https://github.com/anaju68/cadernoJava/blob/main/inputk
+* Ativ 15: app mit calculadora:https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
+* Ativ 16: raizes equação 2° grau https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
+* Ativ 17:questionario-menu android:https://docs.google.com/document/d/1o2wNy0tB0vAiqUlilQC78PTKEPRJPVnnIjSWy1yD-5I/edit?usp=sharing
 
 
 ### Bruna
