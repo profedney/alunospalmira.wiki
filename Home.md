@@ -18,7 +18,7 @@
 * Ativ 11 - variaveis booleanas e funçoes kotlin:https://github.com/profedney/cadernojava/wiki
 * Ativ 12 -
 * Ativ 13 -
-* Ativ 14 -
+* Ativ 14 - MIT APP inventor calculadora
 * Ativ 15 - calculadora kotlin https://github.com/profedney/cadernojava/wiki
 * Ativ 16 - raizes equação 2° grau https://github.com/profedney/cadernojava/wiki
 * Ativ 17 - Questões - Menu Android
