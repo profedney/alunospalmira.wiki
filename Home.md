@@ -564,6 +564,7 @@ input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 * Ativ 14- CALCULADORA:https://github.com/threi085/jogos-mobile/blob/main/projeto_calculadora.apk
 * Ativ 15- CALCULADORA KT:https://github.com/threi085/caderno-java-novo2/wiki
 * Ativ 16- EQUAÇÃO 2 GRAU:https://replit.com/@threi085/equacao-segundo-grau?v=1
+* Ativ 17- QUESTÕES:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
 
 ### Wagner
 
