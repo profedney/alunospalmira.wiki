@@ -182,7 +182,6 @@
 * ativ 14: Calculadora: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
 * ativ 15: calcladora kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
 * ativ 17: Equação kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/equa%C3%A7%C3%A3o2%C2%B0grau 
-* ativ 18: https://docs.google.com/document/d/1hkDVauRPke8arV2xGwaxUCQOwU_cZu3EEeTfmmCtcDY/edit?usp=sharing
 
 
 ### Gabrielly
@@ -295,7 +294,6 @@
 * Ativ 14- MITAPP Calculadora: https://github.com/julescagomona12/Caderno-Java/blob/main/CaluladoraB.apk
 * Ativ 15- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
 * Ativ 16- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
-* Ativ 17- https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
 
 ### J Lopes
 
@@ -318,7 +316,6 @@
 * Ativ 14: https://github.com/lopeslima/caderno-java-lopes/blob/main/calculadora.apk
 * Ativ 15: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(3).kt
 * Ativ 16: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(4).kt
-* Ativ 17: https://docs.google.com/document/d/1p-mLPmjtDvVL5Fzxn3MU8QPr1MjhoDAB4EWPlJ5KIJE/edit?usp=sharing
 
 ### Kauan A
 
@@ -351,7 +348,6 @@
 * ativ 14- Calculadora- https://github.com/enthony17/appandroid
 * ativ 15-https://github.com/enthony17/CADERNO-JAVA/blob/main/calculadorakotlin.kt
 * ativ 16-https://github.com/enthony17/CADERNO-JAVA/blob/main/equacao.kt
-* ativ 17-https://docs.google.com/document/d/1h5Hbr_m9jXHVKGKt9lZylnLso3DpMubV1tdjMlO1EoI/edit?usp=sharing
 
 ### Kauê
 
