@@ -228,7 +228,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 14 - https://replit.com/@GiovannaRodri15/inputk-kt
 * Ativ 15 - http://ai2.appinventor.mit.edu/?locale=pt_BR#4853803722342400
 * Ativ 16 - https://github.com/Gigiboia/Caderno-Java/blob/main/main%20(7).kt
-* Ativ 17 - docs.google.com/document/d/195ct0PyCd2i1qyEMsukvgwhQZxbHdVc_yXvaZLnK7VU/edit
+* Ativ 17 - https://docs.google.com/document/d/195ct0PyCd2i1qyEMsukvgwhQZxbHdVc_yXvaZLnK7VU/edit
 ### Isabelly
 
 * Ativ 1- https://docs.google.com/document/d/1_DLodXOl8DiYu1VKDOLiZHD70FDB60rL-_HhIbyzrEQ/edit?usp=sharing
