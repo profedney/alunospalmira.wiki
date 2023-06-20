@@ -51,7 +51,7 @@
 * ativ 12- Questões: https://docs.google.com/document/d/1HZbVE8mAEz5WBvKobsC197sy_2sQ1DWeynZ4IkEPzmU/edit?usp=sharing
 * ativ 13- Calculadora:https://github.com/amandaanaju23/cadernoJava/blob/main/calculadora.apk
 * ativ 14- Raizes Equação 2° grau: https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
-* ativ 15- Questões - Menu Android:
+* ativ 17- Questões - Menu Android:
 https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/edit
 
 ### Amanda T
@@ -466,7 +466,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 11:
 * Atv 13: https://docs.google.com/document/d/1GQcAwO11pwC9o_5Gb8snV3MIT0_PtOgtE8Uoxb6UUoA/edit
 * Atv 14:
-* Atv 15:https://github.com/otaviomd12/CadernoJava/blob/main/Atv%2015.kt
+* Atv 15:
 * Atv 16:https://github.com/otaviomd12/CadernoJava/blob/main/Calculadora%20de%20Segundo%20Grau.kt
 * Atv 17: https://docs.google.com/document/d/1zc3ordtvSvc5itbabW8LcuoAkP9h-PBYEIch4FSQ6D8/edit?usp=sharing
 
