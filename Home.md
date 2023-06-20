@@ -290,7 +290,7 @@
 * Ativ 10- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EfXi0ixew2FHqOJSc1FItGsBeL5IUn6q9d1QpsERHwxf4w?e=Xwh25a
 * Ativ 12- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZWomi2d73hDjJHnhVGIgy0B3q3swzYFnO1z31xK9yJ8Hg?e=86XJqJ
 * Ativ 13- MITAPP Calculadora: https://github.com/julescagomona12/Caderno-Java/blob/main/CaluladoraB.apk
-
+* Ativ 16- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
 ### J Lopes
 
 * Repositório GitHub: https://github.com/lopeslima
