@@ -337,9 +337,9 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 ### Kauan A
 
 * Atv 1: 
-* Atv 2 : https://github.com/KAUAN7CR7/cadernojava/wiki
-* Atv 3 : https://github.com/KAUAN7CR7/cadernojava/blob/main/HelloPurr.apk
-* Atv 4 : https://github.com/KAUAN7CR7/cadernojava/blob/main/DigitalDoodle.apk
+* Atv 2 :https://github.com/KAUAN7CR7/cadernojava/wiki
+* Atv 3 :https://github.com/KAUAN7CR7/cadernojava/blob/main/HelloPurr.apk
+* Atv 4 :https://github.com/KAUAN7CR7/cadernojava/blob/main/DigitalDoodle.apk
 * Atv 5 : https://github.com/KAUAN7CR7/cadernojava/blob/main/BallBounce.apk
 * Atv 6 : https://docs.google.com/document/d/1__wjAuOvhP4cQbpcsukJJHYzUIRNNAxs2XCjHCNHJ7M/edit#heading=h.gjdgxs
 * Atv 7 : 
