@@ -348,6 +348,7 @@
 * ativ 14- Calculadora- https://github.com/enthony17/appandroid
 * ativ 15-https://github.com/enthony17/CADERNO-JAVA/blob/main/calculadorakotlin.kt
 * ativ 16-https://github.com/enthony17/CADERNO-JAVA/blob/main/equacao.kt
+* ativ 17-https://docs.google.com/document/d/1h5Hbr_m9jXHVKGKt9lZylnLso3DpMubV1tdjMlO1EoI/edit?usp=sharing
 
 ### Kauê
 
