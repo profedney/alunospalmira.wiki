@@ -397,6 +397,7 @@
 * Ativ 13 Questões : https://docs.google.com/document/d/11onHOdw98NNHHhuqJVOu_gdU6c1zeOGOlPJfuv__x3A/edit?usp=sharing
 * Ativ 14 : https://github.com/lopeslima/cadernojava/blob/main/calculadora.apk
 * Ativ 15 inputk: https://github.com/lopeslima/cadernojava/blob/main/input.kt
+* Ativ 16 Equação de 2º Grau:https://github.com/lopeslima/cadernojava/wiki
 
 ### Nicolas
 
