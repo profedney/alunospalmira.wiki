@@ -345,7 +345,13 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 7 : 
 * Atv 8 : https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit
 * Atv 9 : https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(5).kt
-* Atv 10 : https://docs.google.com/document/d/1PyUguzHvNHLVmtyACFIcU1mQAD7oRYu-W5TyZtHhJdA/edit
+* Atv 10 : https://docs.google.com/document/d/1PyUguzHvNHLVmtyACFIcU1mQAD7oRYu-W5TyZtHhJdA/edit 
+* Atv 11 : https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(3).kt
+* Atv 12 : https://github.com/KAUAN7CR7/cadernojava/blob/main/principal.kt
+* Atv 13 : 
+* Atv 14 : https://github.com/KAUAN7CR7/cadernojava/blob/main/calculadora.apk
+* Atv 15 : https://github.com/KAUAN7CR7/cadernojava/blob/main/inputK%20(2).kt
+* Atv 16 : https://github.com/KAUAN7CR7/cadernojava/blob/main/Educa%C3%A7%C3%A3oK%20(1).kt
 
 ### Kauan E
 
