@@ -275,6 +275,7 @@
 * Ativ 14 - https://github.com/gomona157/cadernojava/blob/main/Calculadora.apk
 * Ativ 15 - https://github.com/gomona157/cadernojava/blob/main/imputk.kt
 * Ativ 16 - https://github.com/gomona157/cadernojava/blob/main/equa%C3%A7%C3%A3o.kt
+* Ativ 17 - https://docs.google.com/document/d/1PhXJvHJxq-cEJyxx5UtUlGM2f4C3bY5giZpAKSYrEeM/edit
 
 ### J Brunetti
 
