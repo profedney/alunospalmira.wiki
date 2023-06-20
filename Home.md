@@ -100,13 +100,14 @@
 * Ativ 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Mole_Mash.apk
 * Ativ 8 - TCC
 * Ativ 9 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
-* Ativ10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing 
+* Atv 10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing 
 * Atv 11 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Variaveisboolean.kt
 
-* Ativ13 - https://docs.google.com/document/d/19TRqEJ4cIKMTam4baA5W_4iBNS3m81py4o7YBU8f89o/edit?usp=sharing
+* Atv 13 - https://docs.google.com/document/d/19TRqEJ4cIKMTam4baA5W_4iBNS3m81py4o7YBU8f89o/edit?usp=sharing
 * Atv 14 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
 * Atv 15 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Calculadora
 * Atv 16 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/RAIZES.K
+* Atv 17- https://docs.google.com/document/d/1KWEKU9NkKzlNDQU-vwgp1lPE0VSi18u8vPmj8BHfBnc/edit?usp=sharing
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
