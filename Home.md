@@ -504,7 +504,7 @@ inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 * Atv 13-
 * Atv 14-
 * Atv 15-
-* Atv 16-
+* Atv 16-https://github.com/thaythay21/cadernojava/blob/main/equa%C3%A7%C3%A3ok.kt
 
 ### Thiago D
 
