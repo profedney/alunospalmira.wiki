@@ -253,7 +253,8 @@
 * Atv 12 - https://github.com/CATATAU06/JAVA/blob/main/fun%C3%A7%C3%B5es3kt
 * Atv 13 - https://docs.google.com/document/d/1d7t4IhSexjjEXOOaNcUh_kdoOmD178ATidGj6RKI-Ns/edit?usp=sharing
 * Atv 14 - https://github.com/CATATAU06/JAVA/blob/main/calculadora.apk
-* Atv 15 - https://github.com/CATATAU06/JAVA/blob/main/main.kt
+* Atv 15 - 
+* Atv 16 - https://github.com/CATATAU06/JAVA/blob/main/equacao2grau
 ### J Gomes
 
 * Ativ 1 - https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
