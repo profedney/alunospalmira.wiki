@@ -441,6 +441,8 @@
 
 * Ativ 16: https://replit.com/@NICKAOO1/equacao-segundo-grau?v=1
 
+* Ativ 17: https://docs.google.com/document/d/1Kserff8j47A9H7cEoQpLxdUO8lEeTp9CIyO2UG-dbos/edit?usp=sharing
+
 ### Otávio
 
 * Ativ 1:https://docs.google.com/document/d/1YNII14P2z-I9kAIMbcUcSqojorKGfiL-Jz_P1rMAEUg/edit?usp=sharing
