@@ -203,6 +203,7 @@
 * Ativ 14:https://github.com/blackwindow0000/appandroid/blob/main/Calculadora.apk
 * Ativ 15:https://github.com/blackwindow0000/cadernojava/blob/main/Calculadora.kt
 * Ativ 16:https://github.com/blackwindow0000/cadernojava/blob/main/equa%C3%A7ao.kt
+* Ativ 17:https://docs.google.com/document/d/1x9DvLJveMYvtWSNGSHTxIwraTgvHAQHWBUXIKFAhhzU/edit?usp=sharing
 
 
 
