@@ -161,7 +161,7 @@
 * Ativ 15 app calculadora: https://github.com/kung332/appmobili
 * Ativ 16 InputKt: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-010-14-06-23
 * Ativ 17 Equação de Segundo GrauKT: https://github.com/kung332/cad-java/blob/main/Equa%C3%A7%C3%A3oDeSegundoGrauK.kt
-
+* Ativ 18: https://docs.google.com/document/d/17ejGpAvI02tG0fuZ-t4WO5CXOeEy41HrhdRrIp0UNzI/edit?usp=sharing
 
 
 ### Gabriel R
