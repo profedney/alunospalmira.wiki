@@ -93,12 +93,12 @@
 
 * Ativ 1 - https://docs.google.com/document/d/1R0emWtIAXj21RAKwM1PA1ULHr7PgXOBFJW-h_zH7_hg/edit?usp=sharing
 * Ativ 2 - https://github.com/xxBrunisxx/CadernoJAVA/wiki/_new
-* Ativ 3 - https://github.com/xxBrunisxx/jogomobile
-* Ativ 4 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/jogo_veio.apk
-* Ativ 5 - https://github.com/xxBrunisxx/CadernoJAVA
-* Ativ 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
-* Ativ 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Mole_Mash.apk
-* Ativ 8 - TCC
+* Atv 3 - https://github.com/xxBrunisxx/jogomobile
+* Atv 4 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/jogo_veio.apk
+* Atv 5 - https://github.com/xxBrunisxx/CadernoJAVA
+* Atv 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
+* Atv 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Mole_Mash.apk
+* Atv 8 - TCC
 * Ativ 9 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
 * Atv 10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing 
 * Atv 11 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Variaveisboolean.kt
