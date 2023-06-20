@@ -317,6 +317,7 @@
 * Ativ 14: https://github.com/lopeslima/caderno-java-lopes/blob/main/calculadora.apk
 * Ativ 15: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(3).kt
 * Ativ 16: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(4).kt
+* Ativ 17: https://docs.google.com/document/d/1p-mLPmjtDvVL5Fzxn3MU8QPr1MjhoDAB4EWPlJ5KIJE/edit?usp=sharing
 
 ### Kauan A
 
