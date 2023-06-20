@@ -391,6 +391,7 @@
 * Ativ. 14 - Calculadora de Soma: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/SumApp.apk
 * Ativ. 15 - Entrada de Dados: https://replit.com/@PortalSoap/InputKotlin?v=1#main.kt
 * Ativ. 16 - Equação de 2º Grau: https://replit.com/@PortalSoap/EquacaoSegundoGrauKotlin?v=1#main.kt
+* Ativ. 17 - Questionário "Menu Android": https://docs.google.com/document/d/1DRpNFfh4Jghgabd8D7FFM-RgvZj8nMEonNF6p_8eyks/edit?usp=sharing
 
 ### Melissa
 
