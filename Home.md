@@ -16,7 +16,7 @@
 * Atv 9 - Caderno JAVA Métodos: https://github.com/profedney/cadernojava/blob/main/Metodosj.java
 * Ativ 10 - 
 * Ativ 11 - variaveis booleanas e funçoes kotlin:https://github.com/profedney/cadernojava/wiki
-* Ativ 12 -
+* Ativ 12 - Funções koylin 2 https://github.com/profedney/cadernojava/blob/main/funcoes3k.kt
 * Ativ 13 - Questões API
 * Ativ 14 - MIT APP inventor calculadora
 * Ativ 15 - calculadora kotlin https://github.com/profedney/cadernojava/wiki
