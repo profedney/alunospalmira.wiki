@@ -502,7 +502,7 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 * atv 15 :https://github.com/kekeldaquebrada/cadernojava/blob/main/calculadora
 inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 * atv 16 equaçaok:https://github.com/kekeldaquebrada/cadernojava/blob/main/equa%C3%A7aoko
-* at 17 : https://docs.google.com/document/d/1Bn-Js_gunKrO7yijZ21xq_AHyDgxbC6SAMZfB9QtbtQ/edit?usp=sharing
+* aTV 17 : https://docs.google.com/document/d/1Bn-Js_gunKrO7yijZ21xq_AHyDgxbC6SAMZfB9QtbtQ/edit?usp=sharing
 
 ### Rayssa
 
