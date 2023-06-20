@@ -220,7 +220,8 @@
 * Ativ 11 - 
 * Ativ 12 - 
 * Ativ 13 -
-* Ativ 15 - https://replit.com/@GiovannaRodri15/inputk-kt
+* Ativ 14 - https://replit.com/@GiovannaRodri15/inputk-kt
+* Ativ 15 - http://ai2.appinventor.mit.edu/?locale=pt_BR#4853803722342400
 * Atuv 16 - https://github.com/Gigiboia/Caderno-Java/blob/main/main%20(7).kt
 ### Isabelly
 
