@@ -294,6 +294,7 @@
 * Ativ 14- MITAPP Calculadora: https://github.com/julescagomona12/Caderno-Java/blob/main/CaluladoraB.apk
 * Ativ 15- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
 * Ativ 16- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
+* Ativ 17- https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
 
 ### J Lopes
 
