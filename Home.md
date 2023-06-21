@@ -208,9 +208,9 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Aviv 8:https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
 * Ativ 9:https://github.com/blackwindow0000/cadernojava/blob/main/Metodo.java
 * Ativ 10:https://docs.google.com/document/d/1IFm_OcqSM69BzkY-pwZ3tJHAh7g37prhMqxHPusioVY/edit?usp=sharing
-* Ativ 12:https://docs.google.com/document/d/14WhjqOUMAv1576DIKFS70vgAOnm8Lhd0YoctKNmpgrw/edit?usp=sharing
 * Ativ 11:https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
-* Ativ 13:https://github.com/blackwindow0000/cadernojava/blob/main/classekt2
+* Ativ 12:https://github.com/blackwindow0000/cadernojava/blob/main/funcoes3.kt
+* Ativ 13:https://docs.google.com/document/d/14WhjqOUMAv1576DIKFS70vgAOnm8Lhd0YoctKNmpgrw/edit?usp=sharing
 * Ativ 14:https://github.com/blackwindow0000/appandroid/blob/main/Calculadora.apk
 * Ativ 15:https://github.com/blackwindow0000/cadernojava/blob/main/Calculadora.kt
 * Ativ 16:https://github.com/blackwindow0000/cadernojava/blob/main/equa%C3%A7ao.kt
