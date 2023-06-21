@@ -390,6 +390,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * ativ 14- Calculadora- https://github.com/enthony17/appandroid
 * ativ 15-https://github.com/enthony17/CADERNO-JAVA/blob/main/calculadorakotlin.kt
 * ativ 16-https://github.com/enthony17/CADERNO-JAVA/blob/main/equacao.kt
+* ativ 18-https://github.com/enthony17/CADERNO-JAVA/blob/main/paradigmaprogramaçaoorientadaobjeto.kt
 
 ### Kauê
 
