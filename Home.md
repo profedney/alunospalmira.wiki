@@ -98,6 +98,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 15: app mit calculadora:https://github.com/anaju68/cadernoJava/blob/main/calculadora.apk
 * Ativ 16: raizes equação 2° grau https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
 * Ativ 17:questionario-menu android:https://docs.google.com/document/d/1o2wNy0tB0vAiqUlilQC78PTKEPRJPVnnIjSWy1yD-5I/edit?usp=sharing
+* Ativ 18: calculador kotlin P.O.O: https://github.com/anaju68/cadernoJava/blob/main/calculador%20kotlin%20P.O.O
 
 
 ### Bruna
