@@ -384,6 +384,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 8 - TCC:https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
 * Ativ 9 - Caderno JAVA Métodos:https://replit.com/@K44aue/sla?v=1
 * Ativ 10 - Questionário sobre arquitetura de sistemas:https://docs.google.com/document/d/14vBIpA33qaZcJipfk_0mjMjI46mnIO8rkRu93Gnw1S0/edit?usp=sharing
+* Ativ 11 - Operações Condicionais Booleanas em Kotlin:https://replit.com/@K44aue/Boolean?v=1
 * Ativ 12 - Funções com Parâmetros em Kotlin:https://replit.com/@K44aue/Parameters?v=1
 * Ativ 13 - Questionário: https://docs.google.com/document/d/1C8APqSJ5m7hssWAG8jNCO4VwmPQ3dsDFN5Layob1hPU/edit?usp=sharing
 * Ativ 14 - MITAPP Calculadora:https://github.com/K44aue/miai22-app/blob/main/calculadora.apk
