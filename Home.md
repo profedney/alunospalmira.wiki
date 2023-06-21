@@ -190,6 +190,8 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 
 * Ativ 17 Questões:  https://docs.google.com/document/d/17ejGpAvI02tG0fuZ-t4WO5CXOeEy41HrhdRrIp0UNzI/edit?usp=sharing
 
+* Ativ 18  Calculadora OOP: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-012-21-06-23  
+
 
 
 
