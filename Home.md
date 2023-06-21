@@ -156,24 +156,42 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 
 ### Gabriel H
 
-* Ativ 1: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
+* Ativ 1 JMV: https://docs.google.com/document/d/1UrQAXX_mcfwNq5I39Yqt5F658dnI7NIpDfmgiDepa0g/edit?usp=sharing
+
 * Ativ 2 CADERNO JAVA: https://github.com/kung332/cad-java/wiki/CAD-JAVA
-* Ativ 3 jogo gatito-mia: https://github.com/kung332/appmobili
+
+* Ativ 3 MITAPP Helllo: https://github.com/kung332/appmobili/blob/main/test.apk
+
 * Ativ 4 jogo da bolinha: https://github.com/kung332/appmobili
+
 * Ativ 5 jogo do pintar gatito: https://github.com/kung332/appmobili
-* Ativ 6: https://docs.google.com/document/d/1qFbnzwa3LuaXhmzNnJIcodDIbJ6z4qGr-aFEtCAp5w4/edit?usp=sharing
+
+* Ativ 6 Questões: https://docs.google.com/document/d/1qFbnzwa3LuaXhmzNnJIcodDIbJ6z4qGr-aFEtCAp5w4/edit?usp=sharing
+
 * Ativ 7 jogo da topeira: https://github.com/kung332/appmobili
-* Ativ 8: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
-* Ativ 9: https://github.com/kung332/cad-java/blob/main/MetodosJ.java
-* Ativ 10: https://docs.google.com/document/d/17qJZjLHcDFW92I9z5Q0OlY-PBfhB5-pAinyvqZz9bUw/edit?usp=sharing
+
+* Ativ 8 TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=uqEild
+
+* Ativ 9 Métodos Java: https://github.com/kung332/cad-java/blob/main/MetodosJ.java
+
+* Ativ 10 Questões: https://docs.google.com/document/d/17qJZjLHcDFW92I9z5Q0OlY-PBfhB5-pAinyvqZz9bUw/edit?usp=sharing
+
 * Ativ 11 variaveis booleanas e funções: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-006-06-06-23
-* Ativ 12 FunçõesK: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-007-07-06-23
-* Ativ 13: https://docs.google.com/document/d/1tpz__WPOMSTMnlNksPqYBfaURV6hhS6ASds13TpLfxc/edit?usp=sharing
-* Ativ 14 ClassesK2: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-008-12-06-23
-* Ativ 15 app calculadora: https://github.com/kung332/appmobili
-* Ativ 16 InputKt: https://github.com/kung332/cad-java/wiki/CAD-JAVA-PAG-010-14-06-23
-* Ativ 17 Equação de Segundo GrauKT: https://github.com/kung332/cad-java/blob/main/Equa%C3%A7%C3%A3oDeSegundoGrauK.kt
-* Ativ 18: https://docs.google.com/document/d/17ejGpAvI02tG0fuZ-t4WO5CXOeEy41HrhdRrIp0UNzI/edit?usp=sharing
+
+* Ativ 12 FunçõesK2: https://github.com/kung332/cad-java/blob/main/Fun%C3%A7%C3%B5esk-3.kt
+
+* Ativ 13 API: https://docs.google.com/document/d/1tpz__WPOMSTMnlNksPqYBfaURV6hhS6ASds13TpLfxc/edit?usp=sharing
+
+* Ativ 14 APP Calculadora: https://github.com/kung332/appmobili
+
+* Ativ 15 Calculadora Kotlin: https://github.com/kung332/cad-java/blob/main/CalculadoraKotlin.kt
+
+* Ativ 16 Equação de Segundo GrauKT: https://github.com/kung332/cad-java/blob/main/Equa%C3%A7%C3%A3oDeSegundoGrauK.kt
+
+* Ativ 17 Questões:  https://docs.google.com/document/d/17ejGpAvI02tG0fuZ-t4WO5CXOeEy41HrhdRrIp0UNzI/edit?usp=sharing
+
+
+
 
 
 ### Gabriel R
