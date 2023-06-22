@@ -40,6 +40,8 @@
 * Ativ 12 - Respostas :  https://docs.google.com/document/d/1WncYfDB-62RNlIPDTMScnYz12oaUXQxUwGbrp8oIP-E/edit?usp=sharing
 * Ativ 15 : CALCULADORA : https://github.com/jezrreloriginal/CAL/blob/main/calculadora.apk <br/>
 * Ativ 16 : Raizes de Equação https://github.com/jezrreloriginal/-java/blob/main/raizes%20de%20equa%C3%A7%C3%A3o
+* Ativ 17: Questões - Menu Android : https://docs.google.com/document/d/1erOILbZS8Io-ql_1oBZi5PxkfrNUQJSSlSYbT9RzUOM/edit?usp=sharing
+* Ativ 18 : calculadorA kotlin : 
 ### Amanda G
 * ativ 1- JVM: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
 * ativ 2- Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
