@@ -59,6 +59,7 @@
 * ativ 16- Classeskt:https://github.com/amandaanaju23/cadernoJava/blob/main/classesk2
 * ativ 17- Questões - Menu Android:
 https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/edit
+* ativ 18- Calculadora Kotlin: https://github.com/amandaanaju23/cadernoJava/blob/main/CalculadoraKt
 
 ### Amanda T
 * Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
@@ -78,6 +79,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 15 - https://github.com/amanda2363/yea/blob/main/main%20(2).kt
 * Atv 16 - https://github.com/amanda2363/yea/blob/main/equacaok
 * Atv 17 - https://docs.google.com/document/d/1lT93rYl-j9iA7QPa6F5MLEOsCJfdPa39hmvkiSUn3Ww/edit?usp=sharing
+
 
 ### Ana
 
