@@ -120,7 +120,8 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 14 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
 * Atv 15 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Calculadora
 * Atv 16 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/RAIZES.K
-* Atv 17- https://docs.google.com/document/d/1KWEKU9NkKzlNDQU-vwgp1lPE0VSi18u8vPmj8BHfBnc/edit?usp=sharing
+* Atv 17 - https://docs.google.com/document/d/1KWEKU9NkKzlNDQU-vwgp1lPE0VSi18u8vPmj8BHfBnc/edit?usp=sharing
+* Atv 18 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/CALCULADORAK
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
