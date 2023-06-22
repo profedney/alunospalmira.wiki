@@ -216,6 +216,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * ativ 14: Calculadora: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
 * ativ 15: calcladora kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
 * ativ 17: Equação kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/equa%C3%A7%C3%A3o2%C2%B0grau 
+* ativ 18: Calculadora Orientada:https://github.com/GLzinhu/Caderno-Java/commit/546278caed88e0bc024fab5236b4c2fa7b84df24
 
 
 ### Gabrielly
