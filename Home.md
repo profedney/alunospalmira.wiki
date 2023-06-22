@@ -594,6 +594,7 @@ input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 * Ativ 15 equacoesk: https://github.com/thiiagodantas/CadernoJava/blob/main/equacaok
 * Ativ 16 funcoes.k: https://github.com/thiiagodantas/CadernoJava/blob/main/raizes.k
 * Ativ 17: https://docs.google.com/document/d/1C8yRvJzNmmVp4VLywjtGYSdWFgK2LQh8y3D-ARpEmus/edit?usp=sharing
+* Ativ 18: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadorabk
  
 ### Thiago R
 
