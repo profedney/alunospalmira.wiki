@@ -22,7 +22,7 @@
 * Ativ 15 - calculadora kotlin https://github.com/profedney/cadernojava/wiki
 * Ativ 16 - raizes equação 2° grau https://github.com/profedney/cadernojava/wiki
 * Ativ 17 - Questões - Menu Android
-* Ativ 18 - Calculadora - Kotlin
+* Ativ 18 - Calculadora - Kotlin POO - https://github.com/profedney/cadernojava/blob/main/calculadorapookt.kt
 * Ativ 19 - Olá Mundo - Android Studio - https://www.youtube.com/watch?v=YDhG8sCskxI
 
 ## Atividades Desenvolvimento Mobile
