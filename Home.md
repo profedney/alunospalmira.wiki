@@ -64,6 +64,7 @@
 * ativ 17- Questões - Menu Android:
 https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/edit
 * ativ 18- Calculadora Kotlin: https://github.com/amandaanaju23/cadernoJava/blob/main/CalculadoraKt
+* Ativ 19 - Olá Mundo - Android Studio - ok
 
 ### Amanda T
 * Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
@@ -105,6 +106,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 16: raizes equação 2° grau https://github.com/anaju68/cadernoJava/blob/main/equa%C3%A7%C3%A3osegundograu.kt
 * Ativ 17: questionario-menu android:https://docs.google.com/document/d/1o2wNy0tB0vAiqUlilQC78PTKEPRJPVnnIjSWy1yD-5I/edit?usp=sharing
 * Ativ 18: calculadora kotlin P.O.O:https://github.com/anaju68/cadernoJava/blob/main/calculador%20kotlin%20P.O.O
+* Ativ 19 - Olá Mundo - Android Studio - ok
 
 ### Bruna
 
@@ -552,6 +554,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 12 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EUyC3JhFLK9DhXiPaKvMZC0BRh2zADxKcImoTjZLLOu3Sw?e=nImxAa
 * Ativ 13 - Classek2: https://github.com/Nego-05/Caderno_Java/blob/main/classek2.kt
 * Ativ 14 - Inputk: https://github.com/Nego-05/Caderno_Java/blob/main/inputk.kt
+* Ativ 19 - Olá Mundo - Android Studio - ok
 
 ### Raquel
 * Ativ 14 - MITAPP Calculadora: https://github.com/Nego-05/Caderno_Java/blob/main/Calculadora.apk
@@ -577,6 +580,7 @@ inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 * atv 16 equaçaok:https://github.com/kekeldaquebrada/cadernojava/blob/main/equa%C3%A7aoko
 * aTV 17 : https://docs.google.com/document/d/1Bn-Js_gunKrO7yijZ21xq_AHyDgxbC6SAMZfB9QtbtQ/edit?usp=sharing
 *  ativ 18 calculadoraoob: https://github.com/kekeldaquebrada/cadernojava/blob/main/calculadoraoobk
+* Ativ 19 - Olá Mundo - Android Studio - ok
 
 ### Rayssa
 
