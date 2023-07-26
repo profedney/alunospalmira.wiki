@@ -537,6 +537,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 15:https://github.com/otaviomd12/CadernoJava/blob/main/Atv%2015.kt
 * Atv 16:https://github.com/otaviomd12/CadernoJava/blob/main/Calculadora%20de%20Segundo%20Grau.kt
 * Atv 17: https://docs.google.com/document/d/1zc3ordtvSvc5itbabW8LcuoAkP9h-PBYEIch4FSQ6D8/edit?usp=sharing
+* Ativ 19 - Olá Mundo - Android Studio - OK
 
 ### Pedro
 
