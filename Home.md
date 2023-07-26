@@ -44,6 +44,9 @@
 * Ativ 16 : Raizes de Equação https://github.com/jezrreloriginal/-java/blob/main/raizes%20de%20equa%C3%A7%C3%A3o
 * Ativ 17: Questões - Menu Android : https://docs.google.com/document/d/1erOILbZS8Io-ql_1oBZi5PxkfrNUQJSSlSYbT9RzUOM/edit?usp=sharing
 * Ativ 18 : calculadorA kotlin : https://github.com/jezrreloriginal/-java/blob/main/calculadora%20Kotlin%20quarta
+* Ativ 19 - Olá Mundo - Android Studio - ok
+
+
 ### Amanda G
 * ativ 1- JVM: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
 * ativ 2- Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
@@ -130,6 +133,9 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 16 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/RAIZES.K
 * Atv 17 - https://docs.google.com/document/d/1KWEKU9NkKzlNDQU-vwgp1lPE0VSi18u8vPmj8BHfBnc/edit?usp=sharing
 * Atv 18 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/CALCULADORAK
+* Ativ 19 - Olá Mundo - Android Studio - ok
+
+
 ### Deivid
 
 * Ativ 1: https://docs.google.com/document/d/1kWUK7foGetkVcmdB7qcnLarUc41UUKZERls6lGX7PS0/edit?hl=pt-BR#
@@ -630,6 +636,7 @@ input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
 * Ativ 16 funcoes.k: https://github.com/thiiagodantas/CadernoJava/blob/main/raizes.k
 * Ativ 17: https://docs.google.com/document/d/1C8yRvJzNmmVp4VLywjtGYSdWFgK2LQh8y3D-ARpEmus/edit?usp=sharing
 * Ativ 18: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadorabk
+* Ativ 19 - Olá Mundo - Android Studio - ok
  
 ### Thiago R
 
