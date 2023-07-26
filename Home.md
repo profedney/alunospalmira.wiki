@@ -517,6 +517,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 16: https://replit.com/@NICKAOO1/equacao-segundo-grau?v=1
 
 * Ativ 17: https://docs.google.com/document/d/1Kserff8j47A9H7cEoQpLxdUO8lEeTp9CIyO2UG-dbos/edit?usp=sharing
+* Ativ 19 - Olá Mundo - Android Studio - OK
 
 ### Otávio
 
