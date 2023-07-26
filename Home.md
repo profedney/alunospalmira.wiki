@@ -265,6 +265,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ 15:https://github.com/blackwindow0000/cadernojava/blob/main/Calculadora.kt
 * Ativ 16:https://github.com/blackwindow0000/cadernojava/blob/main/equa%C3%A7ao.kt
 * Ativ 17:https://docs.google.com/document/d/1x9DvLJveMYvtWSNGSHTxIwraTgvHAQHWBUXIKFAhhzU/edit?usp=sharing
+* Ativ 19 - Olá Mundo - Android Studio - OK
 
 
 
