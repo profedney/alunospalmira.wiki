@@ -84,6 +84,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Atv 15 - https://github.com/amanda2363/yea/blob/main/main%20(2).kt
 * Atv 16 - https://github.com/amanda2363/yea/blob/main/equacaok
 * Atv 17 - https://docs.google.com/document/d/1lT93rYl-j9iA7QPa6F5MLEOsCJfdPa39hmvkiSUn3Ww/edit?usp=sharing
+* Ativ 18 - https://github.com/amanda2363/yea/blob/main/main%20(3).kt
 * Ativ 19 - Olá Mundo - Android Studio - ok
 
 
