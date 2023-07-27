@@ -474,6 +474,7 @@ https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/
 * Ativ. 16 - Equação de 2º Grau: https://replit.com/@PortalSoap/EquacaoSegundoGrauKotlin?v=1#main.kt
 * Ativ. 17 - Questionário "Menu Android": https://docs.google.com/document/d/1DRpNFfh4Jghgabd8D7FFM-RgvZj8nMEonNF6p_8eyks/edit?usp=sharing
 * Ativ. 18 - Projeto "Calculadora" em Orientação a Objetos: https://replit.com/@PortalSoap/CalculadoraOOP?v=1#main.kt
+* Ativ. 19 - Android Studio - OK
 
 ### Melissa
 
