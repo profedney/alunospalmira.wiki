@@ -464,7 +464,7 @@
 * Ativ 15- CALCULADORA KT:https://github.com/threi085/caderno-java-novo2/wiki
 * Ativ 16- EQUAÇÃO 2 GRAU:https://replit.com/@threi085/equacao-segundo-grau?v=1
 * Ativ 17- QUESTÕES:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
-
+* Ativ 18- CALCULADORA:https://replit.com/@threi085/calculadora
 ### Wagner
 
 * Ativ 1:https:https://docs.google.com/document/d/1NnGt6lduOWPDRz7iEwi3qGE-yV4P6MSHidrMFkvWGws/edit?usp=sharing
