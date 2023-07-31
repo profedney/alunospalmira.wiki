@@ -440,30 +440,10 @@
 * Ativ 19 - Olá Mundo - Android Studio - ok
 
 ### Raquel
-* Ativ 14 - MITAPP Calculadora: https://github.com/Nego-05/Caderno_Java/blob/main/Calculadora.apk
 
-* Ativ 1:https://docs.google.com/document/d/1hCobQwuYNr9BnAiXhYUUi9M4bP-QUq_ZDTRiYvXSGMo/edit?usp=sharing
-* at2-caderno java:https://github.com/kekeldaquebrada/cadernojava/wiki/_new
-* atv3-jogo mit:https://github.com/kekeldaquebrada/appandroid
-* atv4-jogo mit bolinha:https://github.com/kekeldaquebrada/bolinha
-* atv 5:https://github.com/kekeldaquebrada/appandroid
-* atv 6:https://docs.google.com/document/d/10HjXRi8yawTJxbLueBZItb5Rh_0_gbVdm1VWNtNl5Tc/edit?usp=sharing
-* atv7 :https://github.com/kekeldaquebrada/appandroid
-* atv8 tcc:https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit?usp=sharing
 
-* atv9- metodo java:https://github.com/kekeldaquebrada/cadernojava/blob/main/metodojava
-* ATIVIDADE 10:https://docs.google.com/document/d/10TP_3ymk95ZSdUeuhbGVr2B7wzUH88bjHSlrCoRgVoU/edit?usp=sharing
-* at11 variaveis e funçoes kt: https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
-https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
-* at 12- https://github.com/kekeldaquebrada/cadernojava/blob/main/funcoes3kt
-* at 13: https://docs.google.com/document/d/1_1YCAlvpBD9cTQfTiIXLnwMRw9e97Jy3wpv6Ds4NjHc/edit?usp=sharing
-* AT 14 CALCULADORA:https://github.com/kekeldaquebrada/appandroid/blob/main/Calculadora.apk
-* atv 15 :https://github.com/kekeldaquebrada/cadernojava/blob/main/calculadora
-inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
-* atv 16 equaçaok:https://github.com/kekeldaquebrada/cadernojava/blob/main/equa%C3%A7aoko
-* aTV 17 : https://docs.google.com/document/d/1Bn-Js_gunKrO7yijZ21xq_AHyDgxbC6SAMZfB9QtbtQ/edit?usp=sharing
-*  ativ 18 calculadoraoob: https://github.com/kekeldaquebrada/cadernojava/blob/main/calculadoraoobk
-* Ativ 19 - Olá Mundo - Android Studio - ok
+* Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 ### Rayssa
 
