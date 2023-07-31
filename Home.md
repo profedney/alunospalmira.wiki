@@ -72,62 +72,14 @@
 
 
 ### João
-* Atv 1 - JVM:https://docs.google.com/document/d/1G0LnGncl03omu-qqcL-X1vy0yWWZrm1s8-ivZllxuh8/edit?usp=sharing
-* Atv 2 - Caderno Java:https://github.com/CATATAU06/JAVA.git
-* Atv 3 - MITAPP Heloo:https://github.com/CATATAU06/JAVA/blob/main/main%20(1).kt
-* Atv 4 - MITAPP Ball:https://github.com/CATATAU06/JAVA/blob/main/BallBounce.apk
-* Atv 5 - MITAPP DigitalDoodle:https://github.com/CATATAU06/JAVA/blob/main/DigitalDoodle.apk
-* Atv 6 - https://docs.google.com/document/d/14bLLhX54lHftA23xA2UCloFZlEJHbHlo_PLBOe85fNc/edit?usp=sharing
-* Atv 7 - https://github.com/CATATAU06/JAVA/blob/main/Mole_Mash.apk
-* Atv 8 - TCC https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?e=yCbtIz
-* Atv 9 - https://github.com/CATATAU06/JAVA/blob/main/MetodosJ.java
-* Atv 10 - https://docs.google.com/document/d/12e00K4d8V-poR8rvy9Adh2lplJ7mgL9GT7W752ERRos/edit?usp=sharing
-* Atv 11 - https://github.com/CATATAU06/JAVA/blob/main/funcoesk.kt
-* Atv 12 - https://github.com/CATATAU06/JAVA/blob/main/fun%C3%A7%C3%B5es3kt
-* Atv 13 - https://docs.google.com/document/d/1d7t4IhSexjjEXOOaNcUh_kdoOmD178ATidGj6RKI-Ns/edit?usp=sharing
-* Atv 14 - https://github.com/CATATAU06/JAVA/blob/main/calculadora.apk
-* Atv 15 - https://github.com/CATATAU06/JAVA/blob/main/input
-* Atv 16 - https://github.com/CATATAU06/JAVA/blob/main/equacao2grau
 
 ### J Gomes
 
-* Ativ 1 - https://docs.google.com/document/d/13pHTdcXAyy2Ez2Mg1tPCJRqZgbvwzC07TL9F68QLBrI/edit
-* Ativ 2 - https://github.com/gomona157/cadernojava/wiki
-* Ativ 3 - https://github.com/gomona157/gomes.miaw
-* Ativ 4 - https://github.com/gomona157/gomes.estrela
-* Ativ 5- https://github.com/gomona157/cadernojava/blob/main/Digitaldoodle.apk
-* Ativ 6 - https://docs.google.com/document/d/1X_7gjzngYdh2HKo4CpyOf9bLGJ_MwHtI5GWe3RO9n-I/edit
-* Ativ 7 - https://github.com/gomona157/cadernojava/blob/main/Digitaldoodle%20(4).apk
-* Ativ 8 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?e=yCbtIz
-* Ativ 9 - Caderno Java Métodos: https://github.com/gomona157/cadernojava/blob/main/metodojava.java
-* Ativ 10 - https://docs.google.com/document/d/1DtN9aLk5d9ocQiNmDDx6RtnyiNFWqQ-_dssEnUuwqjM/edit
-* Ativ 11 - https://github.com/gomona157/cadernojava/wiki
-* Ativ 12 - https://github.com/gomona157/cadernojava/blob/main/fun%C3%A7oes2.kt
-* Ativ 13 - https://docs.google.com/document/d/1q8CyHjf7uNRDhPwxjn_InniQ4CqGeU0DaIPCblSRwSM/edit#
-* Ativ 14 - https://github.com/gomona157/cadernojava/blob/main/Calculadora.apk
-* Ativ 15 - https://github.com/gomona157/cadernojava/blob/main/imputk.kt
-* Ativ 16 - https://github.com/gomona157/cadernojava/blob/main/equa%C3%A7%C3%A3o.kt
-* Ativ 17 - https://docs.google.com/document/d/1PhXJvHJxq-cEJyxx5UtUlGM2f4C3bY5giZpAKSYrEeM/edit
+
 
 ### J Brunetti
 
-* Ativ 1 - JVM: https://docs.google.com/document/d/1ZhnVxGU-i_B1HIG3KS98ThWDd_oQkfbxqUhfCGnDZE4/edit?usp=sharing 
-* Ativ 2 - Caderno Java: 
-* Ativ 3 - MITAPP Hello: https://github.com/Nego-05/brunettimiau
-* Ativ 4 - MITAPP Ball: https://github.com/Nego-05/Caderno_Java
-* Ativ 5 - MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
-* Ativ 6- https://docs.google.com/document/d/1MFD45I7WNKTWjrh7TyE_QNfumQXJgYDZHw2LBSZL3yI/edit?usp=sharing 
-* Ativ 7- https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
-* Ativ 8- TCC: https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
-* Ativ 9- Caderno Java Métodos: https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
-* Ativ 10- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EfXi0ixew2FHqOJSc1FItGsBeL5IUn6q9d1QpsERHwxf4w?e=Xwh25a
-* Ativ 11- https://github.com/julescagomona12/Caderno-Java/wiki
-* Ativ 12- https://github.com/julescagomona12/Caderno-Java/blob/main/funcoes.kt
-* Ativ 13- Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZWomi2d73hDjJHnhVGIgy0B3q3swzYFnO1z31xK9yJ8Hg?e=86XJqJ
-* Ativ 14- MITAPP Calculadora: https://github.com/julescagomona12/Caderno-Java/blob/main/CaluladoraB.apk
-* Ativ 15- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
-* Ativ 16- https://github.com/julescagomona12/Caderno-Java/blob/main/equacao.kt
-* Ativ 17- https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
+
 
 ### J Lopes
 
