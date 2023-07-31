@@ -152,16 +152,22 @@
 
 
 * Ativ 1 - Olá Mundo - Android Studio - OK
+* Ativ 2 - 
 
 ### Otávio
 
 
 * Ativ 1 - Olá Mundo - Android Studio - OK
+* Ativ 2 - 
+
+
 
 ### Pedro
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
+
 
 ### Raquel
 
@@ -172,6 +178,7 @@
 ### Rayssa
 
 * Ativ 1:
+* Ativ 2 - 
 
 
 ### Thaiany
@@ -184,8 +191,10 @@
 
 ### Thiago D
 
+
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
+
  
 ### Thiago R
 
