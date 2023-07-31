@@ -116,42 +116,13 @@
 
 ### Otávio
 
-* Ativ 1:https://docs.google.com/document/d/1YNII14P2z-I9kAIMbcUcSqojorKGfiL-Jz_P1rMAEUg/edit?usp=sharing
-* Atv 2 - Caderno Java:https://github.com/otaviomd12/CadernoJava
-* Atv 3 - MITAPP Heloo:https://github.com/otaviomd12/appandroid/blob/main/Que_Ota.apk
-* Atv 4 - MITAPP Ball:https://github.com/otaviomd12/appandroid/blob/main/BOLA.apk
-* Atv 5 - Digital Dooodle:https://github.com/otaviomd12/appandroid/blob/main/Desenho.apk
-* Atv 6 - Questões: https://docs.google.com/document/d/1QgOB0jv40A8uYclo1l0BtjkKyM76IY_9s6kvDCBU16Q/edit?usp=sharing
-* Atv 7 - Mole Mash ( MITAPPINVENTOR): https://github.com/otaviomd12/appandroid/blob/main/Topeira.apk
-* Atv 8 - TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
-* Atv 9 - Caderno JAVA Métodos:https://github.com/otaviomd12/CadernoJava/blob/main/Metodos.java
-* Atv 10: https://docs.google.com/document/d/1Khb45-R5MgrLkhoFKsi9ThvS4kE3iJNoVxA-uhlnwOw/edit?usp=sharing
-* Atv 11:
-* Atv 12: https://github.com/otaviomd12/CadernoJava/blob/main/Atv%2012.kt
-* Atv 13: https://docs.google.com/document/d/1GQcAwO11pwC9o_5Gb8snV3MIT0_PtOgtE8Uoxb6UUoA/edit
-* Atv 14:
-* Atv 15:https://github.com/otaviomd12/CadernoJava/blob/main/Atv%2015.kt
-* Atv 16:https://github.com/otaviomd12/CadernoJava/blob/main/Calculadora%20de%20Segundo%20Grau.kt
-* Atv 17: https://docs.google.com/document/d/1zc3ordtvSvc5itbabW8LcuoAkP9h-PBYEIch4FSQ6D8/edit?usp=sharing
-* Ativ 19 - Olá Mundo - Android Studio - OK
+
+* Ativ 1 - Olá Mundo - Android Studio - OK
 
 ### Pedro
 
-* Ativ 1 - JVM: https://docs.google.com/document/d/1NjCMIOaNPdRDuZP4P642z0z3pdUdvkQLxv-PT-2ipUs/edit?usp=sharing
-* Ativ 2 - Caderno Java: https://github.com/Nego-05/Caderno_Java/wiki
-* Ativ 3 - MITAPP Hello: https://github.com/Nego-05/brunettimiau
-* Ativ 4 - MITAPP Ball: https://github.com/Nego-05/Caderno_Java
-* Ativ 5 - MITAPP DigitalDoodle: https://github.com/Nego-05/Caderno_Java/blob/main/DigitalDoodle.apk
-* Ativ 6 - Questôes: https://docs.google.com/document/d/1PXMKJZcTJpxPNBSVw_XPaRjuTarOrq2NBmpx_njypLw/edit?usp=sharing
-* Ativ 7 - Mole Mash:  https://github.com/amandaanaju23/cadernoJava/blob/main/Mole_Mash.apk
-* Ativ 8 - TCC: https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
-* Ativ 9 - Caderno Java Métodos: https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
-* Ativ 10 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EZchfGnLagpGjUEZUSfrjCcBJCgiEhe_DjVVnneQVeyl7A?e=qDimLz
-* Ativ 11 - Variaveis Booleanas e Funçoes Kotlin: https://github.com/Nego-05/Caderno_Java/wiki
-* Ativ 12 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/0000107017502xsp_aluno_educacao_sp_gov_br/EUyC3JhFLK9DhXiPaKvMZC0BRh2zADxKcImoTjZLLOu3Sw?e=nImxAa
-* Ativ 13 - Classek2: https://github.com/Nego-05/Caderno_Java/blob/main/classek2.kt
-* Ativ 14 - Inputk: https://github.com/Nego-05/Caderno_Java/blob/main/inputk.kt
-* Ativ 19 - Olá Mundo - Android Studio - ok
+
+* Ativ 1 - Olá Mundo - Android Studio - ok
 
 ### Raquel
 
