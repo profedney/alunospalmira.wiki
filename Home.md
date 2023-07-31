@@ -387,6 +387,7 @@
 * Ativ 14 - MITAPP Calculadora:https://github.com/K44aue/miai22-app/blob/main/calculadora.apk
 * Ativ 15 - https://replit.com/@K44aue/imput?v=1
 * Ativ 16 - Equação de segundo grau:https://replit.com/@K44aue/equacaosegundograu?v=1
+* Ativ 17 -https://docs.google.com/document/d/18g_2gTmaphaIHpzPfI0s23qIYS-qJDbFFTwyr9TAync/edit?usp=sharing
 
 
 
