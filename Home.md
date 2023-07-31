@@ -83,89 +83,19 @@
 
 ### J Lopes
 
-* Repositório GitHub: https://github.com/lopeslima
 
-
-* Ativ 1: https://docs.google.com/document/d/1nBti55mjpyPSpd_FSjBCYYPKCM5oS9ddr87kgIOuilE/edit?usp=sharing
-* Caderno Java: https://github.com/lopeslima/caderno-java-lopes/wiki
-* Mit app inventor: https://github.com/lopeslima/gatinho-lopes
-* Ativ 4: https://github.com/lopeslima/caderno-java-lopes/blob/main/BallBounce.apk
-* Ativ 5: https://github.com/lopeslima/caderno-java-lopes/blob/main/DigitalDooBle.apk
-* https://github.com/lopeslima/caderno-java-lopes/blob/main/main.kt
-* Ativ 6: https://docs.google.com/document/d/1YB8QE6dnlMiRuBdojZ4NNufEL62UF_G7VqBMnFhgRF0/edit?usp=sharing
-* Ativ 7: https://github.com/lopeslima/caderno-java-lopes/blob/main/molesmach.apk
-* Ativ 8: https://docs.google.com/document/d/1Eu8kHXu7z5D65oalY_hf1i3N5P7a6uKj/edit?usp=sharing&ouid=114820920047374036547&rtpof=true&sd=true
-* Ativ 9: https://github.com/lopeslima/caderno-java-lopes/blob/main/Main%20(1).java
-* Ativ 10: https://docs.google.com/document/d/1JyTdShfm6g_E47hpIf7C_kalmqaDl_yyGx_0-92YpaM/edit?usp=sharing
-* Ativ 11: https://github.com/lopeslima/caderno-java-lopes/blob/main/funcoes3k.kt
-* Ativ 12: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(5).kt
-* Ativ 13: https://docs.google.com/document/d/1xHY_6nt8aiAsW6IpVtqmSC-vJxWBQV9j193cK19x2Ew/edit?usp=sharing
-* Ativ 14: https://github.com/lopeslima/caderno-java-lopes/blob/main/calculadora.apk
-* Ativ 15: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(3).kt
-* Ativ 16: https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(4).kt
-* Ativ 17: https://docs.google.com/document/d/1p-mLPmjtDvVL5Fzxn3MU8QPr1MjhoDAB4EWPlJ5KIJE/edit?usp=sharing
-* Ativ 18: https://github.com/lopeslima/caderno-java-lopes/blob/main/main.py
 
 
 ### Kauan A
 
-* Atv 1: 
-* Atv 2 :https://github.com/KAUAN7CR7/cadernojava/wiki
-* Atv 3 :https://github.com/KAUAN7CR7/cadernojava/blob/main/HelloPurr.apk
-* Atv 4 :https://github.com/KAUAN7CR7/cadernojava/blob/main/DigitalDoodle.apk
-* Atv 5 : https://github.com/KAUAN7CR7/cadernojava/blob/main/BallBounce.apk
-* Atv 6 : https://docs.google.com/document/d/1__wjAuOvhP4cQbpcsukJJHYzUIRNNAxs2XCjHCNHJ7M/edit#heading=h.gjdgxs
-* Atv 7 : 
-* Atv 8 : https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit
-* Atv 9 : https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(5).kt
-* Atv 10 : https://docs.google.com/document/d/1PyUguzHvNHLVmtyACFIcU1mQAD7oRYu-W5TyZtHhJdA/edit 
-* Atv 11 : https://github.com/KAUAN7CR7/cadernojava/blob/main/main%20(3).kt
-* Atv 12 : https://github.com/KAUAN7CR7/cadernojava/blob/main/principal.kt
-* Atv 13 : 
-* Atv 14 : https://github.com/KAUAN7CR7/cadernojava/blob/main/calculadora.apk
-* Atv 15 : https://github.com/KAUAN7CR7/cadernojava/blob/main/inputK%20(2).kt
-* Atv 16 : https://github.com/KAUAN7CR7/cadernojava/blob/main/Educa%C3%A7%C3%A3oK%20(1).kt
+
 
 ### Kauan E
 
-* ativ-1:https://docs.google.com/document/d/1uefpeQsw8hCV7dv1suyjAgxoEIceeZls9VX0Dd5NWDs/edit?usp=sharing
-* ativ2-CADERNO JAVA: https://github.com/enthony17/CADERNO-JAVA/wiki
-* ativ3-Appandroid:https://github.com/enthony17/appandroid
-*  ativ4-bolinha: https://github.com/enthony17/appandroid
-* ativ 5- DigitalDoodle:https://github.com/enthony17/appandroid
-* ativ 6- https://docs.google.com/document/d/1F7PlJ5R7Rmjvtqdo3OK5Rfu1caE2W3-Q6B2l46CVEcE/edit?usp=sharing
-* ativ 7-Mole https://github.com/enthony17/appandroid
-* ativ 8-TCC-https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit#
-* ativ 9-Metodos Java-https://github.com/enthony17/CADERNO-JAVA/wiki
-* ativ 10-Questões- https://docs.google.com/document/d/17PX8S4_69pv04f8n8KJrNweu7LsIph3u3YnewP696fM/edit?usp=sharing
-* ativ 11 - variáveis ​​booleanas e funções kotlin-https://github.com/enthony17/CADERNO-JAVA/blob/main/fun%C3%A7oeskt3.kt
-* ativ 12-funções kotlin2-https://github.com/enthony17/CADERNO-JAVA/blob/main/funçoeskt3.kt
-* ativ 13-Questões- https://docs.google.com/document/d/147IKVOJts-TaAiZiruaBvK0NVGURAa-iinlnrfNYxLc/edit?usp=sharing
-* ativ 14- Calculadora- https://github.com/enthony17/appandroid
-* ativ 15-https://github.com/enthony17/CADERNO-JAVA/blob/main/calculadorakotlin.kt
-* ativ 16-https://github.com/enthony17/CADERNO-JAVA/blob/main/equacao.kt
-* atic 17-https://docs.google.com/document/d/1h5Hbr_m9jXHVKGKt9lZylnLso3DpMubV1tdjMlO1EoI/edit?usp=sharing
-* ativ 18-https://github.com/enthony17/CADERNO-JAVA/blob/main/paradigmaprogramaçaoorientadaobjeto.kt
+
 
 ### Kauê
 
-* Ativ 1 - JVM :https://docs.google.com/document/d/18J04J7qtYIFF8zbQmDDIAhroXC5OpgvUAmoRhnI1j5A/edit?usp=sharing
-* Ativ 2 - CADERNO JAVA :https://github.com/K44aue/anata-oes-java
-* Ativ 3 - MITAPP Hello:https://github.com/K44aue/miai22-app/blob/main/jogo2.apk
-* Ativ 4 - MITAPP Ball:https://github.com/K44aue/miai22-app/blob/main/ballbounce.apk
-* Ativ 5 - Digital Dooodle:https://github.com/K44aue/miai22-app/blob/main/doodleapp.apk
-* Ativ 6 - Questões:https://docs.google.com/document/d/1X3vmuQnzXT5Mdv9ge-vVTD2qQr9nZL3a1IR9neEyJNY/edit?usp=sharing
-* Ativ 7 - MITAPP Mole Mash:https://github.com/K44aue/miai22-app/blob/main/mole_mash.apk
-* Ativ 8 - TCC:https://1drv.ms/w/s!AqXC3pcCEGXUh0I7mNBBQIAhTPIf?e=P3i0QG
-* Ativ 9 - Caderno JAVA Métodos:https://replit.com/@K44aue/sla?v=1
-* Ativ 10 - Questionário sobre arquitetura de sistemas:https://docs.google.com/document/d/14vBIpA33qaZcJipfk_0mjMjI46mnIO8rkRu93Gnw1S0/edit?usp=sharing
-* Ativ 11 - Operações Condicionais Booleanas em Kotlin:https://replit.com/@K44aue/Boolean?v=1
-* Ativ 12 - Funções com Parâmetros em Kotlin:https://replit.com/@K44aue/Parameters?v=1
-* Ativ 13 - Questionário: https://docs.google.com/document/d/1C8APqSJ5m7hssWAG8jNCO4VwmPQ3dsDFN5Layob1hPU/edit?usp=sharing
-* Ativ 14 - MITAPP Calculadora:https://github.com/K44aue/miai22-app/blob/main/calculadora.apk
-* Ativ 15 - https://replit.com/@K44aue/imput?v=1
-* Ativ 16 - Equação de segundo grau:https://replit.com/@K44aue/equacaosegundograu?v=1
-* Ativ 17 -https://docs.google.com/document/d/18g_2gTmaphaIHpzPfI0s23qIYS-qJDbFFTwyr9TAync/edit?usp=sharing
 
 
 
@@ -177,56 +107,12 @@
 
 ### Melissa
 
-* Ativ 1: https:https://docs.google.com/document/d/13QmCG-TMIeC3z1o0W0RklRSQjQcmZ7cCH8yDLUyUjTw/edit?usp=sharing
-* Ativ 2: Caderno Java- https://github.com/lopeslima/cadernojava/wiki
-* Ativ 3: mit app inverto hello-https://github.com/lopeslima/gatinho/tree/main
-* Ativ 4: https://github.com/lopeslima/cadernojava
-* Ativ 5: https://github.com/lopeslima/melissona
-* Ativ 6:https://docs.google.com/document/d/1uRC4K8Btx3aj2QEzOWfC1S2cmCBx0NUH_GRS9TcMUHA/edit?usp=sharing
-* Ativ 7:https://github.com/lopeslima/cadernojava/blob/main/topeira%20(1).apk
-* Ativ 8:https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?e=yCbtIz
-* Ativ 9:https://github.com/lopeslima/cadernojava/blob/main/Main%20(1).java
-* Ativ 10:https://docs.google.com/document/d/13ZfEIP24zKo7Tt4tJt88IDz-0YzjDxQa2zQZP71pOIc/edit?usp=sharing
-* Ativ 11: https://github.com/lopeslima/cadernojava/wiki
-* Ativ 12: https://github.com/lopeslima/cadernojava/blob/main/fun%C3%A7oesk%20passando%20par%C3%A2metros.kt
-* Ativ 13 Questões : https://docs.google.com/document/d/11onHOdw98NNHHhuqJVOu_gdU6c1zeOGOlPJfuv__x3A/edit?usp=sharing
-* Ativ 14 : https://github.com/lopeslima/cadernojava/blob/main/calculadora.apk
-* Ativ 15 inputk: https://github.com/lopeslima/cadernojava/blob/main/input.kt
-* Ativ 16 Equação de 2º Grau:https://github.com/lopeslima/cadernojava/wiki 
-* Ativ 17 Questões : https://docs.google.com/document/d/1wBnibmnDzTl_crcHNagEVF_jFOEiRTsINm3NIAzjJcs/edit?usp=sharing
+
 
 ### Nicolas
 
-* Ativ 1: https://docs.google.com/document/d/1rl2rXzOWTHLrAXRvgrNebp5O10z4Zk80HJ2ONKWEaTI/edit?usp=sharing
 
-* Ativ 2: caderno JAVA https://github.com/NICKAOO/caderno-Java
-
-* Ativ 3: Aplicativo-Hello: https://github.com/NICKAOO/Hello
-
-* Ativ 4: Ballbounce: https://github.com/NICKAOO/Ballbounce
-
-* Ativ 5: https://github.com/NICKAOO/DigitalDoodle
-
-* Ativ 6: https://docs.google.com/document/d/1RiJaBzOX2EqqafPx-j9W7lKpvpDegilPTWFh9G-KR2I/edit?usp=sharing
-
-* Ativ 7: https://github.com/NICKAOO/-attack-the-mole
-
-* Ativ 8 TCC: https://www.figma.com/file/34N5QsV4y8iNhEqj1r0ITV/projetos?type=design&node-id=0-1&t=oiVR2zSpGKAT2ouH-0
-
-* Ativ 9: https://replit.com/@NICKAOO1/metodos-java?v=1
-
-* Ativ 10: https://docs.google.com/document/d/1bUIcMPEEz8ZLf6ZLFps5uZq8kkcg0oJgOiNfzRHF-MI/edit?usp=sharing
-
-* Ativ 11: https://github.com/NICKAOO/cadernophynton
-
-* Ativ 13: https://docs.google.com/document/d/1RY0JwAFLANyo-nWxyf3wzaG1-Zaa7YSUSvuO5APYlDk/edit?usp=sharing
-
-* Ativ 15: https://replit.com/@NICKAOO1/imputkotlin-1?v=1
-
-* Ativ 16: https://replit.com/@NICKAOO1/equacao-segundo-grau?v=1
-
-* Ativ 17: https://docs.google.com/document/d/1Kserff8j47A9H7cEoQpLxdUO8lEeTp9CIyO2UG-dbos/edit?usp=sharing
-* Ativ 19 - Olá Mundo - Android Studio - OK
+* Ativ 1 - Olá Mundo - Android Studio - OK
 
 ### Otávio
 
