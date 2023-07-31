@@ -137,20 +137,7 @@
 
 ### Thaiany
 
-* Ativ 1: https://docs.google.com/document/d/1G1YABkXRDRhD4y2h2AahAoz6WiKywXNLin4bwsrEp8U/edit?usp=sharing
-* caderno java:https://github.com/thaythay21/cadernojava/wiki
-* jogo hello- https://github.com/thaythay21/cadernojava/blob/main/HelloPurr.apk
-* atv 4-  https://github.com/thaythay21/cadernojava
-* Atv 5- Digital Dooodle:http://ai2.appinventor.mit.edu/#6330872604000256
-* Atv 6- https://docs.google.com/document/d/1za4vZGETrYl5nY3fL3HAXlmWD5zesqccy0YuonjFiUs/edit
-* Atv 9- https://github.com/thaythay21/cadernojava/blob/main/Metodojava
-* Atv 10-https://docs.google.com/document/d/18wYn0RnIYgiXn4vzN-uQxJUuC6U6XgNjBkGgm15hKX4/edit?usp=sharing 
-* Atv 11- https://github.com/thaythay21/cadernojava/blob/main/variaveisbooleana.kt
-* Atv 12- https://docs.google.com/document/d/1qC10LlUeJ9J7L5nuUFzp4sepw6BkSJc74m0_UHUrd68/edit
-* Atv 13-https://docs.google.com/document/d/1Nf1RESkBuDBqL20T6KNyLTgZXUqXC-QFBUOTbl1lN_s/edit?usp=sharing
-* Atv 14-https://github.com/thaythay21/cadernojava/blob/main/Calculadora.apk
-* Atv 15-https://github.com/thaythay21/cadernojava/blob/main/Calculadora.kt
-* Atv 16-https://github.com/thaythay21/cadernojava/blob/main/equa%C3%A7%C3%A3ok.kt
+
 
 ### Thiago D
 
@@ -159,40 +146,6 @@
  
 ### Thiago R
 
-* Ativ 1- JVM:https://docs.google.com/document/d/1qecF1rJ_kv_0LDa_dd8THuWoJLHWKL6bH9fym6xfHmk/edit?usp=sharing
-* Ativ 2- CADERNO JAVA:https://github.com/threi085/caderno-java-novo2/tree/main
-* Ativ 3- MITAPP HELOO:https://github.com/threi085/jogos-mobile/blob/main/gatinho.jfif
-* Ativ 4- MITAPP BALL:https://github.com/threi085/jogos-mobile
-* Ativ 5- DIGITAL DOODLE:https://github.com/threi085/jogos-mobile
-* Ativ 6- QUESTOES:https://docs.google.com/document/d/1HRuHRiVCA5fxV94UGegImXN9ZBvOBgYaEn4JxXrpA4U/edit?usp=sharing
-* Ativ 7- MOLE MASH(MITAPPINVENTOR):https://github.com/threi085/jogos-mobile/blob/main/atv_7.apk
-* Ativ 8- TCC:https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBOxyGzCxsI8L4Jb-1O5DENw?rtime=VSPdlctm20g
-* Ativ 9- CADERNO JAVA METODOS:https://replit.com/@threi085/metodos-java?v=1
-* Ativ 10- QUESTOES:https://docs.google.com/document/d/1UBOI0jTyKCJbZ_OqXDB13w4aKOBcHNjS-SSBbGr4L70/edit?usp=sharing
-* Ativ 11- VARIAVEIS BOOLEANAS E FUNÇOES:https://github.com/threi085/caderno-java-novo2/wiki
-* Ativ 12- FUNÇOES KOTLIN:https://github.com/threi085/caderno-java-novo2/blob/main/funcoeskotlin.kt
-* Ativ 13- QUESTOES:https://docs.google.com/document/d/12D67BK-xYKoOuf7MmeUkpXHe0Qco9e0RIr6h0GfD3RU/edit#
-* Ativ 14- CALCULADORA:https://github.com/threi085/jogos-mobile/blob/main/projeto_calculadora.apk
-* Ativ 15- CALCULADORA KT:https://github.com/threi085/caderno-java-novo2/wiki
-* Ativ 16- EQUAÇÃO 2 GRAU:https://replit.com/@threi085/equacao-segundo-grau?v=1
-* Ativ 17- QUESTÕES:https://docs.google.com/document/d/1_zzxpPQ9U2ZCiSF1qDp7MwMu5YopFLhyUdyiggTssuA/edit?usp=sharing
-* Ativ 18- CALCULADORA:https://replit.com/@threi085/calculadora
+
 ### Wagner
 
-* Ativ 1:https:https://docs.google.com/document/d/1NnGt6lduOWPDRz7iEwi3qGE-yV4P6MSHidrMFkvWGws/edit?usp=sharing
-* Ativ 2: CADERNO JAVA: https://github.com/wagnerxciv/cadernojava
-* Ativ 3: jogo gatito-mia:
-* Ativ 4: jogo da bolinha: https://github.com/wagnerxciv/cadernojava/blob/main/DigitalDoodle.apk
-* Ativ 5: rabisco digital: https://github.com/wagnerxciv/cadernojava/blob/main/Zedamanga.apk
-* Ativ 6: https://docs.google.com/document/d/1AlNqVGKGUFu0CK_W5WpKY54jFr4_OYldsDUElfMoV0U/edit?usp=sharing
-* Ativ 7: jogo da topeira: https://github.com/wagnerxciv/cadernojava/blob/main/mole_mash.apk
-* Ativ 8: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
-* Ativ 9: https://github.com/wagnerxciv/cadernojava/blob/main/m%C3%A9todos.java
-* aTIV 10: https://docs.google.com/document/d/1vzJeM2-2j49WQjVI_nzxXJudTt1yrUTCwAo7jb4viZ8/edit?usp=sharing
-* ativ 11: https://github.com/wagnerxciv/cadernojava/commit/f4a2415105dc10d6c72b5e0f3432a8d63bfd8317
-* ativ 12: https://github.com/wagnerxciv/cadernojava/blob/main/main%20(1).kt
-* aTIV 13: https://docs.google.com/document/d/1tZcDIr3qI7C9Lf-yg_PRusCZ5bqderQPV4T33tSS5Oc/edit?usp=sharing
-* Ativ 14: https://github.com/wagnerxciv/cadernojava/blob/main/Classes%20K2.kt
-* Ativ 15: https://github.com/wagnerxciv/cadernojava/blob/main/inputK.kt
-* Ativ 16: https://github.com/wagnerxciv/cadernojava/blob/main/Educa%C3%A7%C3%A3oK.kt
-* Ativ 17: https://docs.google.com/document/d/1-nvJycfYLQfxVgK9-vqw-qFoIgLtgvHEnZDQodylS6Y/edit?usp=sharing
