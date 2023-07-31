@@ -157,24 +157,8 @@
 
 ### Gabrielly
 
-* Ativ 1: https://docs.google.com/document/d/1E4uGmkx4qUsqUVTn-DJuAJrh8e6qZIya4xVaRrwc4Jo/edit?usp=sharing
-* Caderno Java: https://github.com/blackwindow0000/cadernojava/wiki
-* mit app interverto hello :https://github.com/blackwindow0000/appandroid
-* Ativ 4 :https://github.com/blackwindow0000/cadernojava/blob/main/BallBounce.apk
-* Ativ 5:https://github.com/blackwindow0000/appandroid/blob/main/DigitalDoodle%20(1).apk
-* Ativ 6:https://docs.google.com/document/d/1lyVjXwElGAdLAvy88UVzkJ-8oxYS3M7n6jsC1khznjE/edit?usp=sharing
-* Ativ 7:https://github.com/blackwindow0000/appandroid/blob/main/Toupeira.apk
-* Aviv 8:https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x?e=ml47Xf
-* Ativ 9:https://github.com/blackwindow0000/cadernojava/blob/main/Metodo.java
-* Ativ 10:https://docs.google.com/document/d/1IFm_OcqSM69BzkY-pwZ3tJHAh7g37prhMqxHPusioVY/edit?usp=sharing
-* Ativ 11:https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
-* Ativ 12:https://github.com/blackwindow0000/cadernojava/blob/main/funcoes3.kt
-* Ativ 13:https://docs.google.com/document/d/14WhjqOUMAv1576DIKFS70vgAOnm8Lhd0YoctKNmpgrw/edit?usp=sharing
-* Ativ 14:https://github.com/blackwindow0000/appandroid/blob/main/Calculadora.apk
-* Ativ 15:https://github.com/blackwindow0000/cadernojava/blob/main/Calculadora.kt
-* Ativ 16:https://github.com/blackwindow0000/cadernojava/blob/main/equa%C3%A7ao.kt
-* Ativ 17:https://docs.google.com/document/d/1x9DvLJveMYvtWSNGSHTxIwraTgvHAQHWBUXIKFAhhzU/edit?usp=sharing
-* Ativ 19 - Olá Mundo - Android Studio - OK
+* Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 
 
