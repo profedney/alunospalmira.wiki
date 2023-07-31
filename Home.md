@@ -25,7 +25,7 @@
 * Ativ 18 - Calculadora - Kotlin POO - https://github.com/profedney/cadernojava/blob/main/calculadorapookt.kt
 * Ativ 19 - Olá Mundo - Android Studio - https://www.youtube.com/watch?v=YDhG8sCskxI
 
-## Atividades Desenvolvimento Mobile
+## Atividades Internet e Segurança da Informação
 
 ### Abner
 
