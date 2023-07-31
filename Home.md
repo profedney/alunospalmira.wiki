@@ -13,66 +13,16 @@
 
 ### Abner
 
-* Ativ 1 -  JVM : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing<br/>
-* Ativ 2 - Caderno java : https://github.com/jezrreloriginal/-java/wiki/caderno-java<br/>
-* Ativ's 3 e 4 - Jogo mobile : https://github.com/jezrreloriginal/JOGOMOBILE<br/>
-* Ativ 5v - Jogo de pinta mobile : https://github.com/jezrreloriginal/tela<br/>
-* Ativ 6 - Questões : https://docs.google.com/document/d/1GsyFRp7Y8kmj6_Czuq0_jq91qMVPeOMF77ozCNtqHg0/edit?usp=sharing<br/>
-* Ativ 7 - jogo mickey mei : https://github.com/jezrreloriginal/mickeymei<br/>
-* Ativ 8- TCC : https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing<br/>
-* Ativ 9 - metódos : https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java<br/>
-*Ativ 10 - respostas :https://docs.google.com/document/d/1iuVCjw5CXdXrKNpZwKaLQIONcgc06fLpNV7BtxPZxKo/edit?usp=sharing <br/>
-* Ativ 11 - variáveis booleanas e funções: https://github.com/jezrreloriginal/-java/blob/main/variaveisbolleana.kt
-* Ativ 12 - Respostas :  https://docs.google.com/document/d/1WncYfDB-62RNlIPDTMScnYz12oaUXQxUwGbrp8oIP-E/edit?usp=sharing
-* Ativ 15 : CALCULADORA : https://github.com/jezrreloriginal/CAL/blob/main/calculadora.apk <br/>
-* Ativ 16 : Raizes de Equação https://github.com/jezrreloriginal/-java/blob/main/raizes%20de%20equa%C3%A7%C3%A3o
-* Ativ 17: Questões - Menu Android : https://docs.google.com/document/d/1erOILbZS8Io-ql_1oBZi5PxkfrNUQJSSlSYbT9RzUOM/edit?usp=sharing
-* Ativ 18 : calculadorA kotlin : https://github.com/jezrreloriginal/-java/blob/main/calculadora%20Kotlin%20quarta
-* Ativ 19 - Olá Mundo - Android Studio - ok
+* Ativ 1 - Olá Mundo - Android Studio - ok
 
 
 ### Amanda G
-* ativ 1- JVM: https://docs.google.com/document/d/1VLfExo-r49SUN62h4dJJonPt6AMFrmQjbJiGrpXwQFM/edit?usp=sharing
-* ativ 2- Caderno Java:https://github.com/amandaanaju23/cadernoJava.git
-* ativ 3- Mit app inverto hello:https://github.com/amandaanaju23/appandroid
-* ativ 4- BallBounce: https://github.com/amandaanaju23/cadernoJava/blob/main/BallBounce.apk
-* ativ 5- DigitalDoodle: https://github.com/amandaanaju23/cadernoJava/blob/main/DigitalDoodle.apk
-* ativ 6- Questões: https://docs.google.com/document/d/1qM7Ucfw2dfwjnypCGW0esCoiXNUBD4KUT432Rkp9IkI/edit
-* ativ 7- Mole Mash:https://github.com/amandaanaju23/cadernoJava/blob/main/Mole_Mash.apk
-* ativ 8- TCC:https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
-* ativ 9- Metodos:https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
-* ativ 10- Questões:https://docs.google.com/document/d/1iVPPzwIYWFiISwkZ3lO_XuulvphyPMUqVWF8DwxO1oE/edit
-* ativ 11- Variáveis ​​Booleanas e Funções Kotlin:https://github.com/amandaanaju23/cadernoJava
-* ativ 12- Questões: https://docs.google.com/document/d/1HZbVE8mAEz5WBvKobsC197sy_2sQ1DWeynZ4IkEPzmU/edit?usp=sharing
-* ativ 13- Calculadora:https://github.com/amandaanaju23/cadernoJava/blob/main/calculadora.apk
-* ativ 14- Raizes Equação 2° grau: https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
-* ativ 15- Input Kotlin:https://github.com/amandaanaju23/cadernoJava/blob/main/input.kt
-* ativ 16- Classeskt:https://github.com/amandaanaju23/cadernoJava/blob/main/classesk2
-* ativ 17- Questões - Menu Android:
-https://docs.google.com/document/d/1GJYMScu5J4YMTccP0Fmdh0LI_xUjr3Jec2xgwg9dORU/edit
-* ativ 18- Calculadora Kotlin: https://github.com/amandaanaju23/cadernoJava/blob/main/CalculadoraKt
-* Ativ 19 - Olá Mundo - Android Studio - ok
+
+* Ativ 1 - Olá Mundo - Android Studio - ok
 
 ### Amanda T
-* Atv 1 - Caderno java:https://github.com/amanda2363/yea/wiki
-* Atv 2 - https://docs.google.com/document/d/18QU86CJ0mB8QiSY1xUO-7CuvpQ56W2d1r7tyZNIA4nc/edit#heading=h.cjwp2n26pqqo
-* Atv 3 - Jogo mobile:https://github.com/amanda2363/Jogomobile
-* Atv 4 - MITAPP Ball:https://github.com/amanda2363/yea
-* Atv 5 - https://github.com/amanda2363/yea
-* Atv 6 - https://docs.google.com/document/d/100MRvStRuVjF0m39Te6FWtl2_egKJg2nIVI8gCP-LVA/edit?usp=sharing
-* Atv 7 - https://github.com/amanda2363/Jogomobile/blob/main/MoleMash.apk
-* Atv 8 - https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
-* Atv 9 - https://github.com/amanda2363/yea/blob/main/Main.java
-* Atv 10 - https://docs.google.com/document/d/1i4tuU9xIFQuw2mrSF7JLJWoMj9PavbN-VMdPe40gzCY/edit?usp=sharing
-* Atv 11 - https://github.com/amanda2363/yea/wiki
-* Atv 12 - https://github.com/amanda2363/yea/blob/main/main.kt
-* Atv 13 - https://docs.google.com/document/d/1N0uySQ95RYkXcvxIqGHIs0mCb65BLGgWEDLvX1B6wW0/edit?usp=sharing
-* Atv 14 - https://github.com/amanda2363/Calculadora/blob/main/Calculadora.apk
-* Atv 15 - https://github.com/amanda2363/yea/blob/main/main%20(2).kt
-* Atv 16 - https://github.com/amanda2363/yea/blob/main/equacaok
-* Atv 17 - https://docs.google.com/document/d/1lT93rYl-j9iA7QPa6F5MLEOsCJfdPa39hmvkiSUn3Ww/edit?usp=sharing
-* Ativ 18 - https://github.com/amanda2363/yea/blob/main/main%20(3).kt
-* Ativ 19 - Olá Mundo - Android Studio - ok
+
+* Ativ 1 - Olá Mundo - Android Studio - ok
 
 
 ### Ana
