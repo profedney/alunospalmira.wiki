@@ -55,41 +55,7 @@
 
 ### Gabriel R
 
-* Ativ 1: https://docs.google.com/document/d/1PMpJJ1xycfH1-IH5J1MkcsIAusoDhy75LuFlwAYjlzo/edit?usp=sharing
 
-* Caderno Java: https://github.com/GLzinhu/Caderno-Java/wiki
-
-* Ativ 3: Miau:https://github.com/GLzinhu/Caderno-Java/blob/main/test.apk
-
-* Ativ 4: BallBaounce:https://github.com/GLzinhu/Caderno-Java/blob/main/BallBounce.apk
-
-* Ativ 5: DigitalDoodle: https://github.com/GLzinhu/Caderno-Java/blob/main/DigitalDoodle%20(1).apk
-
-* ativ 6: https://docs.google.com/document/d/1CcORnn-vfKYzdG7T_IF9TI3xxEcCT-rBT95UPfqRSWI/edit?usp=sharing
-
-* ativ 7: https://github.com/GLzinhu/Caderno-Java/blob/main/MoleMash.apk
-
-* Ativ 8: TCC The Farmes https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit
-
-* Ativ 9: Metodo java: https://github.com/GLzinhu/Caderno-Java/blob/main/metodojava.txt
-
-* ativ 10:https://docs.google.com/document/d/1CcORnn-vfKYzdG7T_IF9TI3xxEcCT-rBT95UPfqRSWI/edit?usp=sharing
-
-* ativ 11:https://github.com/GLzinhu/Caderno-Java/blob/main/fun%C3%A7%C3%A3o3
-
-* ativ 12:https://github.com/GLzinhu/Caderno-Java/blob/main/fun%C3%A7%C3%A3o3
-
-* ativ 13:https://docs.google.com/document/d/1UUZWD9CQA7XExcFvxu52NiwiaUcndeIa8lJANEujU9w/edit?usp=sharing
-
-* ativ 14: Calculadora: https://github.com/GLzinhu/Caderno-Java/blob/main/calculadora.apk
-
-* ativ 15: calcladora kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/Calculadora.kt
-
-* ativ 16: Equação kotlin: https://github.com/GLzinhu/Caderno-Java/blob/main/equa%C3%A7%C3%A3o2%C2%B0grau 
-
-* ativ 17: https://docs.google.com/document/d/1hkDVauRPke8arV2xGwaxUCQOwU_cZu3EEeTfmmCtcDY/edit?usp=sharing
-
-* ativ 18: Calculadora Orientada:https://github.com/GLzinhu/Caderno-Java/commit/546278caed88e0bc024fab5236b4c2fa7b84df24
 
 
 ### Gabrielly
