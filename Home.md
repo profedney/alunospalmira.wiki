@@ -489,26 +489,8 @@ inputk :https://github.com/kekeldaquebrada/cadernojava/blob/main/inputk
 
 ### Thiago D
 
-* Ativ 1: https://docs.google.com/document/d/1vxZg0H_vcZMMyeGJpjKDVx-8JHw18GfrheXdLpaoTmo/edit?usp=sharing
-* Ativ 2 CadernoJava: https://github.com/thiiagodantas/CadernoJava/wiki/_new
-* Ativ 3 App: https://github.com/thiiagodantas/appandroid
-* Ativ 4 jogo bolinha: https://github.com/thiiagodantas/CadernoJava
-* Ativ 5: https://github.com/thiiagodantas/CadernoJava
-* Ativ 6 Questões: https://docs.google.com/document/d/1UY1DjRnK3ue7UghY5huHFE0qbG2iGnGhUwpqC9fVuRE/edit?usp=sharing
-* Ativ 7 Mole Mash: https://github.com/thiiagodantas/CadernoJava/blob/main/Mole_Mash.apk
-* Ativ 8 TCC: https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit
-* Ativ 9 Métodos Java: https://github.com/thiiagodantas/CadernoJava/blob/main/metodosj.java
-* Ativ 10 Questões: https://docs.google.com/document/d/1Os2Iljys6z7UOIE9wRPTp9DPJfwHFp2qinsMGTindmE/edit?usp=sharing
-* Ativ 11 - variaveis booleanas e funçoes: https://github.com/thiiagodantas/CadernoJava/wiki
-* Ativ 12 - https://docs.google.com/document/d/1lHwN2bKgA9FsJtrVFBkJf6neWGIIQTdTRaqrkPvSbTI/edit?usp=sharing
-* Ativ 13 Calculadora: https://github.com/thiiagodantas/CadernoJava/blob/main/Calculadora.apk
-* Ativ 14: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadora
-input: https://github.com/thiiagodantas/CadernoJava/blob/main/input
-* Ativ 15 equacoesk: https://github.com/thiiagodantas/CadernoJava/blob/main/equacaok
-* Ativ 16 funcoes.k: https://github.com/thiiagodantas/CadernoJava/blob/main/raizes.k
-* Ativ 17: https://docs.google.com/document/d/1C8yRvJzNmmVp4VLywjtGYSdWFgK2LQh8y3D-ARpEmus/edit?usp=sharing
-* Ativ 18: https://github.com/thiiagodantas/CadernoJava/blob/main/calculadorabk
-* Ativ 19 - Olá Mundo - Android Studio - ok
+* Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
  
 ### Thiago R
 
