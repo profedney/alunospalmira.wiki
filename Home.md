@@ -48,14 +48,16 @@
 ### Gabriel H
 
 
-
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 
 
 ### Gabriel R
 
-
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 ### Gabrielly
@@ -68,20 +70,40 @@
 ### Giovanna
 
 
+* Ativ 1 - 
+* Ativ 2 - 
+
+
 ### Isabelly
+
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 ### João
 
+* Ativ 1 - 
+* Ativ 2 - 
+
+
 ### J Gomes
+
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 
 ### J Brunetti
 
+* Ativ 1 - 
+* Ativ 2 - 
+
 
 
 ### J Lopes
+
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 
@@ -89,12 +111,23 @@
 ### Kauan A
 
 
+* Ativ 1 - 
+* Ativ 2 - 
+
+
 
 ### Kauan E
+
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 
 ### Kauê
+
+
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 
@@ -102,10 +135,16 @@
 
 ### Lucas
 
+
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
+
 ### Melissa
+
+
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 
@@ -138,6 +177,10 @@
 ### Thaiany
 
 
+* Ativ 1 - 
+* Ativ 2 - 
+
+
 
 ### Thiago D
 
@@ -147,5 +190,13 @@
 ### Thiago R
 
 
+* Ativ 1 - 
+* Ativ 2 - 
+
+
 ### Wagner
+
+
+* Ativ 1 - 
+* Ativ 2 - 
 
