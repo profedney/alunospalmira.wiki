@@ -5,25 +5,9 @@
 * Repositório GitHub: https://github.com/profedney
 * modelo ABNT: https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit?usp=sharing
 * 
-* Atv 1 - JVM:https://garticphone.com/pt/?c=0200bd0198
-* Atv 2 - Caderno Java: https://github.com/profedney/cadernojava/wiki
-* Atv 3 - MITAPP Heloo:https://github.com/profedney/appandroid
-* Atv 4 - MITAPP Ball:
-* Atv 5 - Digital Dooodle:
-* Atv 6 - Questões:
-* Atv 7 - Mole Mash ( MITAPPINVENTOR)
-* Atv 8 - TCC
-* Atv 9 - Caderno JAVA Métodos: https://github.com/profedney/cadernojava/blob/main/Metodosj.java
-* Ativ 10 - Questões
-* Ativ 11 - variaveis booleanas e funçoes kotlin:https://github.com/profedney/cadernojava/wiki
-* Ativ 12 - Funções koylin 2 https://github.com/profedney/cadernojava/blob/main/funcoes3k.kt
-* Ativ 13 - Questões API
-* Ativ 14 - MIT APP inventor calculadora
-* Ativ 15 - calculadora kotlin https://github.com/profedney/cadernojava/wiki
-* Ativ 16 - raizes equação 2° grau https://github.com/profedney/cadernojava/wiki
-* Ativ 17 - Questões - Menu Android
-* Ativ 18 - Calculadora - Kotlin POO - https://github.com/profedney/cadernojava/blob/main/calculadorapookt.kt
-* Ativ 19 - Olá Mundo - Android Studio - https://www.youtube.com/watch?v=YDhG8sCskxI
+* Atv 1 - 
+* Atv 2 - 
+
 
 ## Atividades Internet e Segurança da Informação
 
