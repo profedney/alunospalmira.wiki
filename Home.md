@@ -14,15 +14,18 @@
 ### Abner
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 ### Amanda T
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 
 ### Ana
