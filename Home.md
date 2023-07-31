@@ -35,25 +35,8 @@
 
 ### Bruna
 
-* Ativ 1 - https://docs.google.com/document/d/1R0emWtIAXj21RAKwM1PA1ULHr7PgXOBFJW-h_zH7_hg/edit?usp=sharing
-* Ativ 2 - https://github.com/xxBrunisxx/CadernoJAVA/wiki/_new
-* Atv 3 - https://github.com/xxBrunisxx/jogomobile
-* Atv 4 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/jogo_veio.apk
-* Atv 5 - https://github.com/xxBrunisxx/CadernoJAVA
-* Atv 6 - https://docs.google.com/document/d/11Nbt_fENJDD6z8u-pTqaqjIFoUtTCGrwnGZyp8JtNKg/edit?usp=sharing
-* Atv 7 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Mole_Mash.apk
-* Atv 8 - TCC
-* Ativ 9 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/METODOJ
-* Atv 10 - https://docs.google.com/document/d/1JLk6NOdwTd6w_Yme2t9XqQ-CA95FHY22kc5ghHN6K9I/edit?usp=sharing 
-* Atv 11 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Variaveisboolean.kt
-
-* Atv 13 - https://docs.google.com/document/d/19TRqEJ4cIKMTam4baA5W_4iBNS3m81py4o7YBU8f89o/edit?usp=sharing
-* Atv 14 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/calculadora.apk
-* Atv 15 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Calculadora
-* Atv 16 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/RAIZES.K
-* Atv 17 - https://docs.google.com/document/d/1KWEKU9NkKzlNDQU-vwgp1lPE0VSi18u8vPmj8BHfBnc/edit?usp=sharing
-* Atv 18 - https://github.com/xxBrunisxx/CadernoJAVA/blob/main/CALCULADORAK
-* Ativ 19 - Olá Mundo - Android Studio - ok
+* Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 
 ### Deivid
