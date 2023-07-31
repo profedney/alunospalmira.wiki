@@ -344,25 +344,8 @@
 
 ### Lucas
 
-* Ativ. 1 - JVM: https://docs.google.com/document/d/1IB8yBlujki2DlBqvfjUmTcqpNOgFEF1THQbONIrDlRY/edit?usp=sharing
-* Ativ. 2 - Caderno Java: https://github.com/PortalSoap/anotacoes-java/wiki
-* Ativ. 3 - Aplicativo "Hello": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/TestApplication.apk
-* Ativ. 4 - Aplicativa "Ball Bounce": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/BallBounceApp.apk
-* Ativ. 5 - Aplicativo "Doodle App": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/DoodleApp.apk
-* Ativ. 6 - Questionário Java: https://docs.google.com/document/d/1TQJZ6UxKVtksLXkWLnM_s4ftHTsdQUbdtczep3QEm18/edit?usp=sharing
-* Ativ. 7 - Aplicativo "Mole Mash": https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/MoleMash.apk
-* Ativ. 8 - TCC: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit
-* Ativ. 9 - Exemplo de Métodos em Java: https://replit.com/@PortalSoap/JavaMethods?v=1#Main.java
-* Ativ. 10 - Questionário "Arquitetura de Sistemas Mobile": https://docs.google.com/document/d/1YDpDomxYZ9-g9PcfsCv0rtTM583i122ccFlijygRFm8/edit?usp=sharing
-* Ativ. 11 - Operações Condicionais Booleanas em Kotlin: https://replit.com/@PortalSoap/BooleanKotlin?v=1#main.kt
-* Ativ. 12 - Funções com Parâmetros em Kotlin: https://replit.com/@PortalSoap/ParametersKotlin?v=1#main.kt
-* Ativ. 13 - Questionário "Padrões de Design Mobile": https://docs.google.com/document/d/1j8vh7l1iOynTcpaBIH0N6TS3fquZuI04k1LNYzP0A5s/edit?usp=sharing
-* Ativ. 14 - Calculadora de Soma: https://github.com/PortalSoap/mit-ai2-app-dis/blob/main/SumApp.apk
-* Ativ. 15 - Entrada de Dados: https://replit.com/@PortalSoap/InputKotlin?v=1#main.kt
-* Ativ. 16 - Equação de 2º Grau: https://replit.com/@PortalSoap/EquacaoSegundoGrauKotlin?v=1#main.kt
-* Ativ. 17 - Questionário "Menu Android": https://docs.google.com/document/d/1DRpNFfh4Jghgabd8D7FFM-RgvZj8nMEonNF6p_8eyks/edit?usp=sharing
-* Ativ. 18 - Projeto "Calculadora" em Orientação a Objetos: https://replit.com/@PortalSoap/CalculadoraOOP?v=1#main.kt
-* Ativ. 19 - Android Studio - OK
+* Ativ 1 - Olá Mundo - Android Studio - ok
+* Ativ 2 - 
 
 ### Melissa
 
