@@ -173,7 +173,7 @@
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1uxy6PmL227h7Bcy2ttJ3DyklN-ASVJKHkdz-FBEBQaQ/edit?usp=sharing
 
 ### Rayssa
 
