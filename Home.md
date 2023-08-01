@@ -48,7 +48,7 @@
 ### Gabriel H
 
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
@@ -56,7 +56,7 @@
 
 ### Gabriel R
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
