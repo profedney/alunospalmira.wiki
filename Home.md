@@ -119,7 +119,7 @@
 ### Kauan E
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1-utGwESIu0EJsLZX-4Y0Ri8qoDhmVLXpNkrlREbz-8w/edit?usp=sharing
 
 
 
