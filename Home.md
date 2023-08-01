@@ -104,7 +104,7 @@
 ### J Lopes
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - https://docs.google.com/document/d/1BksjvfEL4R-5lwywukkVaNN2njHwiqsp10i4V2e3JYA/edit?usp=sharing
+* Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1BksjvfEL4R-5lwywukkVaNN2njHwiqsp10i4V2e3JYA/edit?usp=sharing
 
 
 
