@@ -126,7 +126,7 @@
 ### Kauê
 
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
@@ -143,7 +143,7 @@
 ### Melissa
 
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
@@ -199,13 +199,13 @@
 ### Thiago R
 
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
 ### Wagner
 
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
