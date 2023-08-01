@@ -82,20 +82,20 @@
 
 ### João
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
 ### J Gomes
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
 
 ### J Brunetti
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
@@ -118,7 +118,7 @@
 
 ### Kauan E
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
