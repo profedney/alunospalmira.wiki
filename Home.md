@@ -14,7 +14,7 @@
 ### Abner
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
 
 
 ### Amanda G
