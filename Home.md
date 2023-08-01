@@ -77,7 +77,7 @@
 ### Isabelly
 
 * Ativ 1 - 
-* Ativ 2 -A HISTÓRIA DA TECNOLOGIA:
+* Ativ 2 -A HISTÓRIA :
  https://docs.google.com/document/d/1UYfokMpCYI-x_m9RwafxsjwnCreAivoVJPDUqYIbObE/edit?usp=sharing
 
 
