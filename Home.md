@@ -20,7 +20,7 @@
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - História da internet: https://docs.google.com/document/d/1ZIGb97dTDDd3zXYy0acaGioxFquidnFRE5iRUIpqNhM/edit?usp=sharing
 
 ### Amanda T
 
