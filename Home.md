@@ -41,7 +41,7 @@
 
 ### Deivid
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
@@ -102,7 +102,7 @@
 
 ### J Lopes
 
-* Ativ 1 - 
+* Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
