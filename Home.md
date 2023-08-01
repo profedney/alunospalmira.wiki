@@ -57,7 +57,7 @@
 ### Gabriel R
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - História - https://docs.google.com/document/d/1hkDVauRPke8arV2xGwaxUCQOwU_cZu3EEeTfmmCtcDY/edit?usp=sharing 
 
 
 ### Gabrielly
