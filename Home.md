@@ -201,7 +201,7 @@
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1liYoPb9--rQFrpPWbYJa0zN26uq_wZ3gsNxUMbNXapk/edit?usp=sharing
 
 
 ### Wagner
