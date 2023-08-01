@@ -25,7 +25,7 @@
 ### Amanda T
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1t-EGA1xcZA8XSDMM8ZHdoncDBRcMNonsg6LFsNyXAWs/edit?usp=sharing
 
 
 ### Ana
