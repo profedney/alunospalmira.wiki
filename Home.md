@@ -158,7 +158,7 @@
 
 
 * Ativ 1 - Olá Mundo - Android Studio - OK
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/10X7lj3NqN1_og0IxO1n7P_GQaI21kBUkWzSUUosi8Rg/edit?usp=sharing 
 
 
 
