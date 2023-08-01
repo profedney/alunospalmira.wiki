@@ -166,7 +166,7 @@
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - História da Internet: https://docs.google.com/document/d/1hhgUyccK_7-YSTOVvEFBhNRswfXf7kHCbrWru4eOeNs/edit?usp=sharing
 
 
 ### Raquel
