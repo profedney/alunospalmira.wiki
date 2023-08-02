@@ -108,12 +108,16 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### J Gomes
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1EzH8yrX2UrxFCicJjbXQxQHmsQzjw-dYAnC1HNV16jw/edit
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 
@@ -121,14 +125,16 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### J Lopes
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1BksjvfEL4R-5lwywukkVaNN2njHwiqsp10i4V2e3JYA/edit?usp=sharing
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 
@@ -137,14 +143,16 @@
 
 * Ativ 1 - 
 * Ativ 2 - 
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Kauan E
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1-utGwESIu0EJsLZX-4Y0Ri8qoDhmVLXpNkrlREbz-8w/edit?usp=sharing
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Kauê
@@ -152,7 +160,8 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1XqkCid-nsbZqkeWwjuVibO1nDNWeIUnEvEsoCu6sw18/edit?usp=sharing
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 
@@ -162,14 +171,16 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - Ok
 * Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1Pnzw5J63GoHKaizzeetBIm9MpAke8_njLQ9c2vtL-kQ/edit?usp=sharing
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 ### Melissa
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1c0UksZ2J7pNgY9PXxrma_QLJiI4jkncPog8jm33Buyo/edit?usp=sharing
-
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Nicolas
@@ -177,6 +188,8 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - OK
 * Ativ 2 - https://docs.google.com/document/d/1oyvoPFqpvBwcCjRnVnWMYr9nNnyb1Ev7kKVrM1xNCTs/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 ### Otávio
 
