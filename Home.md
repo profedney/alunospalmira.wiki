@@ -145,7 +145,7 @@
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1c0UksZ2J7pNgY9PXxrma_QLJiI4jkncPog8jm33Buyo/edit?usp=sharing
 
 
 
