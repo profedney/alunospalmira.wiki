@@ -47,18 +47,24 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - A história da internet: https://docs.google.com/document/d/1h42m9IlCbWq1bMJXLAH_B6XNpB31bYyJMypZr5863bA/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Deivid
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1J6HZaORT6f658PzIen_jDrhHegQDvyD7jWnVCg35_sI/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 ### Gabriel H
 
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2: Historia da Internet - https://docs.google.com/document/d/1pbZIoE4_zTfCOTDD9mqQnnQDnfRYTDSFNE_vxXJfEPE/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 
@@ -67,12 +73,16 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - História - https://docs.google.com/document/d/1hkDVauRPke8arV2xGwaxUCQOwU_cZu3EEeTfmmCtcDY/edit?usp=sharing 
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Gabrielly
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 
@@ -81,6 +91,8 @@
 
 * Ativ 1 - 
 * Ativ 2 - https://docs.google.com/document/d/1g6IQOs09zPcwmTYkBQotE3FbUjon8Ry0eJL4RK0HaDc/edit
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Isabelly
@@ -88,6 +100,8 @@
 * Ativ 1 - 
 * Ativ 2 -A HISTÓRIA :
  https://docs.google.com/document/d/1UYfokMpCYI-x_m9RwafxsjwnCreAivoVJPDUqYIbObE/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### João
