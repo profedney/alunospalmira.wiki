@@ -215,6 +215,8 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1uxy6PmL227h7Bcy2ttJ3DyklN-ASVJKHkdz-FBEBQaQ/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4 -https://docs.google.com/document/d/1kxaRL8rEtRQXb0Wg3vNYrUernNUKe01hUfd1Ytw4JYI/edit?usp=sharing
 
 ### Rayssa
 
