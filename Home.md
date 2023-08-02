@@ -80,7 +80,7 @@
 ### Gabrielly
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1_lTFCMYrXrofHUjymgiAWIoz4wc0BWFr_fTYKU_JAJU/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4
 
