@@ -186,7 +186,7 @@
 ### Thaiany
 
 
-* Ativ 1 - 
+* Ativ 1 -  Olá Mundo - Android Studio - ok
 * Ativ 2 - 
 
 
