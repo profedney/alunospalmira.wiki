@@ -239,6 +239,8 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1wgTaiF_6rFq-g7pIpUnKb_w2_UHlMevd9H04_Yvr2kI/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
  
 ### Thiago R
@@ -246,6 +248,8 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1liYoPb9--rQFrpPWbYJa0zN26uq_wZ3gsNxUMbNXapk/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Wagner
@@ -253,4 +257,6 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
