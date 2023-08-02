@@ -8,7 +8,7 @@
 * Ativ 1 - https://www.youtube.com/watch?v=YDhG8sCskxI
 * Ativ 2 - 
 * Ativ 3 - Participou da atividade
-* Ativ 4
+* Ativ 4 - https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
 
 
 ## Atividades Internet e Segurança da Informação
