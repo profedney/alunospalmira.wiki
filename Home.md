@@ -71,7 +71,7 @@
 
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1g6IQOs09zPcwmTYkBQotE3FbUjon8Ry0eJL4RK0HaDc/edit
 
 
 ### Isabelly
