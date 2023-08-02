@@ -143,7 +143,7 @@
 
 * Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - Participou da atividade
+* Ativ 3 -
 * Ativ 4
 
 
