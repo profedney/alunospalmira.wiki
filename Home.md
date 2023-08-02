@@ -33,7 +33,7 @@
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1t-EGA1xcZA8XSDMM8ZHdoncDBRcMNonsg6LFsNyXAWs/edit?usp=sharing
 * Ativ 3 - Participou da atividade
-* Ativ 4
+* Ativ 4 - https://docs.google.com/document/d/1Rg_-wuOs1se4Bg5qs1pWfrhhDtw10c3Efhw981pg5cg/edit?usp=sharing
 
 
 ### Ana
