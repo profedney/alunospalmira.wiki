@@ -7,6 +7,8 @@
 
 * Ativ 1 - https://www.youtube.com/watch?v=YDhG8sCskxI
 * Ativ 2 - 
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ## Atividades Internet e Segurança da Informação
@@ -15,23 +17,31 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - História da internet: https://docs.google.com/document/d/1ZIGb97dTDDd3zXYy0acaGioxFquidnFRE5iRUIpqNhM/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 ### Amanda T
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1t-EGA1xcZA8XSDMM8ZHdoncDBRcMNonsg6LFsNyXAWs/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 
 ### Ana
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - A história da internet https://docs.google.com/document/d/1PD374PplnUqBevaENitF-wfpXGokIpJxjZ0YKSJDPZM/edit?usp=sharing
+* Ativ 3 - Participou da atividade
+* Ativ 4
 
 ### Bruna
 
