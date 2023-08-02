@@ -45,6 +45,7 @@
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Rede de Computadores:https://docs.google.com/document/d/1W0CNWdiltjFtyDlULK6U7fV78D-TB-r6yHFvEJf36NQ/edit?usp=sharing 
 * Ativ 5 - Repositório: https://github.com/anaju68/webpage
+* Págine de teste: https://anaju68.github.io/webpage/
 
 ### Bruna
 
