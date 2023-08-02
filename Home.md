@@ -36,7 +36,7 @@
 ### Bruna
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - A história da internet: https://docs.google.com/document/d/1h42m9IlCbWq1bMJXLAH_B6XNpB31bYyJMypZr5863bA/edit?usp=sharing
 
 
 ### Deivid
