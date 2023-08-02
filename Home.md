@@ -257,6 +257,6 @@
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - 
-* Ativ 3 - Participou da atividade
+* Ativ 3 -
 * Ativ 4
 
