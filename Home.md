@@ -42,8 +42,7 @@
 ### Deivid
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
-* Modelo ABNT - https://docs.google.com/document/d/1J6HZaORT6f658PzIen_jDrhHegQDvyD7jWnVCg35_sI/edit?usp=sharing
+* Ativ 2 - https://docs.google.com/document/d/1J6HZaORT6f658PzIen_jDrhHegQDvyD7jWnVCg35_sI/edit?usp=sharing
 
 ### Gabriel H
 
