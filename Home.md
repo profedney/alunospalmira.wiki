@@ -64,7 +64,7 @@
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2: Historia da Internet - https://docs.google.com/document/d/1pbZIoE4_zTfCOTDD9mqQnnQDnfRYTDSFNE_vxXJfEPE/edit?usp=sharing
 * Ativ 3 - Participou da atividade
-* Ativ 4
+* Ativ 4 - Redes de Computadores: https://docs.google.com/document/d/1Smqc_lVrXub1sB09gZlalEJaw9ymjU1ZDOYPRYkrRjY/edit?usp=sharing
 
 
 
