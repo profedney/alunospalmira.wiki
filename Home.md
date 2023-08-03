@@ -105,7 +105,7 @@
 * Ativ 2 -A HISTÓRIA :
  https://docs.google.com/document/d/1UYfokMpCYI-x_m9RwafxsjwnCreAivoVJPDUqYIbObE/edit?usp=sharing
 * Ativ 3 - Participou da atividade
-* Ativ 4
+* Ativ 4- Redes de computadores:https://docs.google.com/document/d/1rcxi3DHC7Lxp3FZpzU_nSh6EcUNU9Kwr4AHIe-zm6aY/edit?usp=sharing
 
 
 ### João
