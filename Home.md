@@ -64,7 +64,8 @@
 * Ativ 2 - https://docs.google.com/document/d/1J6HZaORT6f658PzIen_jDrhHegQDvyD7jWnVCg35_sI/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/19GFxlyRLqmzBAgLVfXN9FjHZ4YUfQWfXXIKnCEovywY/edit?usp=sharing
-* Ativ 5 - https://rabelaqbv.github.io/htmlcss/
+* Ativ 5 Repositório -https://github.com/Rabelaqbv/htmlcss
+ https://rabelaqbv.github.io/htmlcss/
 ### Gabriel H
 
 
