@@ -31,7 +31,7 @@
 * Ativ 4 - Rede de Computadores: https://docs.google.com/document/d/1YIJqw8FyQwu2eiznZJKDCNVvnS6fcoMoTHClc1J0r_0/edit?usp=sharing
 * Ativ 5 - Repositório:https://github.com/amandaanaju23/web
 * Teste de página: https://amandaanaju23.github.io/web/
-https://amandaanaju23.github.io/html/
+* Ativ 6 - página de teste:https://amandaanaju23.github.io/html/
 
 ### Amanda T
 
