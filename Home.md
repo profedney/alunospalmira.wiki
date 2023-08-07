@@ -29,7 +29,6 @@
 * Ativ 2 - História da internet: https://docs.google.com/document/d/1ZIGb97dTDDd3zXYy0acaGioxFquidnFRE5iRUIpqNhM/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Rede de Computadores: https://docs.google.com/document/d/1YIJqw8FyQwu2eiznZJKDCNVvnS6fcoMoTHClc1J0r_0/edit?usp=sharing
-* Ativ 5- https://github.com/amandaanaju23/web
 
 ### Amanda T
 
@@ -157,9 +156,13 @@
 ### Kauan E
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
+
 * Ativ 2 - https://docs.google.com/document/d/1-utGwESIu0EJsLZX-4Y0Ri8qoDhmVLXpNkrlREbz-8w/edit?usp=sharing
+
 * Ativ 3 - Participou da atividade
+
 * Ativ 4 - https://docs.google.com/document/d/1lpTDlkSmxV7cdHXzFwzrabbsdMwUy-h6uU-V0pIoWhQ/edit?usp=sharing
+
 *  Ativ 5-Repositorio- https://github.com/enthony17/fsociety
 
 Pagina teste-https://enthony17.github.io/fsociety/
