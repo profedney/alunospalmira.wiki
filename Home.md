@@ -29,6 +29,7 @@
 * Ativ 2 - História da internet: https://docs.google.com/document/d/1ZIGb97dTDDd3zXYy0acaGioxFquidnFRE5iRUIpqNhM/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Rede de Computadores: https://docs.google.com/document/d/1YIJqw8FyQwu2eiznZJKDCNVvnS6fcoMoTHClc1J0r_0/edit?usp=sharing
+https://github.com/amandaanaju23/web
 * Teste de página: https://amandaanaju23.github.io/web/
 
 ### Amanda T
