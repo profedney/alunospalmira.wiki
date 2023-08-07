@@ -185,7 +185,7 @@
 * Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1c0UksZ2J7pNgY9PXxrma_QLJiI4jkncPog8jm33Buyo/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - https://docs.google.com/document/d/1cVa0dXi5G556kcdnEJfOrC3m8-WVXRQnyx7B9htro5I/edit?usp=sharing
-
+* Ativ 6 - https://lopeslima.github.io/htmlcss/
 
 ### Nicolas
 
