@@ -251,7 +251,8 @@
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/14jLjMZ5tZP7B40DW5wvpUSVB2-n5A3pio36hwEahf5o/edit?usp=sharing
 * Ativ 5 - https://thiiagodantas.github.io/webpage/
- 
+* Ativ 6 - https://thiiagodantas.github.io/htmlcss/
+
 ### Thiago R
 
 
