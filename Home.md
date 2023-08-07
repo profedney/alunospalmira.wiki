@@ -29,9 +29,8 @@
 * Ativ 2 - História da internet: https://docs.google.com/document/d/1ZIGb97dTDDd3zXYy0acaGioxFquidnFRE5iRUIpqNhM/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Rede de Computadores: https://docs.google.com/document/d/1YIJqw8FyQwu2eiznZJKDCNVvnS6fcoMoTHClc1J0r_0/edit?usp=sharing
-* Ativ 5 - Repositório:https://github.com/amandaanaju23/web
-* Teste de página: https://amandaanaju23.github.io/web/
-* Ativ 6 - página de teste:https://amandaanaju23.github.io/html/
+* Ativ 5 - página de teste:https://amandaanaju23.github.io/html/
+* Repositório: https://github.com/amandaanaju23/html
 
 ### Amanda T
 
@@ -228,7 +227,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 2 - História da Internet: https://docs.google.com/document/d/1hhgUyccK_7-YSTOVvEFBhNRswfXf7kHCbrWru4eOeNs/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Questionário sobre Rede de Computadores- https://docs.google.com/document/d/1YwJ5D3ODTTCKbpv3pTomklQCKSS-96cDYNyCysXvm4E/edit?usp=sharing
-* Ativ 5 - Repositório de Página Web - https://github.com/Nego-05/htmlcss
+
 
 ### Raquel
 
