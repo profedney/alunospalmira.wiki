@@ -140,7 +140,9 @@
 * Ativ 2 - Questionário sobre a História da Internet - https://docs.google.com/document/d/1BksjvfEL4R-5lwywukkVaNN2njHwiqsp10i4V2e3JYA/edit?usp=sharing
 * Ativ 3 - Participou da atividade - ok
 * Ativ 4 - https://docs.google.com/document/d/1RN3uiqkmDl7EYHHaFLvO5HruiJ6pAhcAsA35WAIFWsI/edit?usp=sharing
-* Ativ 5 - https://lopeslima.github.io/htmlcss-juju/
+* Ativ 5 - Repositório - https://github.com/lopeslima/htmlcss-juju
+* Página teste - https://lopeslima.github.io/htmlcss-juju/
+
 
 
 
