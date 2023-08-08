@@ -86,7 +86,7 @@
 * Ativ 4 - Rede de Computadores: https://docs.google.com/document/d/1Smqc_lVrXub1sB09gZlalEJaw9ymjU1ZDOYPRYkrRjY/edit?usp=sharing
 * Ativ 5 - Link do site e repositório: (repositório - https://github.com/kung332/htmlcss); (link do site - https://localhost/htmlcss/) 
 * Ativ 6 - Comandos básicos LINUX: https://github.com/kung332/linhadecomandolinux/wiki
-* Ativ 7 - Flex-Box: (repositório - https://github.com/kung332/htmlcss); (link do site - https://localhost/htmlcss/) 
+* Ativ 7 - Flex-Box: (repositório - https://github.com/kung332/htmlcss); (link do site - https://kung332.github.io/htmlcss/) 
 
 ### Gabriel R
 
