@@ -213,7 +213,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 2 - https://docs.google.com/document/d/1oyvoPFqpvBwcCjRnVnWMYr9nNnyb1Ev7kKVrM1xNCTs/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/19nJg5_AcjZZEos_FuQKNMkVyNMxRgjC7Ffn6CMFlvtY/edit?usp=sharing
-* Ativ 5 - https://github.com/NICKAOO/treinamento-de-linguagens
+* Ativ 5 - https://github.com/NICKAOO/treinamento-de-linguagens - http://localhost/newsite/index.html
 
 ### Otávio
 
