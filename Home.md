@@ -20,7 +20,8 @@
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
 * Ativ 3 - Participou da atividade
-* Ativ 4https://docs.google.com/document/d/1vEY4ZWUDJ7oRh8Jpg7Z4FN7jyM2thoJrBEdWfJUCJMY/edit?usp=sharing
+* Ativ 4 - https://docs.google.com/document/d/1vEY4ZWUDJ7oRh8Jpg7Z4FN7jyM2thoJrBEdWfJUCJMY/edit?usp=sharing
+* Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit
 
 
 ### Amanda G
