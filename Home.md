@@ -177,6 +177,8 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 
 Pagina teste-https://enthony17.github.io/fsociety/
 
+* Ativ 6- https://github.com/enthony17/comandos_linux/wiki
+
 ### Kauê
 
 
