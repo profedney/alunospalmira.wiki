@@ -158,7 +158,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 4 - https://docs.google.com/document/d/1RN3uiqkmDl7EYHHaFLvO5HruiJ6pAhcAsA35WAIFWsI/edit?usp=sharing
 * Ativ 5 - Repositório: https://github.com/lopeslima/htmlcss-juju
 * Página teste: https://lopeslima.github.io/htmlcss-juju/
-* Ativ 6 - https://github.com/lopeslima/linux-juju/wiki
+* Ativ 6 - Linha de comandos Linux - https://github.com/lopeslima/linux-juju/wiki
 
 
 
