@@ -51,7 +51,7 @@
 * Ativ 5 - Repositório: https://github.com/anaju68/webpage
 * Página de teste: https://anaju68.github.io/webpage/
 * Ativ 5 - pagina de teste: https://anaju68.github.io/htmlcss/
-* Ativ 6 - linya de comandos linux: https://github.com/anaju68/comando/wiki
+* Ativ 6 - linha de comandos linux: https://github.com/anaju68/comando/wiki
 
 ### Bruna
 
