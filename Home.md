@@ -287,6 +287,7 @@ Ativ 6 - https://github.com/kekeldaquebrada/linux/wiki
 * Ativ 4 - https://docs.google.com/document/d/14jLjMZ5tZP7B40DW5wvpUSVB2-n5A3pio36hwEahf5o/edit?usp=sharing
 * Ativ 5 - https://thiiagodantas.github.io/webpage/ - https://thiiagodantas.github.io/htmlcss/
 * Ativ 6 - https://github.com/thiiagodantas/linux/wiki
+* Ativ 7 - https://github.com/thiiagodantas/flex
 
 ### Thiago R
 
