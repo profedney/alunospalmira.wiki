@@ -59,6 +59,7 @@
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/1MUlJypiV_bNJu9JHJtPo8WqeD175TGySkERs6kUFp9I/edit?usp=sharing
 * Ativ 5 - https://xxbrunisxx.github.io/WebPage/ - https://xxbrunisxx.github.io/htmlc/
+* Pagina teste - https://github.com/xxBrunisxx/LINUX/wiki
 ### Deivid
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
