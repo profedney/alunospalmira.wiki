@@ -259,8 +259,8 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 4 -https://docs.google.com/document/d/1kxaRL8rEtRQXb0Wg3vNYrUernNUKe01hUfd1Ytw4JYI/edit?usp=sharing
 * Ativ 5- Repositorio:https://github.com/kekeldaquebrada/CSH
          pagina de teste:https://kekeldaquebrada.github.io/CSH/
-Ativ 6 - https://github.com/kekeldaquebrada/linux/wiki
-Ativ 7 _ Flex:https://github.com/kekeldaquebrada/flex
+* Ativ 6 - https://github.com/kekeldaquebrada/linux/wiki
+* Ativ 7 _ Flex:https://github.com/kekeldaquebrada/flex
 ### Rayssa
 
 * Ativ 1:
