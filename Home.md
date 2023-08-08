@@ -218,7 +218,6 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 3 - 
 * Ativ 4 - https://docs.google.com/document/d/1cVa0dXi5G556kcdnEJfOrC3m8-WVXRQnyx7B9htro5I/edit?usp=sharing
 * Ativ 5 - https://lopeslima.github.io/htmlcss/
-* Ativ 6 - https://github.com/lopeslima/comandolinux/wiki
 
 ### Nicolas
 
@@ -289,6 +288,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 4 - https://docs.google.com/document/d/14jLjMZ5tZP7B40DW5wvpUSVB2-n5A3pio36hwEahf5o/edit?usp=sharing
 * Ativ 5 - https://thiiagodantas.github.io/webpage/ - https://thiiagodantas.github.io/htmlcss/
 * Ativ 6 - https://github.com/thiiagodantas/linux/wiki
+* Ativ 7 - https://github.com/thiiagodantas/flex
 
 ### Thiago R
 
