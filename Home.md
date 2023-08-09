@@ -259,6 +259,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Questionário sobre Rede de Computadores - https://docs.google.com/document/d/1YwJ5D3ODTTCKbpv3pTomklQCKSS-96cDYNyCysXvm4E/edit?usp=sharing
 * Ativ 5 - Repositorio: https://nego-05.github.io/htmlcss/
+* Ativ 6 - Comando Linux: https://github.com/Nego-05/ComandoLinux/wiki
 
 ### Raquel
 
