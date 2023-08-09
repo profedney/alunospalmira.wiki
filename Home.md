@@ -24,7 +24,7 @@
 * Ativ 5 - página teste  : http://localhost/htmlcss/
 * Repositorio : https://github.com/jezrreloriginal/atv6/tree/main/htmlcss-main/htmlcss-main
 * Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit
-* Ativ 7 -http://localhost/htmlcss/
+
 
 ### Amanda G
 
