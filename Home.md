@@ -74,7 +74,7 @@
 * Ativ 4 - https://docs.google.com/document/d/19GFxlyRLqmzBAgLVfXN9FjHZ4YUfQWfXXIKnCEovywY/edit?usp=sharing
 * Ativ 5 Repositório -https://github.com/Rabelaqbv/htmlcss
 * Teste: https://rabelaqbv.github.io/htmlcss/
-* Ativ 6
+* Ativ 6 https://github.com/Rabelaqbv/linux/wiki
 
 
 ### Gabriel H
