@@ -24,7 +24,7 @@
 * Ativ 5 - página teste  : http://localhost/htmlcss/
 * Repositorio : https://github.com/jezrreloriginal/atv6/tree/main/htmlcss-main/htmlcss-main
 * Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit
-
+* Ativ 7 -http://localhost/htmlcss/
 
 ### Amanda G
 
@@ -244,10 +244,9 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 2 - https://docs.google.com/document/d/10X7lj3NqN1_og0IxO1n7P_GQaI21kBUkWzSUUosi8Rg/edit?usp=sharing 
 * Ativ 3 - participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/1gJqhfxpXZf-kbTxuDxbUDhBAU3FINIiepzo6QryNuzA/edit?usp=sharing
-* Ativ 5 - file:///C:/xampp/htdocs/htmlcss/index.html
-* Ativ 6 - https://github.com/otaviomd12/Caderno-SEG-da-INFO/wiki/SEGURAN%C3%87A-DA-INFORMA%C3%87%C3%82O!
-* Ativ 7 - Repositório: https://github.com/otaviomd12/htmlcss  Site: https://otaviomd12.github.io/htmlcss/
-
+* Ativ 5 - https://github.com/otaviomd12/Caderno-SEG-da-INFO/wiki/SEGURAN%C3%87A-DA-INFORMA%C3%87%C3%82O!
+* Ativ 6 - Repositório: https://github.com/otaviomd12/htmlcss  Site: https://otaviomd12.github.io/htmlcss/
+* Ativ 7 -
 
 
 
