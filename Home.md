@@ -43,9 +43,9 @@
 * Ativ 2 - https://docs.google.com/document/d/1t-EGA1xcZA8XSDMM8ZHdoncDBRcMNonsg6LFsNyXAWs/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/1Rg_-wuOs1se4Bg5qs1pWfrhhDtw10c3Efhw981pg5cg/edit?usp=sharing
-* Ativ 5 - https://github.com/amanda2363/yea/tree/main/Otavio https://localhost/Otavio/
+* Ativ 5 - https://github.com/amanda2363/yea/tree/main/Otavio https://amanda2363.github.io/Atividade/
 * Ativ 6 - https://github.com/amanda2363/Atividade/wiki
-
+* Ativ 7 - https://amanda2363.github.io/Atividade/
 
 ### Ana
 
