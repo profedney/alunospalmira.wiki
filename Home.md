@@ -114,7 +114,7 @@
 * Ativ 1 - Olá Mundo - Android Studio - ok
 * Ativ 2 - https://docs.google.com/document/d/1g6IQOs09zPcwmTYkBQotE3FbUjon8Ry0eJL4RK0HaDc/edit
 * Ativ 3 - Participou da atividade
-* Ativ 4
+* Ativ 4 - https://docs.google.com/document/d/1aoY9v1jlPW55x4YFdm_snS8QAra1zXM3ggm3vgZlGxQ/edit
 * Ativ 5- Repo.- https://github.com/Gigiboia/htmlcss
 Pag. teste- https://gigiboia.github.io/htmlcss/
 
