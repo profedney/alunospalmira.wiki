@@ -133,10 +133,11 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 ### João
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1C8bpy39kn1mm3FTab2JXAEcs4S0o6QbF8qvyHVYUlls/edit?usp=sharing
 * Ativ 3 - Participou da atividade
-* Ativ 4
-
+* Ativ 4-
+* Ativ 5-
+* Ativ 6-
 
 ### J Gomes
 
