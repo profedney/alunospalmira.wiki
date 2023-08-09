@@ -95,6 +95,8 @@
 * Ativ 3 - Participou da atividade
 * Ativ 4 - Rede de computadores - https://docs.google.com/document/d/1IpUAM1ITSHXyfX5ZoiXdLZmV7bpfICUCw9Tg041Q9wg/edit?usp=sharing
 * Ativ 5 - repositorio - https://github.com/GLzinhu/htmlcss - site teste https://glzinhu.github.io/htmlcss/
+* Ativ 6 - linux comandos - https://github.com/GLzinhu/linux/wiki
+* Ativ 7 
 
 
 ### Gabrielly
