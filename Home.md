@@ -119,6 +119,7 @@
 * Ativ 4 - https://docs.google.com/document/d/1aoY9v1jlPW55x4YFdm_snS8QAra1zXM3ggm3vgZlGxQ/edit
 * Ativ 5- Repo.- https://github.com/Gigiboia/htmlcss
 Pag. teste- https://gigiboia.github.io/htmlcss/
+* Ativ 6 - https://github.com/Gigiboia/Linux/wiki
 
 ### Isabelly
 
