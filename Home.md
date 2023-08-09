@@ -175,9 +175,9 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 2 - https://docs.google.com/document/d/1tnLlhe232rI1kRccz0PJOfPkbP4BXlsIaQMc4MZ7DiA/edit?usp=sharing
 * Ativ 3 -
 * Ativ 4 -https://docs.google.com/document/d/1in7Yo9gg1px-8xrO4e847QdghN4LV2fJxA52XeYv230/edit?usp=sharing
-* Ativ 5-Repo-https://github.com/KAUAN7CR7/Htmlcss
-pagina teste-https://kauan7cr7.github.io/Htmlcss/
-* Ativ 6-
+* Ativ 5-Repo- https://github.com/KAUAN7CR7/Htmlcss
+pagina teste- https://kauan7cr7.github.io/Htmlcss/
+* Ativ 6- https://github.com/KAUAN7CR7/Comandos_linux/wiki
 
 ### Kauan E
 
