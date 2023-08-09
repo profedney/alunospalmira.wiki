@@ -137,7 +137,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 3 - Participou da atividade
 * Ativ 4-
 * Ativ 5-
-* Ativ 6-
+* Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
 
 ### J Gomes
 
