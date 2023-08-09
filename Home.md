@@ -243,6 +243,9 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 4 - https://docs.google.com/document/d/1gJqhfxpXZf-kbTxuDxbUDhBAU3FINIiepzo6QryNuzA/edit?usp=sharing
 * Ativ 5 - file:///C:/xampp/htdocs/htmlcss/index.html
 * Ativ 6 - https://github.com/otaviomd12/Caderno-SEG-da-INFO/wiki/SEGURAN%C3%87A-DA-INFORMA%C3%87%C3%82O!
+* Ativ 7 - Repositório: https://github.com/otaviomd12/htmlcss  Site: https://otaviomd12.github.io/htmlcss/
+
+
 
 
 
