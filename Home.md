@@ -296,7 +296,9 @@ Flex:https://github.com/kekeldaquebrada/flex
 * Ativ 2 - https://docs.google.com/document/d/1ZVM7VsOYmyo3oEEk5Si_G_TFSTevIjWNu_9mqaCLPPQ/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/1Z6hjf8cE3lLa3xsaFp-jO0Bd9_75hM2ttjikdEtkfFA/edit?usp=sharing
+* Ativ 5- Repo.-https://github.com/thaythay21/htmlcss
 
+Pagina teste-https://thaythay21.github.io/htmlcss/
 
 
 ### Thiago D
