@@ -223,6 +223,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 4 - Questionário sobre Rede de Computadores - https://docs.google.com/document/d/1Vy0HGWFZQ0zHTpEg1ugs2TDlMsjprb5APM1Qxi6ilmA/edit?usp=sharing
 * Ativ 5 - Repositório de Página Web - https://github.com/PortalSoap/vscode-web-repository
     Site: https://portalsoap.github.io/vscode-web-repository/index.html
+* Ativ 6 - Anotação de comandos Linux - https://github.com/PortalSoap/temprep-comandos-linux/wiki/Comandos-B%C3%A1sicos-LINUX
 
 ### Melissa
 
