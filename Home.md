@@ -174,7 +174,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 5 - Repositório: https://github.com/lopeslima/htmlcss-juju
 * Página teste: https://lopeslima.github.io/htmlcss-juju/
 * Ativ 6 - Linha de comandos Linux - https://github.com/lopeslima/linux-juju/wiki
-* https://github.com/lopeslima/gitevscode.juju
+* Ativ 7 - https://github.com/lopeslima/gitevscode.juju
 
 
 
