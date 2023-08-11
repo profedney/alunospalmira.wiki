@@ -12,7 +12,7 @@
 * Ativ 5 - Repositório: https://github.com/profedney/htmlcss
 * Pagina teste:https://profedney.github.io/htmlcss/ 
 * Ativ 6 - Comados Linux
-* Ativ 7 - Flexbox Galeria imagem
+* Ativ 7 - Flexbox Galeria imagem: https://github.com/profedney/photo-flexbox 
 
 
 
