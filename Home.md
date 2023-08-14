@@ -330,6 +330,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 Pagina de teste-https://threi085.github.io/html/
 
 * Ativ 6 - https://github.com/threi085/comandoslinux/wiki
+* Ativ 7 - https://threi085.github.io/html/
 
 ### Wagner
 
