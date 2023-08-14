@@ -113,6 +113,7 @@
 * Ativ 5 - Repositorio:https://github.com/blackwindow0000/htmlcss1
 
 * Pagina teste:https://blackwindow0000.github.io/htmlcss1/
+* Ativ 6 -https://github.com/blackwindow0000/linhas-de-comando-linux/wiki
 
 
 
