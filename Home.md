@@ -11,7 +11,7 @@
 * Ativ 4 - https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
 * Ativ 5 - Repositório: https://github.com/profedney/htmlcss
 * Pagina teste:https://profedney.github.io/htmlcss/ 
-* Ativ 6 - Comados Linux
+* Ativ 6 - Comados Linux <br></br>
 * Ativ 7 - Flexbox Galeria imagem: https://github.com/profedney/photo-flexbox 
 
 
