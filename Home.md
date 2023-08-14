@@ -332,7 +332,6 @@ Pagina de teste-https://threi085.github.io/html/
 ### Wagner
 
 
-* Ativ 1 - Olá Mundo - Android Studio - ok
 * Atv 1 - Olá Mundo - Android Studio - ok
 * Atv 2 - https://docs.google.com/document/d/1QS5FtjtXNlJxdazkNcS4q3sps8DlMK2cfx1jDKA2GXI/edit?usp=sharing
 * Atv 3 - Participar da atividade
