@@ -38,6 +38,7 @@
 * Ativ 5 - Página de teste:https://amandaanaju23.github.io/html/
 * Repositório: https://github.com/amandaanaju23/html
 * Ativ 6 - Linha de comandos Linux:https://github.com/amandaanaju23/COMANDOS/wiki
+* Ativ 7 - Flexbox Galeria imagem:https://github.com/amandaanaju23/gitevscode
 
 
 ### Amanda T
