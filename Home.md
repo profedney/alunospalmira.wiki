@@ -61,6 +61,7 @@
 * Página de teste: https://anaju68.github.io/webpage/
 * Ativ 5 - pagina de teste: https://anaju68.github.io/htmlcss/
 * Ativ 6 - linha de comandos linux: https://github.com/anaju68/comando/wiki
+* Ativ 7 - flexbox galeria de fotos: https://github.com/anaju68/gitevscode
 
 ### Bruna
 
