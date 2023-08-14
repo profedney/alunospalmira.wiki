@@ -251,6 +251,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 4 - https://docs.google.com/document/d/19nJg5_AcjZZEos_FuQKNMkVyNMxRgjC7Ffn6CMFlvtY/edit?usp=sharing
 * Ativ 5 - https://github.com/NICKAOO/treinamento-de-linguagens - http://localhost/newsite/index.html
 * Ativ 6 - https://github.com/NICKAOO/Linux/wiki
+* Ativ 7 - https://nickaoo.github.io/Atividade-7/
 
 ### Otávio
 
