@@ -216,8 +216,8 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/134A42ow0bMEX3OEherrGzVRMxEO3llhAekc_ZxagJ8w/edit?usp=sharing
 * Ativ 5-Repo-https://github.com/K44aue/htmlcss
-
 Pagina teste-https://k44aue.github.io/htmlcss/
+* Ativ 6 - https://github.com/K44aue/comandoslinux/wiki/COMANDOS-LINUX
 
 
 
