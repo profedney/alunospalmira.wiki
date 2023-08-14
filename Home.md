@@ -27,7 +27,7 @@
 * Ativ 5 - página teste  :https://jezrreloriginal.github.io/atv6/
 * Repositorio : https://github.com/jezrreloriginal/atv6/tree/main/htmlcss-main/htmlcss-main
 * Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit
-
+Ativ 7 - Flexbox Galeria imagem: https://jezrreloriginal.github.io/teste/
 
 ### Amanda G
 
