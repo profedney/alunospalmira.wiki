@@ -287,7 +287,8 @@ Pagina teste-https://k44aue.github.io/htmlcss/
          pagina de teste:https://kekeldaquebrada.github.io/CSH/
 Flex:https://github.com/kekeldaquebrada/flex
 * Ativ 6 - https://github.com/kekeldaquebrada/linux/wiki
-
+* Ativ 7:https://kekeldaquebrada.github.io/giitevscode/
+https://github.com/kekeldaquebrada/giitevscode
 ### Rayssa
 
 * Ativ 1:
