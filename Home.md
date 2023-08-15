@@ -221,6 +221,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 5-Repo-https://github.com/K44aue/htmlcss
 Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 6 - https://github.com/K44aue/comandoslinux/wiki/COMANDOS-LINUX
+* Ativ 7 - https://k44aue.github.io/gitevscode/
 
 
 
