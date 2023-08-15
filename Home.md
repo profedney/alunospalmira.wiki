@@ -155,6 +155,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 5- Repo-https://github.com/Rabelaqbv/htmlcsss
  Pagina teste-https://rabelaqbv.github.io/htmlcsss/
 * Ativ 6- https://github.com/Rabelaqbv/Linuxisa/wiki
+* ativ 7- https://github.com/Rabelaqbv/galeria-de-fotos
 * Ativ 8 - Completou a atividade
 
 ### João
