@@ -13,7 +13,8 @@
 * Pagina teste:https://profedney.github.io/htmlcss/ 
 * Ativ 6 - Comados Linux <br></br>
 * Ativ 7 - Flexbox Galeria imagem: https://github.com/profedney/galeriafotos
-* Ativ 8 - Completou a atividade
+* Ativ 8 - Sapinho: https://flexboxfroggy.com/
+
 
 
 
