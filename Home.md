@@ -209,7 +209,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 
 * Ativ 6- https://github.com/enthony17/comandos_linux/wiki
 
-* Ativ 7-Flex box-http://localhost/htmlcss/
+* Ativ 7-Flex box-https://github.com/enthony17/gitevscode
 
 ### Kauê
 
