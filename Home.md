@@ -127,7 +127,7 @@
 * Ativ 5- Repo.- https://github.com/Gigiboia/htmlcss
 Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 6 - https://github.com/Gigiboia/Linux/wiki
-
+* Ativ 7 - https://github.com/Gigiboia/galeriafotos PÁGINA:https://gigiboia.github.io/galeriafotos/
 ### Isabelly
 
 * Ativ 1 - 
