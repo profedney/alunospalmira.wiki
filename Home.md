@@ -52,6 +52,7 @@
 * Ativ 5 - https://amanda2363.github.io/Atividade/
 * Ativ 6 - https://github.com/amanda2363/Atividade/wiki
 * Ativ 7 - https://github.com/amanda2363/Gitevscode
+* Ativ 8 - Completou a atividade
 
 ### Ana
 
@@ -64,6 +65,7 @@
 * Ativ 5 - pagina de teste: https://anaju68.github.io/htmlcss/
 * Ativ 6 - linha de comandos linux: https://github.com/anaju68/comando/wiki
 * Ativ 7 - flexbox galeria de fotos: https://github.com/anaju68/gitevscode
+* Ativ 8 - Completou a atividade
 
 ### Bruna
 
@@ -74,6 +76,9 @@
 * Ativ 5 - https://xxbrunisxx.github.io/WebPage/ - https://xxbrunisxx.github.io/htmlc/
 * Pagina teste - https://github.com/xxBrunisxx/LINUX/wiki
 * Ativ 7 - https://github.com/xxBrunisxx/flex
+* Ativ 8 - Completou a atividade
+
+
 ### Deivid
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
@@ -84,6 +89,7 @@
 * Teste: http://localhost/htmlcss/
 * Ativ 6 https://github.com/Rabelaqbv/linux/wiki
 * Ativ 7 - https://github.com/Rabelaqbv/github
+* Ativ 8 - Completou a atividade
 
 
 ### Gabriel H
