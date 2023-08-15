@@ -30,6 +30,7 @@
 * Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit
 *Ativ 7 - Flexbox Galeria imagem: https://jezrreloriginal.github.io/teste/
 
+
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
@@ -101,6 +102,7 @@
 * Ativ 4 - Rede de Computadores: https://docs.google.com/document/d/1Smqc_lVrXub1sB09gZlalEJaw9ymjU1ZDOYPRYkrRjY/edit?usp=sharing
 * Ativ 5 - Link do site flex-box e repositório: (repositório - https://github.com/kung332/htmlcss); (link do site - https://kung332.github.io/htmlcss/) 
 * Ativ 6 - Comandos básicos LINUX: https://github.com/kung332/linhadecomandolinux/wiki
+* Ativ 8 - Completou a atividade
 
 ### Gabriel R
 
@@ -110,6 +112,7 @@
 * Ativ 4 - Rede de computadores - https://docs.google.com/document/d/1IpUAM1ITSHXyfX5ZoiXdLZmV7bpfICUCw9Tg041Q9wg/edit?usp=sharing
 * Ativ 5 - repositorio - https://github.com/GLzinhu/htmlcss - site teste https://glzinhu.github.io/htmlcss/
 * Ativ 6 - linux comandos - https://github.com/GLzinhu/linux/wiki-
+* Ativ 8 - Completou a atividade
 
 
 
@@ -123,6 +126,7 @@
 
 * Pagina teste:https://blackwindow0000.github.io/htmlcss1/
 * Ativ 6 -https://github.com/blackwindow0000/linhas-de-comando-linux/wiki
+* Ativ 8 - Completou a atividade
 
 
 
@@ -137,6 +141,9 @@
 Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 6 - https://github.com/Gigiboia/Linux/wiki
 * Ativ 7 - https://github.com/Gigiboia/galeriafotos PÁGINA:https://gigiboia.github.io/galeriafotos/
+* Ativ 8 - Completou a atividade
+
+
 ### Isabelly
 
 * Ativ 1 - 
@@ -147,6 +154,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 5- Repo-https://github.com/Rabelaqbv/htmlcsss
  Pagina teste-https://rabelaqbv.github.io/htmlcsss/
 * Ativ 6- https://github.com/Rabelaqbv/Linuxisa/wiki
+* Ativ 8 - Completou a atividade
 
 ### João
 
@@ -158,6 +166,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 
 Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
+* Ativ 8 - Completou a atividade
 
 ### J Gomes
 
@@ -179,6 +188,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 4 - https://docs.google.com/document/d/1tCrBQ9F04Lq8a6J4AnE70SjWbmWdKNDQAWux7nrm6_o/edit?usp=sharing
 * Ativ 5 - https://julescagomona12.github.io/htmlcss/
 * Ativ 6 - https://github.com/julescagomona12/CadernoLinux/wiki
+* Ativ 8 - Completou a atividade
 
 ### J Lopes
 
@@ -203,6 +213,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 5-Repo- https://github.com/KAUAN7CR7/Htmlcss
 pagina teste- https://kauan7cr7.github.io/Htmlcss/
 * Ativ 6- https://github.com/KAUAN7CR7/Comandos_linux/wiki
+* Ativ 8 - Completou a atividade
 
 ### Kauan E
 
@@ -221,6 +232,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 6- https://github.com/enthony17/comandos_linux/wiki
 
 * Ativ 7-Flex box-https://github.com/enthony17/gitevscode
+* Ativ 8 - Completou a atividade
 
 ### Kauê
 
@@ -233,6 +245,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 6 - https://github.com/K44aue/comandoslinux/wiki/COMANDOS-LINUX
 * Ativ 7 - https://k44aue.github.io/gitevscode/
+* Ativ 8 - Completou a atividade
 
 
 
@@ -246,6 +259,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
     Site: https://portalsoap.github.io/vscode-web-repository/index.html
 * Ativ 6 - Anotação de comandos Linux - https://github.com/PortalSoap/temprep-comandos-linux/wiki/Comandos-B%C3%A1sicos-LINUX
 * Ativ 7 - Galeria com Flexbox - https://portalsoap.github.io/github-and-vscode-web/
+* Ativ 8 - Completou a atividade
 
 ### Melissa
 
@@ -256,6 +270,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 4 - https://docs.google.com/document/d/1cVa0dXi5G556kcdnEJfOrC3m8-WVXRQnyx7B9htro5I/edit?usp=sharing
 * Ativ 5 - https://lopeslima.github.io/htmlcss/
 * Ativ 6 - https://github.com/lopeslima/comandolinux/wiki
+* Ativ 8 - Completou a atividade
 
 ### Nicolas
 
