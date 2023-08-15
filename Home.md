@@ -159,6 +159,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 4 - https://docs.google.com/document/d/1Zf-1qP33NjH0-RfclpQCntWtm94sCOX0p1VyofOaDAk/edit
 * Ativ 5 - https://gomona157.github.io/htmlcss/
 * Ativ 6 - https://github.com/gomona157/comandolinux/wiki
+* Ativ 7 - https://github.com/gomona157/gitevscode
 
 
 
