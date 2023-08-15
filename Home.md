@@ -193,7 +193,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 5 - https://julescagomona12.github.io/htmlcss/
 * Ativ 6 - https://github.com/julescagomona12/CadernoLinux/wiki
 * Ativ 7 - Repositorio:
-* Ativ 7 - pagina: file:///C:/Users/TEMP.AzureAD.001/Documents/htmlcss/index.html
+* Ativ 7 - pagina: 
 * Ativ 8 - Completou a atividade
 
 ### J Lopes
