@@ -276,7 +276,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 4 - https://docs.google.com/document/d/1cVa0dXi5G556kcdnEJfOrC3m8-WVXRQnyx7B9htro5I/edit?usp=sharing
 * Ativ 5 - https://lopeslima.github.io/htmlcss/
 * Ativ 6 - https://github.com/lopeslima/comandolinux/wiki
-* Ativ 7 - https://lopeslima.github.io/gitevscode/
+* Ativ 7 - https://lopeslima.github.io/gitevscode/ - repositorio:https://github.com/lopeslima/gitevscode
 * Ativ 8 - Completou a atividade
 
 ### Nicolas
