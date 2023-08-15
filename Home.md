@@ -200,6 +200,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Página teste: https://lopeslima.github.io/htmlcss-juju/
 * Ativ 6 - Linha de comandos Linux - https://github.com/lopeslima/linux-juju/wiki
 * Ativ 7 - https://github.com/lopeslima/gitevscode.juju
+* Ativ 8 - Completou a atividade
 
 
 
@@ -213,7 +214,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 5-Repo- https://github.com/KAUAN7CR7/Htmlcss
 pagina teste- https://kauan7cr7.github.io/Htmlcss/
 * Ativ 6- https://github.com/KAUAN7CR7/Comandos_linux/wiki
-* Ativ 8 - Completou a atividade
+
 
 ### Kauan E
 
@@ -282,6 +283,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 5 - https://github.com/NICKAOO/treinamento-de-linguagens - http://localhost/newsite/index.html
 * Ativ 6 - https://github.com/NICKAOO/Linux/wiki
 * Ativ 7 - https://nickaoo.github.io/Atividade-7/
+* Ativ 8 - Completou a atividade
 
 ### Otávio
 
@@ -293,6 +295,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 5 - Repositório: https://github.com/otaviomd12/htmlcss  Site: https://otaviomd12.github.io/htmlcss/
 * Ativ 6 -https://github.com/otaviomd12/Caderno-SEG-da-INFO/wiki
 * Ativ 7 - https://github.com/otaviomd12/GiteVscode
+* Ativ 8 - Completou a atividade
 
 
 
@@ -306,6 +309,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 4 - Questionário sobre Rede de Computadores - https://docs.google.com/document/d/1YwJ5D3ODTTCKbpv3pTomklQCKSS-96cDYNyCysXvm4E/edit?usp=sharing
 * Ativ 5 - Repositorio: https://nego-05.github.io/htmlcss/
 * Ativ 6 - Comando Linux: https://github.com/Nego-05/ComandoLinux/wiki
+* Ativ 8 - Completou a atividade
 
 ### Raquel
 
@@ -320,6 +324,9 @@ Flex:https://github.com/kekeldaquebrada/flex
 * Ativ 6 - https://github.com/kekeldaquebrada/linux/wiki
 * Ativ 7:https://kekeldaquebrada.github.io/giitevscode/
 https://github.com/kekeldaquebrada/giitevscode
+* Ativ 8 - Completou a atividade
+
+
 ### Rayssa
 
 * Ativ 1:
@@ -350,6 +357,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 5 - https://thiiagodantas.github.io/webpage/ - https://thiiagodantas.github.io/htmlcss/
 * Ativ 6 - https://github.com/thiiagodantas/linux/wiki
 * Ativ 7 - https://github.com/thiiagodantas/flex
+* Ativ 8 - Completou a atividade
 
 ### Thiago R
 
