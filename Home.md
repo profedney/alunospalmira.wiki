@@ -40,6 +40,7 @@
 * Repositório: https://github.com/amandaanaju23/html
 * Ativ 6 - Linha de comandos Linux:https://github.com/amandaanaju23/COMANDOS/wiki
 * Ativ 7 - Flexbox Galeria imagem:https://github.com/amandaanaju23/gitevscode
+* Ativ 8 - Completou a atividade
 
 
 ### Amanda T
