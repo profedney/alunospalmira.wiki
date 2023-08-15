@@ -114,7 +114,7 @@
 * Ativ 5 - repositorio - https://github.com/GLzinhu/htmlcss - site teste https://glzinhu.github.io/htmlcss/
 * Ativ 6 - linux comandos - https://github.com/GLzinhu/linux/wiki-
 * Ativ 7 - flexbox - site https://glzinhu.github.io/agrvai/ - repositório https://github.com/GLzinhu/agrvai
-* Ativ 8 - Completou a atividade
+* Ativ 8 - Completou a atividade em 1°
 
 
 
