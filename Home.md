@@ -338,7 +338,7 @@ https://github.com/kekeldaquebrada/giitevscode
 ### Rayssa
 
 * Ativ 1:
-* Ativ 2 - história da Internet:https://docs.google.com/document/d/19nyAvDKmCnQ9ZqxWCFq2Y3nZ3m3fNMgks6Qb3unWCw0/edit?usp=sharing
+* Ativ 2 - história da Internet: https://docs.google.com/document/d/19nyAvDKmCnQ9ZqxWCFq2Y3nZ3m3fNMgks6Qb3unWCw0/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4
 
