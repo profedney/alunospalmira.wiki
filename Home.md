@@ -340,7 +340,7 @@ https://github.com/kekeldaquebrada/giitevscode
 * Ativ 1:
 * Ativ 2 - história da Internet: https://docs.google.com/document/d/19nyAvDKmCnQ9ZqxWCFq2Y3nZ3m3fNMgks6Qb3unWCw0/edit?usp=sharing
 * Ativ 3 - Participou da atividade
-* Ativ 4
+* Ativ 4 - https://docs.google.com/document/d/1R1rM_zEbghR3n7yZz2LwVyEGQWolQ3T_rrTDhhZBwE8/edit?usp=sharing
 
 
 ### Thaiany
