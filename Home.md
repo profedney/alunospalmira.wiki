@@ -351,9 +351,8 @@ https://github.com/kekeldaquebrada/giitevscode
 * Ativ 3 - Participou da atividade
 * Ativ 4 - https://docs.google.com/document/d/1Z6hjf8cE3lLa3xsaFp-jO0Bd9_75hM2ttjikdEtkfFA/edit?usp=sharing
 * Ativ 5- Repo.-https://github.com/thaythay21/htmlcss
-* Ativ 7- https://github.com/thaythay21/gitevscode
-
 Pagina teste-https://thaythay21.github.io/htmlcss/
+* Ativ 7- https://github.com/thaythay21/gitevscode
 
 
 ### Thiago D
