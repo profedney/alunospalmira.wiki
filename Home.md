@@ -57,6 +57,7 @@
 * Ativ 6 - https://github.com/amanda2363/Atividade/wiki
 * Ativ 7 - https://github.com/amanda2363/Gitevscode
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/amanda2363/Caderno-JS/wiki/Java-Script
 
 ### Ana
 
