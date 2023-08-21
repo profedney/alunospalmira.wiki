@@ -71,6 +71,8 @@
 * Ativ 7 - flexbox galeria de fotos: https://github.com/anaju68/gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - caderno: https://github.com/anaju68/tutorial-javascript/wiki
+pagina tutorial Javascript  file:///C:/Users/TEMP.AzureAD.004/Downloads/jstuto/index.html
+
 ### Bruna
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
