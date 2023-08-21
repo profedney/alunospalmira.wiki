@@ -80,6 +80,7 @@
 * Pagina teste - https://github.com/xxBrunisxx/LINUX/wiki
 * Ativ 7 - https://github.com/xxBrunisxx/flex
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/xxBrunisxx/TutorialJS/wiki
 
 
 ### Deivid
