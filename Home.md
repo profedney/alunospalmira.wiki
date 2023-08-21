@@ -116,7 +116,7 @@
 * Ativ 6 - linux comandos - https://github.com/GLzinhu/linux/wiki-
 * Ativ 7 - flexbox - site https://glzinhu.github.io/agrvai/ - repositório https://github.com/GLzinhu/agrvai
 * Ativ 8 - Completou a atividade em 1°
-
+* Ativ 9 - Tutorial java - https://github.com/GLzinhu/caderno-js/wiki
 
 
 ### Gabrielly
