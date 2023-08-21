@@ -14,7 +14,7 @@
 * Ativ 6 - Comados Linux <br></br>
 * Ativ 7 - Flexbox Galeria imagem: https://github.com/profedney/galeriafotos
 * Ativ 8 - Sapinho: https://flexboxfroggy.com/
-* Atv  9 - https://github.com/jezrreloriginal/caderno-Js
+
 
 
 
@@ -30,7 +30,7 @@
 * Repositorio : https://github.com/jezrreloriginal/atv6/tree/main/htmlcss-main/htmlcss-main
 * Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit <br></br>
 * Ativ 7 - Flexbox Galeria imagem: https://jezrreloriginal.github.io/teste/
-
+* Atv  9 - https://github.com/jezrreloriginal/caderno-Js
 
 ### Amanda G
 
