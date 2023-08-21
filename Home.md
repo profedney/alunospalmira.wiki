@@ -95,7 +95,7 @@
 * Ativ 6 https://github.com/Rabelaqbv/linux/wiki
 * Ativ 7 - https://github.com/Rabelaqbv/github
 * Ativ 8 - Completou a atividade
-
+* Ativ 9 - Tutorial JS: https://github.com/Rabelaqbv/cadernojs/wiki/CADERNOJS
 
 ### Gabriel H
 
