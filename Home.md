@@ -211,7 +211,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6 - Linha de comandos Linux - https://github.com/lopeslima/linux-juju/wiki
 * Ativ 7 - https://github.com/lopeslima/gitevscode.juju
 * Ativ 8 - Completou a atividade
-
+* Ativ 9 - https://github.com/lopeslima/CadernoJs-juju/wiki/CADERNO-JS
 
 
 ### Kauan A
