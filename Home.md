@@ -333,6 +333,7 @@ Flex:https://github.com/kekeldaquebrada/flex
 * Ativ 7:https://kekeldaquebrada.github.io/giitevscode/
 https://github.com/kekeldaquebrada/giitevscode
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/kekeldaquebrada/tutorialjs/wiki
 
 
 ### Rayssa
