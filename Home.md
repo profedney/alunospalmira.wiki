@@ -148,7 +148,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 6 - https://github.com/Gigiboia/Linux/wiki
 * Ativ 7 - https://github.com/Gigiboia/galeriafotos PÁGINA:https://gigiboia.github.io/galeriafotos/
 * Ativ 8 - Completou a atividade
-
+* Ativ 9 - https://github.com/Gigiboia/JavaScript 
 
 ### Isabelly
 
