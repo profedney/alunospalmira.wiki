@@ -70,7 +70,7 @@
 * Ativ 6 - linha de comandos linux: https://github.com/anaju68/comando/wiki
 * Ativ 7 - flexbox galeria de fotos: https://github.com/anaju68/gitevscode
 * Ativ 8 - Completou a atividade
-
+* Ativ 9 - caderno: https://github.com/anaju68/tutorial-javascript/wiki
 ### Bruna
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
