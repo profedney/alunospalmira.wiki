@@ -369,6 +369,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 6 - https://github.com/thiiagodantas/linux/wiki
 * Ativ 7 - https://github.com/thiiagodantas/flex
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/thiiagodantas/TutorialUS/wiki
 
 ### Thiago R
 
