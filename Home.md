@@ -204,6 +204,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 7 - Repositorio: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 
+
 ### J Lopes
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
