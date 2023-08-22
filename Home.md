@@ -330,6 +330,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 5 - Repositorio: https://nego-05.github.io/htmlcss/
 * Ativ 6 - Comando Linux: https://github.com/Nego-05/ComandoLinux/wiki
 * Ativ 8 - Completou a atividade
+* Ativ 9 - Atividade Java: https://github.com/Nego-05/JavaScript
 
 ### Raquel
 
