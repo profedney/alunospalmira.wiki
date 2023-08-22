@@ -31,6 +31,7 @@
 * Repositorio : https://github.com/jezrreloriginal/atv6/tree/main/htmlcss-main/htmlcss-main
 * Ativ 6 - https://github.com/jezrreloriginal/linux/wiki/linux/_edit <br></br>
 * Ativ 7 - Flexbox Galeria imagem: https://jezrreloriginal.github.io/teste/
+* Ativ 8 - Completou a atividade
 * Atv  9 - https://github.com/jezrreloriginal/caderno-Js
 
 ### Amanda G
