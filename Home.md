@@ -116,6 +116,7 @@
 * Ativ 7 - Flexbox Galeria imagem e repositório: ( repositório https://github.com/kung332/flex-box); ( link do site https://kung332.github.io/flex-box/)
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Botão JS: https://github.com/kung332/CADJS/wiki/CAD-JAVA-SCRIPT-PAG-001-21--08-23
+* Ativ 10 - LED: https://github.com/kung332/CADJS/tree/main/webled
 
 ### Gabriel R
 
