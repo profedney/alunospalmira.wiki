@@ -301,6 +301,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 7 - https://nickaoo.github.io/Atividade-7/
 Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/NICKAOO/caderno-Java/wiki
 
 ### Otávio
 
