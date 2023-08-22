@@ -331,6 +331,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 4 - Questionário sobre Rede de Computadores - https://docs.google.com/document/d/1YwJ5D3ODTTCKbpv3pTomklQCKSS-96cDYNyCysXvm4E/edit?usp=sharing
 * Ativ 5 - Repositorio: https://nego-05.github.io/htmlcss/
 * Ativ 6 - Comando Linux: https://github.com/Nego-05/ComandoLinux/wiki
+* Ativ 7 - FlexBox: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Atividade Java: https://github.com/Nego-05/JavaScript
 
