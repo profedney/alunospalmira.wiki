@@ -221,7 +221,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 7 - https://github.com/lopeslima/gitevscode.juju
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/lopeslima/CadernoJs-juju/wiki/CADERNO-JS
-* Ativ 10 -https://github.com/lopeslima/JS-liga-led-juju
+* Ativ 10 - https://github.com/lopeslima/JS-liga-led-juju
 
 
 ### Kauan A
