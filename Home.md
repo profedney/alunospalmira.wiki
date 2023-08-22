@@ -203,6 +203,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6 - https://github.com/julescagomona12/CadernoLinux/wiki
 * Ativ 7 - Repositorio: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
+* Ativ 9 - Atividade Java: https://github.com/julescagomona12/JavaScript
 
 
 ### J Lopes
