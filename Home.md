@@ -319,8 +319,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 7 - https://github.com/otaviomd12/GiteVscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/otaviomd12/Caderno-JS/wiki/Java-Script
-
-
+* Ativ 10 = https://github.com/otaviomd12/Lampada
 
 
 
