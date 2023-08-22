@@ -47,7 +47,7 @@
 * Ativ 7 - Flexbox Galeria imagem:https://github.com/amandaanaju23/gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Caderno java:https://github.com/amandaanaju23/cadernojs/wiki
-* Ativ 10 - Liga led JS:
+* Ativ 10 - Liga led JS:https://github.com/amandaanaju23/java
 
 
 ### Amanda T
