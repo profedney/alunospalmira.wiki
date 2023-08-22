@@ -34,7 +34,7 @@
 * Ativ 7 - Flexbox Galeria imagem: https://jezrreloriginal.github.io/teste/
 * Ativ 8 - Completou a atividade
 * Atv  9 - https://github.com/jezrreloriginal/caderno-Js
-
+* Atv 10 - https://github.com/jezrreloriginal/luaesol
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
