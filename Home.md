@@ -16,6 +16,7 @@
 * Ativ 8 - Sapinho: https://flexboxfroggy.com/
 * Ativ 9 - https://github.com/profedney/jstuto
 * Ativ 10 -Liga led JS -  https://github.com/profedney/jsligaled
+* Ativ 11 - participou debate - cyberpunk
 
 
 
@@ -35,6 +36,8 @@
 * Ativ 8 - Completou a atividade
 * Atv  9 - https://github.com/jezrreloriginal/caderno-Js
 * Atv 10 - https://github.com/jezrreloriginal/luaesol
+* Ativ 11 - participou debate - cyberpunk
+
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
@@ -48,7 +51,7 @@
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Caderno java:https://github.com/amandaanaju23/cadernojs/wiki
 * Ativ 10 - Liga led JS:https://github.com/amandaanaju23/java
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Amanda T
 
@@ -62,6 +65,8 @@
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/amanda2363/Caderno-JS/wiki/Java-Script
 * Ativ 10 - https://github.com/amanda2363/Caderno-JS
+* Ativ 11 - participou debate - cyberpunk
+
 
 ### Ana
 
@@ -77,6 +82,8 @@
 * Ativ 8 - Completou a atividade
 * Ativ 9 - caderno: https://github.com/anaju68/tutorial-javascript/wiki
 * pagina tutorial Javascript  file:///C:/Users/TEMP.AzureAD.004/Downloads/jstuto/index.html
+* Ativ 11 - participou debate - cyberpunk
+
 
 ### Bruna
 
