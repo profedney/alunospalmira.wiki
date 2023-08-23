@@ -307,8 +307,10 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 6 - Anotação de comandos Linux - https://github.com/PortalSoap/temprep-comandos-linux/wiki/Comandos-B%C3%A1sicos-LINUX
 * Ativ 7 - Galeria com Flexbox - https://portalsoap.github.io/github-and-vscode-web/
 * Ativ 8 - Completou a atividade
+* Ativ 9 - Data e Hora / Olá Mundo em JavaScript - https://portalsoap.github.io/javascript-date-and-time/
 * Ativ 10 - Alterar imagem via JS - https://portalsoap.github.io/flip-the-coin/
 * Ativ 11 - participou debate - cyberpunk
+
 ### Melissa
 
 
