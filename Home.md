@@ -362,7 +362,8 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 6 - Comando Linux: https://github.com/Nego-05/ComandoLinux/wiki
 * Ativ 7 - FlexBox: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
-* Ativ 9 - Atividade Java: https://github.com/Nego-05/JavaScript
+* Ativ 9 -
+* Ativ 10 - Atividade Java: https://github.com/Nego-05/JavaScript
 * Ativ 11 - participou debate - cyberpunk
 ### Raquel
 
