@@ -438,6 +438,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/threi085/atv99999999/wiki
 * Ativ 10 - https://github.com/threi085/luz-apagada
+*           https://threi085.github.io/luz-apagada/
 * Ativ 11 - participou debate - cyberpunk
 
 
