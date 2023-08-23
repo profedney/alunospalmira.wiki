@@ -434,5 +434,5 @@ file:///C:/Users/THIAGODANTASRODRIGUE/Desktop/jsled/index.html
 * Atv 3 - Participar da atividade
 * Atv 4 - https://docs.google.com/document/d/1J-lBaK5zgwcriQrYJBm7oQ5gnec4X_jhpB0GVCgl95k/edit?usp=sharing
 * Atv 6 - https://github.com/wagnerxciv/comando_linux/wiki/COMANDO-LINUX
-
 * Ativ 8 - Completou a atividade
+* Atv 9 - https://github.com/wagnerxciv/caderno_java/wiki/JAVASCRIPT
