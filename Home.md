@@ -365,6 +365,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 9 -
 * Ativ 10 - Atividade Java: https://github.com/Nego-05/JavaScript - https://nego-05.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
+
 ### Raquel
 
 
