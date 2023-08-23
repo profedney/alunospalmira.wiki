@@ -52,6 +52,7 @@
 * Ativ 9 - Caderno java:https://github.com/amandaanaju23/cadernojs/wiki
 * Ativ 10 - Liga led JS:https://github.com/amandaanaju23/LED
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1M6eCDv2L5zWWXGTidFn0Kz_M3agCkg-SwktpPVjxlhA/edit
 
 ### Amanda T
 
