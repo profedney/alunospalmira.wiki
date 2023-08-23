@@ -191,7 +191,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 6- https://github.com/Rabelaqbv/Linuxisa/wiki
 * ativ 7- https://github.com/Rabelaqbv/galeria-de-fotos
 * Ativ 8 - Completou a atividade
-* Ativ 9 - file:///C:/Users/TEMP.AzureAD/Desktop/jsled/index.html
+* Ativ 9 - 
 * Ativ 11 - participou debate - cyberpunk
 
 
