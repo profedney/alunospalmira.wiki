@@ -373,6 +373,7 @@ Flex:https://github.com/kekeldaquebrada/flex
 https://github.com/kekeldaquebrada/giitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/kekeldaquebrada/tutorialjs/wiki
+* Ativ 10- https://kekeldaquebrada.github.io/tutorialjs/
 * Ativ 11 - participou debate - cyberpunk
 
 ### Rayssa
