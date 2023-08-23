@@ -83,7 +83,7 @@
 * Ativ 9 - caderno: https://github.com/anaju68/tutorial-javascript/wiki
 * pagina tutorial Javascript  file:///C:/Users/TEMP.AzureAD.004/Downloads/jstuto/index.html
 * Ativ 10 - led js: https://github.com/anaju68/java
-pagina led js: https://anaju68.github.io/java/
+pagina led js:https://anaju68.github.io/java/
 * Ativ 11 - participou debate - cyberpunk
 
 
