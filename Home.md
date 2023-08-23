@@ -81,9 +81,10 @@
 * Ativ 7 - flexbox galeria de fotos: https://github.com/anaju68/gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - caderno: https://github.com/anaju68/tutorial-javascript/wiki
+* Ativ 10 - led js: https://github.com/anaju68/java
 * pagina tutorial Javascript  file:///C:/Users/TEMP.AzureAD.004/Downloads/jstuto/index.html
 * Ativ 11 - participou debate - cyberpunk
-* Ativ 12 - led js: https://github.com/anaju68/java
+
 
 
 ### Bruna
