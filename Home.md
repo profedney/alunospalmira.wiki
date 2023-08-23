@@ -64,7 +64,8 @@
 * Ativ 7 - https://github.com/amanda2363/Gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/amanda2363/Caderno-JS/wiki/Java-Script
-* Ativ 10 - https://github.com/amanda2363/Caderno-JShttps://amanda2363.github.io/Caderno-JS/
+* Ativ 10 -
+*Site:https://amanda2363.github.io/Caderno-JS/
 * Ativ 11 - participou debate - cyberpunk
 
 
