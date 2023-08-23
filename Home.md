@@ -160,6 +160,7 @@ pagina led js: https://anaju68.github.io/java/
 * Pagina teste:https://blackwindow0000.github.io/htmlcss1/
 * Ativ 6 -https://github.com/blackwindow0000/linhas-de-comando-linux/wiki
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/blackwindow0000/cadernoJS
 * Ativ 10 - https://github.com/blackwindow0000/jsled.js
 * Ativ 11 - participou debate - cyberpunk
 
