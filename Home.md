@@ -230,7 +230,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6 - https://github.com/julescagomona12/CadernoLinux/wiki
 * Ativ 7 - Repositorio: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
-* Ativ 9 - Atividade Java: https://github.com/julescagomona12/JavaScript
+* Ativ 10 - Atividade Java: https://github.com/julescagomona12/JavaScript - https://julescagomona12.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
 
 ### J Lopes
