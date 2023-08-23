@@ -96,6 +96,8 @@
 * Ativ 7 - https://github.com/xxBrunisxx/flex
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/xxBrunisxx/TutorialJS/wiki
+* Ativ 11 - participou debate - cyberpunk
+
 
 
 ### Deivid
@@ -110,6 +112,8 @@
 * Ativ 7 - https://github.com/Rabelaqbv/github
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Tutorial JS: https://github.com/Rabelaqbv/cadernojs/wiki/CADERNOJS
+* Ativ 11 - participou debate - cyberpunk
+
 
 ### Gabriel H
 
@@ -124,6 +128,8 @@
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Botão JS: https://github.com/kung332/CADJS/wiki/CAD-JAVA-SCRIPT-PAG-001-21--08-23
 * Ativ 10 - LED: https://github.com/kung332/CADJS/tree/main/webled
+* Ativ 11 - participou debate - cyberpunk
+
 
 ### Gabriel R
 
@@ -136,7 +142,7 @@
 * Ativ 7 - flexbox - site https://glzinhu.github.io/agrvai/ - repositório https://github.com/GLzinhu/agrvai
 * Ativ 8 - Completou a atividade em 1°
 * Ativ 9 - Tutorial java - https://github.com/GLzinhu/caderno-js/wiki
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Gabrielly
 
@@ -150,7 +156,7 @@
 * Ativ 6 -https://github.com/blackwindow0000/linhas-de-comando-linux/wiki
 * Ativ 8 - Completou a atividade
 * Ativ 10 - https://github.com/blackwindow0000/jsled.js
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Giovanna
 
@@ -165,6 +171,8 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 7 - https://github.com/Gigiboia/galeriafotos PÁGINA:https://gigiboia.github.io/galeriafotos/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/Gigiboia/JavaScript PÁGINA: file:///C:/Users/TEMP.AzureAD.000/Desktop/jstuto/index.html
+* Ativ 11 - participou debate - cyberpunk
+
 
 ### Isabelly
 
@@ -178,6 +186,8 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 6- https://github.com/Rabelaqbv/Linuxisa/wiki
 * ativ 7- https://github.com/Rabelaqbv/galeria-de-fotos
 * Ativ 8 - Completou a atividade
+* Ativ 11 - participou debate - cyberpunk
+
 
 ### João
 
@@ -200,7 +210,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 5 - https://gomona157.github.io/htmlcss/
 * Ativ 6 - https://github.com/gomona157/comandolinux/wiki
 * Ativ 7 - https://github.com/gomona157/gitevscode pag:https://gomona157.github.io/gitevscode/
-
+* Ativ 11 - participou debate - cyberpunk
 
 
 ### J Brunetti
@@ -214,7 +224,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 7 - Repositorio: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Atividade Java: https://github.com/julescagomona12/JavaScript
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### J Lopes
 
@@ -229,7 +239,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/lopeslima/CadernoJs-juju/wiki/CADERNO-JS
 * Ativ 10 - https://github.com/lopeslima/JS-liga-led-juju
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Kauan A
 
@@ -261,7 +271,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 
 * Ativ 7-Flex box-https://github.com/enthony17/gitevscode
 * Ativ 8 - Completou a atividade
-
+* Ativ 11 - participou debate - cyberpunk
 ### Kauê
 
 
@@ -275,7 +285,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 7 - https://k44aue.github.io/gitevscode/ repositorio: https://github.com/K44aue/gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/K44aue/javacard/wiki
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Lucas
 
@@ -289,7 +299,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 7 - Galeria com Flexbox - https://portalsoap.github.io/github-and-vscode-web/
 * Ativ 8 - Completou a atividade
 * Ativ 10 - Alterar imagem via JS - https://portalsoap.github.io/flip-the-coin/
-
+* Ativ 11 - participou debate - cyberpunk
 ### Melissa
 
 
@@ -301,7 +311,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 6 - https://github.com/lopeslima/comandolinux/wiki
 * Ativ 7 - https://lopeslima.github.io/gitevscode/ - repositorio:https://github.com/lopeslima/gitevscode
 * Ativ 8 - Completou a atividade
-
+* Ativ 11 - participou debate - cyberpunk
 ### Nicolas
 
 
@@ -316,7 +326,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/NICKAOO/caderno-Java/wiki
 * Ativ 10 - https://nickaoo.github.io/lampada/
-
+* Ativ 11 - participou debate - cyberpunk
 ### Otávio
 
 
@@ -330,7 +340,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/otaviomd12/Caderno-JS/wiki/Java-Script
 * Ativ 10 = https://github.com/otaviomd12/Lampada
-
+* Ativ 11 - participou debate - cyberpunk
 
 
 ### Pedro
@@ -345,7 +355,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 7 - FlexBox: https://github.com/julescagomona12/htmlcss - Pagina:https://julescagomona12.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Atividade Java: https://github.com/Nego-05/JavaScript
-
+* Ativ 11 - participou debate - cyberpunk
 ### Raquel
 
 
@@ -361,7 +371,7 @@ Flex:https://github.com/kekeldaquebrada/flex
 https://github.com/kekeldaquebrada/giitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/kekeldaquebrada/tutorialjs/wiki
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Rayssa
 
@@ -381,7 +391,7 @@ https://github.com/kekeldaquebrada/giitevscode
 * Ativ 5- Repo.-https://github.com/thaythay21/htmlcss
 Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 7- https://github.com/thaythay21/gitevscode
-
+* Ativ 11 - participou debate - cyberpunk
 
 ### Thiago D
 
@@ -395,7 +405,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 7 - https://github.com/thiiagodantas/flex
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/thiiagodantas/TutorialUS/wiki
-
+* Ativ 11 - participou debate - cyberpunk
 ### Thiago R
 
 
@@ -408,7 +418,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 7 - https://threi085.github.io/html/- repositorio:https://github.com/threi085/html
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/threi085/atv99999999/wiki
-
+* Ativ 11 - participou debate - cyberpunk
 ### Wagner
 
 
