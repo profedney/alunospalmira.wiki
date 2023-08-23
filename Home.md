@@ -293,6 +293,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 7 - https://k44aue.github.io/gitevscode/ repositorio: https://github.com/K44aue/gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/K44aue/javacard/wiki
+* Ativ 10 - site https://k44aue.github.io/javascriptissoai/  repositorio https://github.com/K44aue/javascriptissoai
 * Ativ 11 - participou debate - cyberpunk
 
 ### Lucas
