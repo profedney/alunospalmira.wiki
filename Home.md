@@ -133,7 +133,7 @@ pagina led js:https://anaju68.github.io/java/
 * Ativ 7 - Flexbox Galeria imagem e repositório: ( repositório https://github.com/kung332/flex-box); ( link do site https://kung332.github.io/flex-box/)
 * Ativ 8 - Completou a atividade
 * Ativ 9 - Botão JS: https://github.com/kung332/CADJS/wiki/CAD-JAVA-SCRIPT-PAG-001-21--08-23
-* Ativ 10 - LED e repositório: ( repositório: https://github.com/kung332/CADJS/tree/main/webled ); (link do site: file:///C:/Users/GABRIELHENRIQUEDESEN/Downloads/webled/index.html)
+* Ativ 10 - LED e repositório: ( repositório: https://github.com/kung332/CADJS/tree/main/webled ); (link do site: https://kung332.github.io/alguma/ )
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - Deep Web: https://docs.google.com/document/d/1sQ9f3kAg8ZX28MvLNBqa7wG8Yg6GPBcjEpQldw57pGE/edit?usp=sharing
 
