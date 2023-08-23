@@ -353,7 +353,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 * Ativ 10 = https://github.com/otaviomd12/Lampada
 *Site Web:https://otaviomd12.github.io/Lampada/
 * Ativ 11 - participou debate - cyberpunk
-
+* Ativ 12 - https://docs.google.com/document/d/1ky_N_TgIVT94QiJD7kMlhxfnxz2xdRfVmEJMryXIHhQ/edit?usp=sharing
 
 ### Pedro
 
