@@ -99,7 +99,7 @@ pagina led js: https://anaju68.github.io/java/
 * Ativ 7 - https://github.com/xxBrunisxx/flex
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/xxBrunisxx/TutorialJS/wiki
-* Ativ 10 - https://github.com/xxBrunisxx/JSLED
+* Ativ 10 - https://github.com/xxBrunisxx/JSLED link:https://xxbrunisxx.github.io/JSLED/
 * Ativ 11 - participou debate - cyberpunk
 
 
