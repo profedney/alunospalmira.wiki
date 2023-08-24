@@ -393,6 +393,7 @@ https://github.com/kekeldaquebrada/giitevscode
 * Ativ 10- https://kekeldaquebrada.github.io/tutorialjs/
 https://github.com/kekeldaquebrada/tutorialjs/wiki
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 -https://docs.google.com/document/d/1gZm5H2KF476ZY-ivpHQJe85JjEQD12VrglYeFc3nT2U/edit?usp=sharing
 
 ### Rayssa
 
