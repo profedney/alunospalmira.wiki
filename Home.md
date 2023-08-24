@@ -181,6 +181,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 7 - https://github.com/Gigiboia/galeriafotos PÁGINA:https://gigiboia.github.io/galeriafotos/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/Gigiboia/JavaScript PÁGINA: file:///C:/Users/TEMP.AzureAD.000/Desktop/jstuto/index.html
+* Ativ 10 - https://github.com/Gigiboia/jsled
 * Ativ 11 - participou debate - cyberpunk
 
 
