@@ -68,6 +68,7 @@
 * Ativ 10 - https://amanda2363.github.io/Caderno-JS/
 *Site:https://amanda2363.github.io/Caderno-JS/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12- https://docs.google.com/document/d/1JjT5yptfuQZvH4fK8rLWssNmtVXpBAGG35wN3tHSYP0/edit?usp=sharing
 
 
 ### Ana
