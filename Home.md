@@ -188,7 +188,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 9 - https://github.com/Gigiboia/JavaScript PÁGINA: file:///C:/Users/TEMP.AzureAD.000/Desktop/jstuto/index.html
 * Ativ 10 - https://github.com/Gigiboia/jsled
 * Ativ 11 - participou debate - cyberpunk
-
+* Ativ 12 - https://docs.google.com/document/d/1t3Am2Znk-YE5TNxZE6PSVpcgjMbdysQ2XS7gFAGp70M/edit#heading=h.lqo1bkii0v7s
 
 ### Isabelly
 
