@@ -216,7 +216,6 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 
 Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
-* Ativ 7 - https://catatau06.github.io/JAVAscript/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/CATATAU06/JAVA/wiki/JAVA
 * Ativ 11 - participou debate - cyberpunk
@@ -232,7 +231,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 7 - https://github.com/gomona157/gitevscode pag:https://gomona157.github.io/gitevscode/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/gomona157/TutorialJS/wiki
-* Ativ 10 - https://github.com/gomona157/JavaScript
+* Ativ 10 - https://github.com/gomona157/JavaScript pag:https://gomona157.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
 
 
