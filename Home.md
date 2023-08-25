@@ -218,6 +218,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/CATATAU06/JAVA/wiki/JAVA
+* Ativ 12 -https://docs.google.com/document/d/1ckCOrrvHeMtf16Sson6gbbDWjUliCOvdEnCk1Uc2Tj8/edit?usp=sharing
 ### J Gomes
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
