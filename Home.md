@@ -200,7 +200,6 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 5- Repo-https://github.com/Rabelaqbv/htmlcsss
  Pagina teste-https://rabelaqbv.github.io/htmlcsss/
 * Ativ 6- https://github.com/Rabelaqbv/Linuxisa/wiki
-* ativ 7-https://github.com/CATATAU06/JAVAscript PAGINA:https://github.com/Rabelaqbv/galeria-de-fotos
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/Rabelaqbv/jsleed/wiki
 * Ativ 11 - participou debate - cyberpunk
@@ -214,6 +213,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 4-  https://docs.google.com/document/d/1UGKN4HDp_ckp5fCbOo3wQfrXDfOMjq76qzYlQ3xTI-8/edit?usp=sharing
 * Ativ 5-Repo-https://github.com/CATATAU06/htmlcss PAGINA:https://catatau06.github.io/htmlcss/
 * Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
+* Ativ 7-https://github.com/CATATAU06/JAVAscript PAGINA:https://github.com/Rabelaqbv/galeria-de-fotos
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/CATATAU06/JAVA/wiki/JAVA
 * Ativ 10 -https://github.com/CATATAU06/JAVAscript2 PAGINA:https://catatau06.github.io/JAVAscript2/
