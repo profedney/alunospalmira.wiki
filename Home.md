@@ -228,6 +228,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 5 - https://gomona157.github.io/htmlcss/
 * Ativ 6 - https://github.com/gomona157/comandolinux/wiki
 * Ativ 7 - https://github.com/gomona157/gitevscode pag:https://gomona157.github.io/gitevscode/
+* Ativ 9 - https://github.com/gomona157/TutorialJS/wiki
 * Ativ 11 - participou debate - cyberpunk
 
 
