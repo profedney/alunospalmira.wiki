@@ -434,8 +434,8 @@ https://github.com/kekeldaquebrada/tutorialjs/wiki
 * Ativ 4 - https://docs.google.com/document/d/1Z6hjf8cE3lLa3xsaFp-jO0Bd9_75hM2ttjikdEtkfFA/edit?usp=sharing
 * Ativ 5- Repo.-https://github.com/thaythay21/htmlcss
 Pagina teste-https://thaythay21.github.io/htmlcss/
-* Ativ 7- https://github.com/thaythay21/gitevscode
 * Ativ 6 - https://github.com/thaythay21/jsled/wiki
+* Ativ 7- https://github.com/thaythay21/gitevscode
 * Ativ 8 - Completou a atividade
 * Ativ 10 - https://github.com/thaythay21/jsled - https://thaythay21.github.io/jsled/
 * Ativ 11 - participou debate - cyberpunk
