@@ -212,12 +212,11 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 2 - https://docs.google.com/document/d/1C8bpy39kn1mm3FTab2JXAEcs4S0o6QbF8qvyHVYUlls/edit?usp=sharing
 * Ativ 3 - Participou da atividade
 * Ativ 4-  https://docs.google.com/document/d/1UGKN4HDp_ckp5fCbOo3wQfrXDfOMjq76qzYlQ3xTI-8/edit?usp=sharing
-* Ativ 5-Repo-https://github.com/CATATAU06/htmlcss
-
-Pagina web-https://catatau06.github.io/htmlcss/
+* Ativ 5-Repo-https://github.com/CATATAU06/htmlcss PAGINA:https://catatau06.github.io/htmlcss/
 * Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/CATATAU06/JAVA/wiki/JAVA
+* Ativ 10 -https://github.com/CATATAU06/JAVAscript2 PAGINA:https://catatau06.github.io/JAVAscript2/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 -https://docs.google.com/document/d/1ckCOrrvHeMtf16Sson6gbbDWjUliCOvdEnCk1Uc2Tj8/edit?usp=sharing
 ### J Gomes
