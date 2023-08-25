@@ -284,7 +284,7 @@ Pagina teste-https://enthony17.github.io/fsociety/
 * Ativ 7-Flex box-https://github.com/enthony17/gitevscode
 * Ativ 8 - Completou a atividade
 
-* https://github.com/enthony17/JVLED
+* Ativ 10- https://github.com/enthony17/JVLED
 
 * Ativ 11 - participou debate - cyberpunk
 
