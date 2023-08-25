@@ -445,6 +445,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 9 - https://github.com/threi085/atv99999999/wiki
 * Ativ 10 - https://github.com/threi085/luz-apagada-  https://threi085.github.io/luz-apagada/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1X4v_VahYjN_9ITxz6wFWGowZyaAORC08KVOCTfl9Txw/edit?usp=sharing
 
 
 ### Wagner
