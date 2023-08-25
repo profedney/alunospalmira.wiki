@@ -331,6 +331,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 9 - Data e Hora / Olá Mundo em JavaScript - https://portalsoap.github.io/javascript-date-and-time/
 * Ativ 10 - Alterar imagem via JS - https://portalsoap.github.io/flip-the-coin/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - Pesquisa Acadêmica sobre a Deep Web - https://docs.google.com/document/d/12E3k8VrBhnHRW-8o-d1Qih3fAhKcsbFCbUlsWQZn3Qw/edit?usp=sharing
 
 ### Melissa
 
