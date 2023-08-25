@@ -291,6 +291,8 @@ Pagina teste-https://enthony17.github.io/fsociety/
 
 * Ativ 11 - participou debate - cyberpunk
 
+* Ativ 12- https://docs.google.com/document/d/1BLHcd4e1SrhUNMaobteICksT4iNwwKrYCOOtopXfb0c/edit?usp=sharing
+
 ### Kauê
 
 
