@@ -443,6 +443,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 9 - https://github.com/thiiagodantas/TutorialUS/wiki
 * Ativ 10 - https://github.com/thiiagodantas/JsLEDte / https://thiiagodantas.github.io/JsLED/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1akZ8zrX5O0zNAAwzO78paXn9g7T8kRgFivjIkhQx3MI/edit?usp=sharing
 
 ### Thiago R
 
