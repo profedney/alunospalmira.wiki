@@ -89,7 +89,7 @@
 * Ativ 10 - led js: https://github.com/anaju68/java
 pagina led js:https://anaju68.github.io/java/
 * Ativ 11 - participou debate - cyberpunk
-* Ativ 12 - pesquisa Deep Web https://docs.google.com/document/d/1PReAw4_NsD_8q8ik3eMmpVpDv0nfI8RQ7FJlDabRd4w/edit
+* Ativ 12 - pesquisa Deep Web https://docs.google.com/document/d/1PReAw4_NsD_8q8ik3eMmpVpDv0nfI8RQ7FJlDabRd4w/edit?usp=sharing
 
 
 ### Bruna
