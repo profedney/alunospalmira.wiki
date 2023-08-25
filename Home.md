@@ -122,6 +122,7 @@ pagina led js:https://anaju68.github.io/java/
 * Ativ 9 - Tutorial JS: https://github.com/Rabelaqbv/cadernojs/wiki/CADERNOJS
 * Ativ 10 - https://github.com/Rabelaqbv/jsled
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1H7XgsURiillbkkkTn2oMRMbVTdsfkfPYIqmW4xFdmHk/edit?usp=sharing
 
 ### Gabriel H
 
