@@ -232,6 +232,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 9 - https://github.com/gomona157/TutorialJS/wiki
 * Ativ 10 - https://github.com/gomona157/JavaScript pag:https://gomona157.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1jbWf8Nve0HgB3BeuHYWedc0RJrsY6qkt7aDZJ0S7Bho/edit
 
 
 ### J Brunetti
