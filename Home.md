@@ -202,7 +202,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/Rabelaqbv/jsleed/wiki
 * Ativ 11 - participou debate - cyberpunk
-
+* Ativ 12 - https://docs.google.com/document/d/14W6czw_6BXi8lDhPqdDHoZU88PplglcuymNi9G-O9a8/edit?usp=sharing 
 
 ### João
 
