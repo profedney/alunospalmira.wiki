@@ -240,6 +240,7 @@ Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 8 - Completou a atividade
 * Ativ 10 - Atividade Java: https://github.com/julescagomona12/JavaScript - https://julescagomona12.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12- https://docs.google.com/document/d/10xs-rZK7auAZQ_D61L4XANtif5cgRMkZDyX_Yyrk-gs/edit?usp=sharing
 
 ### J Lopes
 
