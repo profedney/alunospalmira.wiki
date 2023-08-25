@@ -154,8 +154,9 @@ pagina led js:https://anaju68.github.io/java/
 * Ativ 7 - flexbox - site https://glzinhu.github.io/agrvai/ - repositório https://github.com/GLzinhu/agrvai
 * Ativ 8 - Completou a atividade em 1°
 * Ativ 9 - Tutorial java - https://github.com/GLzinhu/caderno-js/wiki
-* Ativ 10- led - repositório https://github.com/GLzinhu/led - pagina web https://glzinhu.github.io/led/
+* Ativ 10 - led - repositório https://github.com/GLzinhu/led - pagina web https://glzinhu.github.io/led/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - pesquisa deep web - https://docs.google.com/document/d/1zEhIv6L1vR6tr8tOWtdZvZXqLVGh7G4-uPulSNXx2ko/edit?usp=sharing
 
 ### Gabrielly
 
