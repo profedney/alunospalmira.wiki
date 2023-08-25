@@ -215,7 +215,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 Pagina web-https://catatau06.github.io/htmlcss/
 * Ativ 6-https://github.com/CATATAU06/comandos-linux/wiki
 * Ativ 8 - Completou a atividade
-* Ativ 9 - https://github.com/CATATAU06/JAVA.wiki.git
+* Ativ 9 - https://github.com/CATATAU06/JAVA/wiki/JAVA
 ### J Gomes
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
