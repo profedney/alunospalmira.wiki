@@ -35,8 +35,9 @@
 * Ativ 7 - Flexbox Galeria imagem: https://jezrreloriginal.github.io/teste/
 * Ativ 8 - Completou a atividade
 * Atv  9 - https://github.com/jezrreloriginal/caderno-Js
-* Atv 10 - https://github.com/jezrreloriginal/luaesol
+* Atv  10 - https://github.com/jezrreloriginal/luaesol
 * Ativ 11 - participou debate - cyberpunk
+* Atv  12 - https://docs.google.com/document/d/1nymcDr2kbSLg7bFTxaDH_Xt6SIgO5z4TfmALfeOQuAE/edit?usp=sharing
 
 ### Amanda G
 
