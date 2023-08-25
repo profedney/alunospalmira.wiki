@@ -436,7 +436,7 @@ https://github.com/kekeldaquebrada/tutorialjs/wiki
 Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 7- https://github.com/thaythay21/gitevscode
 * Ativ 8 - Completou a atividade
-* Ativ 10 - https://github.com/thaythay21/jsled-https://github.com/thaythay21/jsled
+* Ativ 10 - https://github.com/thaythay21/jsled - https://thaythay21.github.io/jsled/
 * Ativ 11 - participou debate - cyberpunk
 
 ### Thiago D
