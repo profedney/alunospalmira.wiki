@@ -264,6 +264,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 9 - https://github.com/lopeslima/CadernoJs-juju/wiki/CADERNO-JS
 * Ativ 10 - https://github.com/lopeslima/JS-liga-led-juju
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1tITSFiGiilihR-PcjUI_FfeF0-8NtmlNcCVEDMSzUYI/edit?usp=sharing
 
 ### Kauan A
 
