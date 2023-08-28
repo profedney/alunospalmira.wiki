@@ -70,8 +70,7 @@
 *Site:https://amanda2363.github.io/Caderno-JS/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12- https://docs.google.com/document/d/1JjT5yptfuQZvH4fK8rLWssNmtVXpBAGG35wN3tHSYP0/edit?usp=sharing
-* Ativ 13 - https://docs.google.com/document/d/1uvIeEMFC9GjM3QRJcmBfj9K7SLNVP3FCIIFDcVkW6TA/edit
-
+* Ativ 13 - https://docs.google.com/document/d/1uvIeEMFC9GjM3QRJcmBfj9K7SLNVP3FCIIFDcVkW6TA/edit?usp=sharing
 
 ### Ana
 
