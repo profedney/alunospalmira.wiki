@@ -336,6 +336,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 10 - Alterar imagem via JS - https://portalsoap.github.io/flip-the-coin/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - Pesquisa Acadêmica sobre a Deep Web - https://docs.google.com/document/d/12E3k8VrBhnHRW-8o-d1Qih3fAhKcsbFCbUlsWQZn3Qw/edit?usp=sharing
+* Ativ 13 - Resenha sobre seriado "Mr. Robot" - https://docs.google.com/document/d/1AcM4ke-LzAmf_Wsj4RFwHJzrCuNiw5XAp1hoJpPmQFY/edit?usp=sharing
 
 ### Melissa
 
