@@ -253,6 +253,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 10 - Atividade Java: https://github.com/julescagomona12/JavaScript - https://julescagomona12.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12- https://docs.google.com/document/d/10xs-rZK7auAZQ_D61L4XANtif5cgRMkZDyX_Yyrk-gs/edit?usp=sharing
+* Ativ 13- https://docs.google.com/document/d/1uqxF6e75pbeTEGFu_WDG1a5inemFbMYQpM6Db-bvQPk/edit?usp=sharing
 
 ### J Lopes
 
