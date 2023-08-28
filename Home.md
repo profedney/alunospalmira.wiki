@@ -390,6 +390,7 @@ GITHUB:https://github.com/NICKAOO/lampada
 *Site Web:https://otaviomd12.github.io/Lampada/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/1ky_N_TgIVT94QiJD7kMlhxfnxz2xdRfVmEJMryXIHhQ/edit?usp=sharing
+* Ativ - https://docs.google.com/document/d/137pigj0giRJXxivWttQbJK8DJhZtHUzWhJLMLs0vv_Q/edit?usp=sharing
 
 ### Pedro
 
