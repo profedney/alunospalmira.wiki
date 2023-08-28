@@ -38,7 +38,7 @@
 * Atv  10 - https://github.com/jezrreloriginal/luaesol
 * Ativ 11 - participou debate - cyberpunk
 * Atv  12 - https://docs.google.com/document/d/1nymcDr2kbSLg7bFTxaDH_Xt6SIgO5z4TfmALfeOQuAE/edit?usp=sharing
-
+* Atv  13 - Resenha Mr. Robot : https://docs.google.com/document/d/1N4JQ2QqUZjpEET-bAZ0QVliusDliH6hUJh2Ld26B6Mk/edit?usp=sharing <br> </br>
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
