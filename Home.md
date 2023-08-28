@@ -465,6 +465,7 @@ Pagina teste-https://thaythay21.github.io/htmlcss/
 * Ativ 10 - https://github.com/thiiagodantas/JsLEDte / https://thiiagodantas.github.io/JsLED/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/1akZ8zrX5O0zNAAwzO78paXn9g7T8kRgFivjIkhQx3MI/edit?usp=sharing
+* Ativ 13 - https://docs.google.com/document/d/1K01M1SkILUQrHoy2NHcpoLdiZ5JLQp8RX279OzQdnrg/edit?usp=sharing
 
 ### Thiago R
 
