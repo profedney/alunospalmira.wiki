@@ -375,6 +375,7 @@ Pagina: https://otaviomd12.github.io/GiteVscode/
 GITHUB:https://github.com/NICKAOO/lampada
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/1woIZrLlUpvqYFMH6R4rIsAhcIMLTMe3yMaj8slsrQE8/edit?usp=sharing
+* Ativ 13 - https://docs.google.com/document/d/1wetG8ONbnwgvRYHmK89FlXgMP0TseD21ckSgiiwJhvk/edit?usp=sharing
 
 
 ### Otávio
