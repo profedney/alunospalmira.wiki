@@ -412,6 +412,7 @@ GITHUB:https://github.com/NICKAOO/lampada
 * Ativ 9 - Olá Mundo: https://nego-05.github.io/JavaScript/ - https://github.com/Nego-05/JavaScript
 * Ativ 10 - Atividade Java: https://github.com/Nego-05/JavaScript - https://nego-05.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 13 - Resenha: https://docs.google.com/document/d/11dt9ENwTEeh5dtXGuYSZ6d2KyZAnb451SUFIyE6_qr4/edit?usp=sharing
 
 ### Raquel
 
