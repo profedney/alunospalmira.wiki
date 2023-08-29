@@ -210,7 +210,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/14W6czw_6BXi8lDhPqdDHoZU88PplglcuymNi9G-O9a8/edit?usp=sharing
 * ativ 13 - https://docs.google.com/document/d/1ib4ZZ41xBT9t2pYQ9NRA9GsfSyzI5L1wP7tKh1Up1-k/edit?usp=sharing
-
+* Ativ 14 - https://docs.google.com/document/d/13780qCfck24ywPGAWXqHEMSsJzHiCgLF0wuQ1HZLbaI/edit?usp=sharing
  
 
 ### João
