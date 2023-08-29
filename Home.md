@@ -17,6 +17,7 @@
 * Ativ 9 - https://github.com/profedney/jstuto
 * Ativ 10 -Liga led JS -  https://github.com/profedney/jsligaled
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 14 - https://docs.google.com/document/d/1JMTAwWW8Yfmn7onW8Q-YLDiHgQW-OcmMoDOMKNFELvs/edit?usp=sharing
 
 
 
