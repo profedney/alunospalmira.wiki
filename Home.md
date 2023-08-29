@@ -177,6 +177,7 @@ pagina led js:https://anaju68.github.io/java/
 * Ativ 10 - https://github.com/blackwindow0000/jsled.js
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 13 - https://docs.google.com/document/d/1feuHfVcM68WFRRKOyFWtuMbZHnP8CjyYp7W_w8zGyW0/edit?usp=sharing
+* Ativ 14 - https://docs.google.com/document/d/1AqgCEXa2pkBKC1mzJm4Yrb6TJd_Q2U5Ht1C3mZ61GtA/edit?usp=sharing
 
 ### Giovanna
 
