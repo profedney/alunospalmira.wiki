@@ -145,7 +145,7 @@ pagina led js:https://anaju68.github.io/java/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - Deep Web: https://docs.google.com/document/d/1sQ9f3kAg8ZX28MvLNBqa7wG8Yg6GPBcjEpQldw57pGE/edit?usp=sharing
 * Ativ 13 - Resenha, série Mr Robot: https://docs.google.com/document/d/1R9i8tltPhz5xeaz4idu-ojZTPSh9PaZ08Tw9b0Nl6sQ/edit?usp=sharing
-* Ativ 14 - Biografia: https://docs.google.com/document/d/1STmkDOIHDFNWgQsNbaFIC26XKpI1yCvgb7Li1aRVVTQ/edit?usp=sharing
+* Ativ 14 - Biografia: https://docs.google.com/document/d/1HFKtgl28uqr5QYrSgmCuUUkAvG8zGn90xY6Fpa72VbU/edit?usp=sharing
 
 ### Gabriel R
 
