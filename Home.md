@@ -39,6 +39,7 @@
 * Ativ 11 - participou debate - cyberpunk
 * Atv  12 - https://docs.google.com/document/d/1nymcDr2kbSLg7bFTxaDH_Xt6SIgO5z4TfmALfeOQuAE/edit?usp=sharing
 * Atv  13 - Resenha Mr. Robot : https://docs.google.com/document/d/1N4JQ2QqUZjpEET-bAZ0QVliusDliH6hUJh2Ld26B6Mk/edit?usp=sharing <br> </br>
+* Atv  14 - biografia: https://docs.google.com/document/d/1AJF5JHdF5BMB1c-kBJCpVmHhl1z2KMihvERG9_-9rEI/edit?usp=sharing
 ### Amanda G
 
 * Ativ 1 - Olá Mundo - Android Studio - ok
