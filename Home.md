@@ -242,6 +242,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/1jbWf8Nve0HgB3BeuHYWedc0RJrsY6qkt7aDZJ0S7Bho/edit
 * Ativ 13 - https://docs.google.com/document/d/1ZZ_kZ9nAPIN-OaVz9qLBspiaDUTj8jR3uMhzxvG6RB4/edit
+* Ativ 14 - https://docs.google.com/document/d/1UQTHJGQnMefHTSD_P6Rw1VopUolRvK0PN6n95BXPsm4/edit
 
 
 ### J Brunetti
