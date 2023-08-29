@@ -260,6 +260,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12- https://docs.google.com/document/d/10xs-rZK7auAZQ_D61L4XANtif5cgRMkZDyX_Yyrk-gs/edit?usp=sharing
 * Ativ 13- https://docs.google.com/document/d/1uqxF6e75pbeTEGFu_WDG1a5inemFbMYQpM6Db-bvQPk/edit?usp=sharing
+* Ativ 14- https://docs.google.com/document/d/115D33ls2_eW0H_xlaUOtXBnyr6R18RXLitWzuYyDoik/edit?usp=sharing
 
 ### J Lopes
 
@@ -275,7 +276,8 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 9 - https://github.com/lopeslima/CadernoJs-juju/wiki/CADERNO-JS
 * Ativ 10 - https://github.com/lopeslima/JS-liga-led-juju
 * Ativ 11 - participou debate - cyberpunk
-* Ativ 12 - https://docs.google.com/document/d/1tITSFiGiilihR-PcjUI_FfeF0-8NtmlNcCVEDMSzUYI/edit?usp=sharing
+* Ativ 12 - https://docs.google.com/document/d/1tITSFiGiilihR-PcjUI_FfeF0-8NtmlNcCVEDMSzUYI/edit?usp=sharing 
+
 
 ### Kauan A
 
