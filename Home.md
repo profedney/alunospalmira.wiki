@@ -72,6 +72,7 @@
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12- https://docs.google.com/document/d/1JjT5yptfuQZvH4fK8rLWssNmtVXpBAGG35wN3tHSYP0/edit?usp=sharing
 * Ativ 13 - https://docs.google.com/document/d/1uvIeEMFC9GjM3QRJcmBfj9K7SLNVP3FCIIFDcVkW6TA/edit?usp=sharing
+* Ativ 14 - https://docs.google.com/document/d/1JAFL83TPz0tFwnWh2pvuWR04SPP8GebpunT-Rnl_fk0/edit?usp=sharing
 
 ### Ana
 
