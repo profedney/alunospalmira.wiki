@@ -348,6 +348,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - Pesquisa Acadêmica sobre a Deep Web - https://docs.google.com/document/d/12E3k8VrBhnHRW-8o-d1Qih3fAhKcsbFCbUlsWQZn3Qw/edit?usp=sharing
 * Ativ 13 - Resenha sobre seriado "Mr. Robot" - https://docs.google.com/document/d/1AcM4ke-LzAmf_Wsj4RFwHJzrCuNiw5XAp1hoJpPmQFY/edit?usp=sharing
+* Ativ 14 - Biografia de Lucas Moreno Lacerda - https://docs.google.com/document/d/1lJoQS0SL5ko6tqugTk9zNvRlpFPhgttUYYSINxBMO54/edit?usp=sharing
 
 ### Melissa
 
