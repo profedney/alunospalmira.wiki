@@ -4,7 +4,6 @@
 
 * Repositório GitHub: https://github.com/profedney
 * modelo ABNT: https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit?usp=sharing
-
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 - 
 * Ativ 3 - 
