@@ -335,6 +335,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 9 - https://github.com/K44aue/javacard/wiki
 * Ativ 10 - site https://k44aue.github.io/javascriptissoai/  repositorio https://github.com/K44aue/javascriptissoai
 * Ativ 11 - participou debate - cyberpunk
+* Ativ 12 - https://docs.google.com/document/d/1oUpyyV0G0Tf8S--lQsKwh-7EG2AKHtAIR4BELDo5jSQ/edit?usp=sharing
 
 ### Lucas
 
