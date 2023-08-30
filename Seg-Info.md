@@ -376,6 +376,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 6 - https://github.com/lopeslima/comandolinux/wiki
 * Ativ 7 - https://lopeslima.github.io/gitevscode/ - repositorio:https://github.com/lopeslima/gitevscode
 * Ativ 8 - Completou a atividade
+* Ativ 9 - https://github.com/lopeslima/jstutu - pagina- https://lopeslima.github.io/jstutu/
 * Ativ 10 - Ativ java - https://github.com/lopeslima/JavaScript - https://lopeslima.github.io/JavaScript/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/1rXO-EG14DyXYPP0f7Sx6g9-QXj_pj_JUnwOQuyv9EY8/edit?usp=sharing
