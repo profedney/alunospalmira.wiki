@@ -379,6 +379,7 @@ Pagina teste-https://k44aue.github.io/htmlcss/
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/1rXO-EG14DyXYPP0f7Sx6g9-QXj_pj_JUnwOQuyv9EY8/edit?usp=sharing
 * Ativ 13 - https://docs.google.com/document/d/1DARF9iIcClNppYn05hGwTzaG3p77E2e60dbSiU5Yuyk/edit?usp=sharing
+* Ativ 14 - https://docs.google.com/document/d/1kaBSrUhCG_DBcgbz9dKFdpIQ-BgcPTcDbuwcmDNShqg/edit?usp=sharing
 
 ### Nicolas
 
