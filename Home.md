@@ -26,7 +26,7 @@
 
 ### Amanda G
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1eDSUSIuL2UlWKfDBShP7pfdFMxZWhIvRybrAtngiRKs/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
