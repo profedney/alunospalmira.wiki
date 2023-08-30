@@ -210,6 +210,7 @@ Pag. teste- https://gigiboia.github.io/htmlcss/
 * Ativ 6- https://github.com/Rabelaqbv/Linuxisa/wiki
 * Ativ 8 - Completou a atividade
 * Ativ 9 - https://github.com/Rabelaqbv/jsleed/wiki
+* Ativ 10 - https://github.com/Rabelaqbv/jsleed/tree/main
 * Ativ 11 - participou debate - cyberpunk
 * Ativ 12 - https://docs.google.com/document/d/14W6czw_6BXi8lDhPqdDHoZU88PplglcuymNi9G-O9a8/edit?usp=sharing
 * ativ 13 - https://docs.google.com/document/d/1ib4ZZ41xBT9t2pYQ9NRA9GsfSyzI5L1wP7tKh1Up1-k/edit?usp=sharing
