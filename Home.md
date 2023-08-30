@@ -229,7 +229,7 @@
 ### Raquel
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1EsFSJJkVuM95lreGSB0lJf6VrBqhAatsD3SbOM6hRhI/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
