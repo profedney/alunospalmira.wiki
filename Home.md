@@ -76,7 +76,7 @@
 
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1PBdgZmaafiMmtN3HkGS7kNqlUsM-QWGejpBh5iHEVGU/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - Semântico HTML: (link do site - https://kung332.github.io/semanticohtml/ ); (link do repositório - https://github.com/kung332/semanticohtml)
 * Ativ 3 - 
 * Ativ 4 - 
 
