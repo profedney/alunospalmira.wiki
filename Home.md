@@ -105,7 +105,7 @@
 
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - 
+* Ativ 2 - HTML Semantico - https://github.com/Gigiboia/sem página:https://gigiboia.github.io/sem/
 * Ativ 3 - 
 * Ativ 4 - 
 
