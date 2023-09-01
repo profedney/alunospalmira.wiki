@@ -212,7 +212,7 @@
 
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1l2qdmrRqFDolA9CIoCSFigHxynsW0Og4iAWteoFpewI/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - site: https://otaviomd12.github.io/Html-Semanticas/ Repositorio: 
 * Ativ 3 - 
 * Ativ 4 - 
 
