@@ -56,7 +56,7 @@
 ### Bruna
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1Mg8YEP4ao4q0cje3yOCLCnXwFyl8xdMfj2rrOS-gysw/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - Semântico HTML: (link do site - https://xxbrunisxx.github.io/html.SEM-NTICO/
 * Ativ 3 - 
 * Ativ 4 - 
 
