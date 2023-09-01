@@ -46,7 +46,7 @@
 ### Ana
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1X64gGUdAx5ra0x4eXFHL20WXJYjyMxMXXbuKF6PJokg/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - HTML Semantico - https://github.com/anaju68/htmlsemantico
 * Ativ 3 - 
 * Ativ 4 - 
 
