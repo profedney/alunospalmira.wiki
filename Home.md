@@ -27,7 +27,7 @@
 ### Amanda G
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1eDSUSIuL2UlWKfDBShP7pfdFMxZWhIvRybrAtngiRKs/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - hTML Semantico - https://github.com/amandaanaju23/semantica
 * Ativ 3 - 
 * Ativ 4 - 
 
