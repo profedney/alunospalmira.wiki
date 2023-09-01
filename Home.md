@@ -37,7 +37,7 @@
 ### Amanda T
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - 
+* Ativ 2 - https://amanda2363.github.io/HTMLsem/ https://github.com/amanda2363/HTMLsem
 * Ativ 3 - 
 * Ativ 4 - 
 
