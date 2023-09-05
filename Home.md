@@ -169,7 +169,8 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Kauan E
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - 
+* Ativ 2 - https://github.com/enthony17/portfolio
+Link da página-
 * Ativ 3 - 
 * Ativ 4 - 
 
