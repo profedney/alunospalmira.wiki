@@ -142,7 +142,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### J Brunetti
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1AGm2uGt9gZgvaALGqHCIoRmfUC0d__z6mezVWbbeJBk/edit?usp=sharing 
-* Ativ 2 - 
+* Ativ 2 - https://github.com/julescagomona12/htmlsemantico
 * Ativ 3 - https://julescagomona12.github.io/htmlsemantico/
 * Ativ 4 - 
 
