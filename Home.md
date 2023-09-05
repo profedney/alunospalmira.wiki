@@ -115,7 +115,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 -https://github.com/Rabelaqbv/semhtml                                                    teste -https://rabelaqbv.github.io/semhtml/
-* Ativ 3 - 
+* Ativ 3 - https://rabelaqbv.github.io/sem.css/
 * Ativ 4 - 
 
  
