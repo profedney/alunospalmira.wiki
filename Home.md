@@ -232,7 +232,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1EsFSJJkVuM95lreGSB0lJf6VrBqhAatsD3SbOM6hRhI/edit?usp=sharing
 * Ativ 2 - https://kekeldaquebrada.github.io/htmlsemantico/, https://github.com/kekeldaquebrada/htmlsemantico/settings/pages
-* Ativ 3 - https://kekeldaquebrada.github.io/css/, https://github.com/kekeldaquebrada/css/settings/pages
+* Ativ 3 - 
 * Ativ 4 - 
 
 
@@ -259,7 +259,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1LPd3xIxU9FHY-6bS0beY1w-N2LoCcOUsgw7qRD66IcA/edit?usp=sharing
 * Ativ 2 - (link do site)  https://thiiagodantas.github.io/htmlsemantico/ (link do repositorio) https://github.com/thiiagodantas/htmlsemantico
-* Ativ 3 - 
+* Ativ 3 - (link do repositorio) https://github.com/thiiagodantas/mediaserver
 * Ativ 4 - 
 
 
