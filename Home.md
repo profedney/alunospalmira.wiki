@@ -194,7 +194,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Melissa
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1mkC4_b9ejZG7sTXNvNyAOAMgK9L13wAOv62IGRTBkqU/edit?usp=sharing
 * Ativ 2 - https://lopeslima.github.io/html.sematico/
 * Ativ 3 - https://github.com/lopeslima/html.sematico
 * Ativ 4 - 
