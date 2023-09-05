@@ -186,7 +186,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Lucas
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - 
+* Ativ 2 - Exemplo de HTML Semântico - portalsoap.github.io/html-semantico
 * Ativ 3 - 
 * Ativ 4 - 
 
