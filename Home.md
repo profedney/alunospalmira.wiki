@@ -150,8 +150,8 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### J Lopes
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1CvfSrd1maBDIWSJn2ZQOqW6QPL15qn6Nfw-QKYZIEYg/edit?usp=sharing
-* Ativ 2 - https://github.com/lopeslima/sematico.ju/tree/main
-* Ativ 3 - 
+* Ativ 2 - HTML Semantico - https://github.com/lopeslima/sematico.ju/tree/main
+* Ativ 3 - Reponsivo - https://lopeslima.github.io/html.semantico.ju/
 * Ativ 4 - 
 
 
@@ -169,7 +169,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Kauan E
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 -HTML Semantico https://github.com/enthony17/portfolio
+* Ativ 2 - HTML Semantico - https://github.com/enthony17/portfolio
 * Ativ 3 - Reponsivo- https://enthony17.github.io/testescodigoscss/
 * Ativ 4 - 
 
