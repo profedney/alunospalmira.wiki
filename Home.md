@@ -203,7 +203,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Nicolas
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1oLrh2C3aJDxBy8_DYmqM1F8PA7Aapf5DwslULm9TDCw/edit?usp=sharing
 * Ativ 2 - site: https://nickaoo.github.io/E-O-BRAD/ - repositório: https://github.com/NICKAOO/E-O-BRAD
 * Ativ 3 - 
 * Ativ 4 - 
