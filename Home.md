@@ -195,8 +195,8 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 2 - https://lopeslima.github.io/html.sematico/
+* Ativ 3 - https://github.com/lopeslima/html.sematico
 * Ativ 4 - 
 
 
