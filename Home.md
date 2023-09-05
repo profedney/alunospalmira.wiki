@@ -204,7 +204,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - 
+* Ativ 2 - site: https://nickaoo.github.io/E-O-BRAD/ - repositório: https://github.com/NICKAOO/E-O-BRAD
 * Ativ 3 - 
 * Ativ 4 - 
 
