@@ -249,7 +249,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 
 * Ativ 1 - Elevação de Privilégios - 
-* Ativ 2 - link do site https://thaythay21.github.io/sem.html/
+* Ativ 2 - (link do site) https://thaythay21.github.io/sem.html/ (link do repositorio) https://github.com/thaythay21/sem.html
 * Ativ 3 - 
 * Ativ 4 - 
 
