@@ -30,7 +30,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1eDSUSIuL2UlWKfDBShP7pfdFMxZWhIvRybrAtngiRKs/edit?usp=sharing
 * Ativ 2 - HTML Semantico - https://github.com/amandaanaju23/semantica
 * Ativ 3 - CSS Responsivo - https://github.com/amandaanaju23/re
-* Ativ 4 - 
+* Ativ 4 - Questionário -https://docs.google.com/document/d/1eJejOW2KCUjtrl-BlCnnWbRrnOv4bYs_CoTnYIqRgPA/edit?usp=sharing
 
 
 
