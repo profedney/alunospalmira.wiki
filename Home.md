@@ -215,7 +215,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1l2qdmrRqFDolA9CIoCSFigHxynsW0Og4iAWteoFpewI/edit?usp=sharing
 * Ativ 2 - Site: https://otaviomd12.github.io/Html-Semanticas/ Repositorio: https://github.com/otaviomd12/Html-Semanticas
 * Ativ 3 - Pagina: https://otaviomd12.github.io/Html-Semanticas/   Repositorio: https://github.com/otaviomd12/Html-Semanticas
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1SYyTTpcV1z6cOgZY4LjTxrnGcr8HLMWkqPkBkP732TI/edit?usp=sharing
 
 
 ### Pedro
