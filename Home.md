@@ -177,7 +177,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Kauê
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1oQPTSIiZl6Z7BS3y6xaDf7_ufIscXOvwUZpYNmqMqvM/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
