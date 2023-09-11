@@ -122,7 +122,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 ### João
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1Y-wTT0rzgIJ5ocQYeUgHv5R9u3i86JN7-qqcWFyQeYs/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
