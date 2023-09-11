@@ -21,7 +21,7 @@
 * Ativ 2 - HTML Semântico Repósitorio - https://github.com/jezrreloriginal/jornal<br></br>
 Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 3 - * Ativ 3 - @media query : https://jezrreloriginal.github.io/jornal/
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1qk5oTxjNmy2cOtl71sWRnmxuZ6BVAU0vwnaBbFEMHn0/edit?usp=sharing
 
 
 
