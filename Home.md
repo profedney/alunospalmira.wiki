@@ -224,7 +224,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios: https://docs.google.com/document/d/1uKudVKyCst-OP34ohhVhKiTy2q3dadA0M8lG2XHPhss/edit?usp=sharing 
 * Ativ 2 - https://github.com/Nego-05/semantico
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1OQXQz9q9AFRY4MyXZZ2Ks9GON9bvzRzCTahT5QK_U2o/edit?usp=sharing
 
 
 ### Raquel
