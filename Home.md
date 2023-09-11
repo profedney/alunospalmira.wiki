@@ -188,7 +188,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 - Exemplo de HTML Semântico - https://portalsoap.github.io/html-semantico
 * Ativ 3 - Exemplo de CSS Responsivo - https://portalsoap.github.io/css-responsivo
-* Ativ 4 - 
+* Ativ 4 - Questionário sobre Serviços Web - https://docs.google.com/document/d/1hMMMEgYoJWeSbJFxXYQRmFZ9TS2w9QgoCgL8N0LyPTI/edit?usp=sharing
 
 
 ### Melissa
