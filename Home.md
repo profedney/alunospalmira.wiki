@@ -135,7 +135,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1hCe3kXhN1_hIFxkrXg9PgYcBREVJniWWt8P5f08OBdA/edit 
 * Ativ 2 - 
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/19PwKVbETVfTIh5CuUwROjhaIrK7jgqmPK9ZksxriGAw/edit
 
 
 
