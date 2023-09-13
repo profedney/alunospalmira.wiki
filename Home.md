@@ -40,7 +40,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1_I7bx-4SiGKnncbv0FoPDmPGkRf-Oxdd41-iC47vjwY/edit?usp=sharing
 * Ativ 2 - https://amanda2363.github.io/HTMLsem/ https://github.com/amanda2363/HTMLsem
 * Ativ 3 - https://amanda2363.github.io/HTMLsem/ https://github.com/amanda2363/HTMLsem
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1B2tllm1B1d2aS2vrj5u4hvZ7zLzrQkVbEEGoKpVUins/edit?usp=sharing
 
 
 
