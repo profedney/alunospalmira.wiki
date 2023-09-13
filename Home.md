@@ -82,6 +82,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 2 - Semântico HTML: (link do site - https://kung332.github.io/semanticohtml/ ); (link do repositório - https://github.com/kung332/semanticohtml)
 * Ativ 3 - Semântico CSS: (link do site - https://kung332.github.io/semanticacss/); (link do repositório - https://github.com/kung332/semanticacss)
 * Ativ 4 - Projeto de Serviço Web: https://docs.google.com/document/d/1aqmSSs2x2zjZLIvs4cyeKslOSgX6iMUZ-uLoX-6cEmY/edit?usp=sharing
+* Ativ 5 - Projeto Bootstrap: (link do site - https://kung332.github.io/siteboottrap/ ); (link do repositório - https://github.com/kung332/siteboottrap )
 
 
 
