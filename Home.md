@@ -152,7 +152,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1CvfSrd1maBDIWSJn2ZQOqW6QPL15qn6Nfw-QKYZIEYg/edit?usp=sharing
 * Ativ 2 - HTML Semantico - https://github.com/lopeslima/sematico.ju/tree/main
 * Ativ 3 - Reponsivo - https://github.com/lopeslima/html.semantico.ju
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1g3yX-n7ktPCGFQ5uX3mBUDEd-a-azCZSfsgqv8-QGbE/edit?usp=sharing
 
 
 
