@@ -88,7 +88,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1EWFBicTNwq7U2bOR3MDWNTn9-wG9psvBDy37WVprKmQ/edit?usp=sharing
 * Ativ 2 - HTML Semântico - Repositório - https://github.com/GLzinhu/responsivo - link do site - https://glzinhu.github.io/responsivo/
-* Ativ 3 - CSS Semântico - Repositório - https://github.com/GLzinhu/css-sem-ntico
+* Ativ 3 - CSS Semântico - Repositório - https://github.com/GLzinhu/css-sem-ntico - link do site - https://glzinhu.github.io/css-sem-ntico/
 * Ativ 4 - 
 
 
