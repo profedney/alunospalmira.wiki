@@ -87,7 +87,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 ### Gabriel R
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1EWFBicTNwq7U2bOR3MDWNTn9-wG9psvBDy37WVprKmQ/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - HTML Semântico - Repositório - https://github.com/GLzinhu/responsivo
 * Ativ 3 - 
 * Ativ 4 - 
 
