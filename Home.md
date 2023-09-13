@@ -33,7 +33,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 2 - HTML Semantico - https://github.com/amandaanaju23/semantica
 * Ativ 3 - CSS Responsivo - https://github.com/amandaanaju23/re
 * Ativ 4 - Questionário -https://docs.google.com/document/d/1eJejOW2KCUjtrl-BlCnnWbRrnOv4bYs_CoTnYIqRgPA/edit?usp=sharing
-
+* Ativ 5 - Bootstrap - https://github.com/amandaanaju23/bootstrap
 
 
 
