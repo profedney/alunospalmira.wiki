@@ -67,7 +67,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1nqZZHjLMkAn4ubuFs-woEsHp5-2pBa-hrZFyNnN9pAE/edit?usp=sharing
 * Ativ 2 - https://github.com/Rabelaqbv/semantico/tree/main
-* Ativ 3 - 
+* Ativ 3 - https://github.com/Rabelaqbv/semantico2/tree/main
 * Ativ 4 - 
 
 
