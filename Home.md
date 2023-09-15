@@ -63,7 +63,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 2 - Semântico HTML: (link do site - https://xxbrunisxx.github.io/html.SEM-NTICO/
 * Ativ 3 - Repositorio: https://github.com/xxBrunisxx/semantico.css/ link site: https://xxbrunisxx.github.io/semantico.css/
 * Ativ 4 - Questionário: https://docs.google.com/document/d/13MXyCXzYKgFqYjuYbBh8Xtp7ENULqmLmP3ouV09jaoo/edit?usp=sharing
-
+* Ativ 6 - https://docs.google.com/document/d/1hnOxWzO0unk5JQFRUFh5SvnXUJlCBIaianZcxc_zr1o/edit?usp=sharing
 
 
 ### Deivid
