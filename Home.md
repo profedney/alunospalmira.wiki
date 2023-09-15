@@ -100,7 +100,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 ### Gabrielly
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1d8b7jlrc4JnXYfxC3K2BQF4cicqBqXT1btAvm-wLQ_0/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - https://docs.google.com/document/d/1kree49gCDE1fRN2HxpCoOqSK5luNeHt3WSU1FsWDr6s/edit?usp=sharing
