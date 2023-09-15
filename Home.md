@@ -183,7 +183,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1oQPTSIiZl6Z7BS3y6xaDf7_ufIscXOvwUZpYNmqMqvM/edit?usp=sharing
 * Ativ 2 - HTML Semântico - https://github.com/K44aue/site-responsivo
-* Ativ 3 - @media query - https://k44aue.github.io/site-responsivo
+* Ativ 3 - @media query - https://k44aue.github.io/site-responsivo/
 * Ativ 4 - https://docs.google.com/document/d/11JfSelKHgC1lxOXhIpc0ho_7l-DNuc5Og3jwoG2jjO0/edit?usp=sharing
 
 
