@@ -113,7 +113,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 ### Giovanna
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1W04YqGRPVYs9mXbDbmHfWglIOXFAg_GBvCGXuguBdHQ/edit?addon_store#heading=h.lqo1bkii0v7s
 * Ativ 2 - HTML Semantico - https://github.com/Gigiboia/sem página:https://gigiboia.github.io/sem/
 * Ativ 3 - Responsivo:https://github.com/Gigiboia/responsivo PÁGINA:https://gigiboia.github.io/responsivo/
 * Ativ 4 - https://docs.google.com/document/d/13wMPGUBl3hyWEWBYMKRtI5whsM6jCUZaR5RqY_WN_Mg/edit
