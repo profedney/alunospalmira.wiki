@@ -111,7 +111,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 - HTML Semantico - https://github.com/Gigiboia/sem página:https://gigiboia.github.io/sem/
 * Ativ 3 - Responsivo:https://github.com/Gigiboia/responsivo PÁGINA:https://github.com/Gigiboia/responsivo/wiki
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/13wMPGUBl3hyWEWBYMKRtI5whsM6jCUZaR5RqY_WN_Mg/edit
 
 
 ### Isabelly
