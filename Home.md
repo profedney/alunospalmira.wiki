@@ -154,7 +154,6 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 
 * Ativ 6 - https://docs.google.com/document/d/11njb5bTI_qrHjkDRiSqvOfkh2k3YhdZzGAZ2A17ZM7I/edit?usp=sharing
 
-
 ### J Lopes
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1CvfSrd1maBDIWSJn2ZQOqW6QPL15qn6Nfw-QKYZIEYg/edit?usp=sharing
