@@ -152,6 +152,8 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 3 - https://julescagomona12.github.io/htmlsemantico/
 * Ativ 4 - https://docs.google.com/document/d/1IlifHa1nYBp2DLYV_D0AJVzcOucjjvpAVUMGfyLcRiY/edit?usp=sharing
 
+* Ativ 6 - https://docs.google.com/document/d/11njb5bTI_qrHjkDRiSqvOfkh2k3YhdZzGAZ2A17ZM7I/edit?usp=sharing
+
 
 ### J Lopes
 
