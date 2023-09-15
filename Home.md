@@ -52,7 +52,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1X64gGUdAx5ra0x4eXFHL20WXJYjyMxMXXbuKF6PJokg/edit?usp=sharing
 * Ativ 2 - HTML Semantico - https://github.com/anaju68/htmlsemantico
 * Ativ 3 - Responsivo - https://github.com/anaju68/romantico
-* Ativ 4 - 
+* Ativ 4 - Serviços web: https://docs.google.com/document/d/1h0eqsjdbfv0rkvqBO8_qrbYan_sbkInTcSOmvLIdfYo/edit?usp=sharing
 * ativ 5 -
 * Ativ 6 - Página dinâmicas: https://docs.google.com/document/d/1MNTuQ5JGZ8TdIrQlh2Y5S-JpYh1-BQnBTCFuUMk2QaM/edit?usp=sharing
 
