@@ -272,6 +272,8 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 2 - (link do site) https://thaythay21.github.io/sem.html/ (link do repositorio) https://github.com/thaythay21/sem.html
 * Ativ 3 - 
 * Ativ 4 - 
+* Ativ 5 -
+* Ativ 6 - https://docs.google.com/document/d/18es0IilHtju4uBY3lTgeEqlHi2Luakeyc8iX45SPG4I/edit?usp=sharing
 
 
 ### Thiago D
