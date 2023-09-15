@@ -174,7 +174,7 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 - HTML Semantico - https://github.com/enthony17/portfolio
 * Ativ 3 - Reponsivo- https://enthony17.github.io/testescodigoscss/
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1u-d0CEo8VwJna1a1yqDuGG0T5G0yoCWapFRGv9jlETY/edit?usp=sharing
 * Ativ 5 - bootstrap - https://enthony17.github.io/bootstrap/
 
 
