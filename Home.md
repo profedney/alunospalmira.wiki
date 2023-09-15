@@ -22,9 +22,9 @@
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 - HTML Semântico Repósitorio - https://github.com/jezrreloriginal/jornal<br></br>
 Link da página: https://jezrreloriginal.github.io/jornal/
-* Ativ 3 - * Ativ 3 - @media query : https://jezrreloriginal.github.io/jornal/
+* Ativ 3 -  @media query : https://jezrreloriginal.github.io/jornal/
 * Ativ 4 - https://docs.google.com/document/d/1qk5oTxjNmy2cOtl71sWRnmxuZ6BVAU0vwnaBbFEMHn0/edit?usp=sharing
-
+* Ativ  6 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
 
 
 ### Amanda G
