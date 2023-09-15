@@ -212,7 +212,8 @@ Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 2 - site: https://nickaoo.github.io/E-O-BRAD/ - repositório: https://github.com/NICKAOO/E-O-BRAD
 * Ativ 3 - 
 * Ativ 4 - https://docs.google.com/document/d/1B6yVm7gKosqAdbzsiekExIHAXHVdd299hdROyW8ohMM/edit?usp=sharing
-* Ativ 5 - Repositorio: https://github.com/NICKAOO/BOOSTRAP-BRO/
+* Ativ 5 - Repositorio: https://github.com/NICKAOO/BOOSTRAP-BRO/ SITE: https://nickaoo.github.io/BOOSTRAP-BRO/
+
 
 ### Otávio
 
