@@ -210,6 +210,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 3 - REPOSITORIO - https://github.com/lopeslima/html.sematico PAGINA -  https://lopeslima.github.io/html.sematico/
 * Ativ 4 - https://docs.google.com/document/d/1GgXW-jnxthKdUaSQiEjb06Jz7EZ8Hvm4dBZloOO8fFA/edit?usp=sharing
 * Ativ 5 - https://github.com/lopeslima/bodstrap2
+* Ativ 6 - https://docs.google.com/document/d/17Lh4b3hCsmR189iWp1352u-q2eU0qlNQwcY4veHyLGI/edit?usp=sharing
 
 ### Nicolas
 
