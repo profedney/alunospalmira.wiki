@@ -234,6 +234,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 3 - Pagina: https://otaviomd12.github.io/Html-Semanticas/   Repositorio: https://github.com/otaviomd12/Html-Semanticas
 * Ativ 4 - https://docs.google.com/document/d/1SYyTTpcV1z6cOgZY4LjTxrnGcr8HLMWkqPkBkP732TI/edit?usp=sharing
 Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://github.com/otaviomd12/boostrap
+
 ### Pedro
 
 
@@ -241,7 +242,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 2 - https://github.com/Nego-05/semantico
 * Ativ 3 - 
 * Ativ 4 - https://docs.google.com/document/d/1OQXQz9q9AFRY4MyXZZ2Ks9GON9bvzRzCTahT5QK_U2o/edit?usp=sharing
-* Ativ 5 - 
+* Ativ 5 - site: https://nego-05.github.io/semantico/ GITHUB: https://github.com/Nego-05/semantico
 * Ativ 6 - https://docs.google.com/document/d/1VcSS9jCLiQyd0CzVz8ziQQdP8ZnFz4E27a_eajlrIc4/edit?usp=sharing
 
 
