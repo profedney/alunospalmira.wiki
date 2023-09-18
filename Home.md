@@ -46,6 +46,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 3 - https://amanda2363.github.io/HTMLsem/ https://github.com/amanda2363/HTMLsem
 * Ativ 4 - https://docs.google.com/document/d/1B2tllm1B1d2aS2vrj5u4hvZ7zLzrQkVbEEGoKpVUins/edit?usp=sharing
 * Ativ 5 - https://amanda2363.github.io/SiteBootstrap/ https://github.com/amanda2363/SiteBootstrap
+* Ativ 7 - https://amanda2363.github.io/Biografia/ https://github.com/amanda2363/Biografia
 
 
 
