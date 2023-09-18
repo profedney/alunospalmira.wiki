@@ -174,7 +174,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 ### Kauan A
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1U6nZjf6G7J53A9E02IR_hKZVmewHPD4PEv-A6sh0VQA/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
