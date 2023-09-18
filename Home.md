@@ -310,7 +310,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 
 * Ativ 1 - Elevação de Privilégios - 
 * Ativ 2 - site:https://wagnerxciv.github.io/HTML_semantica/ repositório:https://github.com/wagnerxciv/HTML_semantica
-* Ativ 3 - 
+* Ativ 3 - site:https://wagnerxciv.github.io/HTML_semantica/ repositório:https://github.com/wagnerxciv/HTML_semantica
 * Ativ 4 - 
 
 
