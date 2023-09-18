@@ -313,6 +313,6 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 3 - site:https://wagnerxciv.github.io/HTML_semantica/ repositório:https://github.com/wagnerxciv/HTML_semantica
 * Ativ 4 - https://docs.google.com/document/d/1QeAuveB3TTr7RuxNWJXPOjiHIwzmpecAFi1yydGDsv4/edit?usp=sharing
 * Ativ 5 - 
-* Ativ 6 - 
+* Ativ 6 - https://docs.google.com/document/d/15mIQRJFlynyYScrSoYBsnt0MIIv0B_bBLB6OQAax5oQ/edit?usp=sharing
 
 
