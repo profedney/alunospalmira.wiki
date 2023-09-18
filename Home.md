@@ -77,6 +77,8 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 2 - https://github.com/Rabelaqbv/semantico/tree/main
 * Ativ 3 - https://github.com/Rabelaqbv/semantico2/tree/main
 * Ativ 4 - https://docs.google.com/document/d/1tVO-RlvdPgUw8VaIQaSt0RcINqFZP-oTsfuie3NM1I0/edit?usp=sharing
+* Ativ 5 -
+* Ativ 6 - https://docs.google.com/document/d/1GQ1JgtcJmSOIl0MdBCUhdnr7UjIhRKF08RnBg14z-48/edit?usp=sharing
 
 
 
