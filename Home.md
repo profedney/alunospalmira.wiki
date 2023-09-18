@@ -171,7 +171,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 3 - Reponsivo - https://github.com/lopeslima/html.semantico.ju
 * Ativ 4 - https://docs.google.com/document/d/1g3yX-n7ktPCGFQ5uX3mBUDEd-a-azCZSfsgqv8-QGbE/edit?usp=sharing
 * Ativ 5 - https://github.com/lopeslima/bodstrap2
-
+* Ativ 6 - https://docs.google.com/document/d/14vWP4e5ERx8UyF-7uDhd9izRlbhdEbyd7mPdqyznAo4/edit?usp=sharing
 
 
 ### Kauan A
