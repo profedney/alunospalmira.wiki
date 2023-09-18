@@ -288,7 +288,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1LPd3xIxU9FHY-6bS0beY1w-N2LoCcOUsgw7qRD66IcA/edit?usp=sharing
-* Ativ 2 - (link do site)  file:///C:/Users/THIAGODANTASRODRIGUE/Downloads/htmlsemantico-main/htmlsemantico-main/index.html (link do repositorio) https://github.com/thiiagodantas/htmlsemantico
+* Ativ 2 - (link do site) https://thiiagodantas.github.io/htmlsemantico/ (link do repositorio) https://github.com/thiiagodantas/htmlsemantico
 * Ativ 3 - (link do repositorio) https://github.com/thiiagodantas/mediascreen (link do site) https://thiiagodantas.github.io/mediascreen/
 * Ativ 4 - https://docs.google.com/document/d/1RR2D3ZrOkJzbRTyzIHK5W46YajLbUS8q0mVXUHKni7c/edit?usp=sharing
 * Ativ 5 -(link do site) https://thiiagodantas.github.io/bootstrap/ (link do repósitorio) https://github.com/thiiagodantas/bootstrap
