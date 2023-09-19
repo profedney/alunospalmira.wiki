@@ -24,9 +24,10 @@
 Link da página: https://jezrreloriginal.github.io/jornal/
 * Ativ 3 -  @media query : https://jezrreloriginal.github.io/jornal/
 * Ativ 4 - https://docs.google.com/document/d/1qk5oTxjNmy2cOtl71sWRnmxuZ6BVAU0vwnaBbFEMHn0/edit?usp=sharing
-* Ativ  5 - link site : https://jezrreloriginal.github.io/boot/ <br>
+* Ativ 5 - link site : https://jezrreloriginal.github.io/boot/ <br>
 repositório : https://github.com/jezrreloriginal/boot
-* Ativ  6 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
+* Ativ 6 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
+* Ativ 7 - Portifolio: repositório : https://github.com/jezrreloriginal/abnerjezrrel06102005.github.io link : https://jezrreloriginal.github.io/abnerjezrrel06102005.github.io/
 
 
 ### Amanda G
