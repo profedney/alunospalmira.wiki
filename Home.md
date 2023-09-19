@@ -71,7 +71,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 4 - Questionário: https://docs.google.com/document/d/13MXyCXzYKgFqYjuYbBh8Xtp7ENULqmLmP3ouV09jaoo/edit?usp=sharing
 * Ativ 5 - link: https://xxbrunisxx.github.io/BOOTSTRAP/ https://xxbrunisxx.github.io/BOOTSTRAP/
 * Ativ 6 - https://docs.google.com/document/d/1hnOxWzO0unk5JQFRUFh5SvnXUJlCBIaianZcxc_zr1o/edit?usp=sharing
-* Ativ 7 - Portifolio: repositório: https://github.com/xxBrunisxx/xxBrunisxx.github.io    link: https://xxbrunisxx.github.io/
+* Ativ 7 - Portfólio: repositório: https://github.com/xxBrunisxx/xxBrunisxx.github.io    link: https://xxbrunisxx.github.io/
 
 
 
@@ -96,6 +96,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 4 - Projeto de Serviço Web: https://docs.google.com/document/d/1aqmSSs2x2zjZLIvs4cyeKslOSgX6iMUZ-uLoX-6cEmY/edit?usp=sharing
 * Ativ 5 - Projeto Bootstrap: (link do site - https://kung332.github.io/siteboottrap/ ); (link do repositório - https://github.com/kung332/siteboottrap )
 * Ativ 6 - Páginas Dinâmicas JSP - JSTL: (https://docs.google.com/document/d/1zGD8FTeXA04FEu8ISaW0XVmmwlJBDS9XWM4xPYJFe5A/edit?usp=sharing)
+* Ativ 7 - Portfólio: (link do portfólio: https://kung332.github.io/gabrielntprojects.github.io/ ); (repositório: https://github.com/kung332/gabrielntprojects.github.io )
 
 
 
