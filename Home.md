@@ -194,6 +194,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 3 - Reponsivo-  https://enthony17.github.io/portfolio/
 * Ativ 4 - https://docs.google.com/document/d/1u-d0CEo8VwJna1a1yqDuGG0T5G0yoCWapFRGv9jlETY/edit?usp=sharing
 * Ativ 5 - bootstrap - https://enthony17.github.io/bootstrap/
+* Ativ 6- https://docs.google.com/document/d/1dEuCHs0_xrxD2SIeFS3kZLJVdYUIzjTkiHq8-GxWV8E/edit?usp=sharing
 
 
 ### Kauê
