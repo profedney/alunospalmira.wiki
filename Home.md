@@ -296,6 +296,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 4 - https://docs.google.com/document/d/1RR2D3ZrOkJzbRTyzIHK5W46YajLbUS8q0mVXUHKni7c/edit?usp=sharing
 * Ativ 5 -(link do site) https://thiiagodantas.github.io/bootstrap/ (link do repósitorio) https://github.com/thiiagodantas/bootstrap
 * Ativ 6 - https://docs.google.com/document/d/16mllwNDLBc6RqFFJkNzZSTm_uEoLnXqKsV2avR385Vo/edit?usp=sharing
+* Ativ 7 - (link do site) https://thiiagodantas.github.io/  (link do repósitorio) https://github.com/thiiagodantas/thiiagodantas.github.io
 
 
 
