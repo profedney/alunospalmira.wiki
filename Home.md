@@ -189,7 +189,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 
 ### Kauan E
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1U9fNJIHEUJJGLqckd8vXZ5AGwBa7C67B8jblAW33BjI/edit?usp=sharing
 * Ativ 2 - HTML Semantico - https://github.com/enthony17/portfolio
 * Ativ 3 - Reponsivo-  https://enthony17.github.io/portfolio/
 * Ativ 4 - https://docs.google.com/document/d/1u-d0CEo8VwJna1a1yqDuGG0T5G0yoCWapFRGv9jlETY/edit?usp=sharing
