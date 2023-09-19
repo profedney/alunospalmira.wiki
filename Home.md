@@ -71,7 +71,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 4 - Questionário: https://docs.google.com/document/d/13MXyCXzYKgFqYjuYbBh8Xtp7ENULqmLmP3ouV09jaoo/edit?usp=sharing
 * Ativ 5 - link: https://xxbrunisxx.github.io/BOOTSTRAP/ https://xxbrunisxx.github.io/BOOTSTRAP/
 * Ativ 6 - https://docs.google.com/document/d/1hnOxWzO0unk5JQFRUFh5SvnXUJlCBIaianZcxc_zr1o/edit?usp=sharing
-* Ativ 7 - Portifolio: repositório :    link :https://xxbrunisxx.github.io/
+* Ativ 7 - Portifolio: repositório: https://github.com/xxBrunisxx/xxBrunisxx.github.io    link: https://xxbrunisxx.github.io/
 
 
 
