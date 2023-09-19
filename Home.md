@@ -304,8 +304,8 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1NOHFxezzBSXDgK4PLjNjXga6uT1_eGIz9t6mIojM_kw/edit?usp=sharing
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 2 - https://github.com/threi085/responsivo
+* Ativ 3 - https://threi085.github.io/responsivo/
 * Ativ 4 - https://docs.google.com/document/d/15Jy2qh1iaHWtijl6aBTHEh5sAZ4PAbDSsytZL1pouT4/edit?usp=sharing
 
 
