@@ -42,7 +42,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 4 - Questionário -https://docs.google.com/document/d/1eJejOW2KCUjtrl-BlCnnWbRrnOv4bYs_CoTnYIqRgPA/edit?usp=sharing
 * Ativ 5 - Bootstrap - https://github.com/amandaanaju23/bootstrap
 * Ativ 6 - JSP E JSTL - https://docs.google.com/document/d/1Y9b3T8cX6XxaQ1Fn0qMthWrWoW0n7clOLsadCWsLB4E/edit?usp=sharing
-* Ativ 7 - POrtifolio - repositório: https://github.com/jezrreloriginal/abnerjezrrel06102005.github.io link:https://jezrreloriginal.github.io/abnerjezrrel06102005.github.io/
+* Ativ 7 - 
 * Ativ 8 - DokuWiki - ok
 
 ### Amanda T
