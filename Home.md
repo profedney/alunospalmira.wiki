@@ -270,6 +270,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 4 - https://docs.google.com/document/d/1u-AOJhkitQ1tfqgAHpCe5qI8yUt5E0zvgYg-iH1ExK8/edit?usp=sharing
 * Ativ 5 - https://github.com/kekeldaquebrada/bootstrap site:https://kekeldaquebrada.github.io/bootstrap/
 * Ativ 6 - https://docs.google.com/document/d/1f-BVf3KoJj9oN-TwL5__2h5Gz3t8CiOUEXzHnGpou90/edit?usp=sharing
+*  Ativ 7 - https://kekeldaquebrada.github.io/kekeldakebrada.github.io/, repositorio:https://github.com/kekeldaquebrada/kekeldakebrada.github.io
 
 
 ### Rayssa
