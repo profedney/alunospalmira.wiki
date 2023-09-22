@@ -43,6 +43,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 5 - Bootstrap - https://github.com/amandaanaju23/bootstrap
 * Ativ 6 - JSP E JSTL - https://docs.google.com/document/d/1Y9b3T8cX6XxaQ1Fn0qMthWrWoW0n7clOLsadCWsLB4E/edit?usp=sharing
 * Ativ 7 - POrtifolio - repositório: https://github.com/jezrreloriginal/abnerjezrrel06102005.github.io link:https://jezrreloriginal.github.io/abnerjezrrel06102005.github.io/
+* Ativ 8 - DokuWiki - ok
 
 ### Amanda T
 
@@ -76,6 +77,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 5 - link: https://xxbrunisxx.github.io/BOOTSTRAP/ https://xxbrunisxx.github.io/BOOTSTRAP/
 * Ativ 6 - https://docs.google.com/document/d/1hnOxWzO0unk5JQFRUFh5SvnXUJlCBIaianZcxc_zr1o/edit?usp=sharing
 * Ativ 7 - Portfólio: repositório: https://github.com/xxBrunisxx/xxBrunisxx.github.io    link: https://xxbrunisxx.github.io/
+* Ativ 8 - DokuWiki - ok
 
 
 
@@ -275,6 +277,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 5 - https://github.com/kekeldaquebrada/bootstrap site:https://kekeldaquebrada.github.io/bootstrap/
 * Ativ 6 - https://docs.google.com/document/d/1f-BVf3KoJj9oN-TwL5__2h5Gz3t8CiOUEXzHnGpou90/edit?usp=sharing
 *  Ativ 7 - https://kekeldaquebrada.github.io/kekeldakebrada.github.io/, repositorio:https://github.com/kekeldaquebrada/kekeldakebrada.github.io
+* Ativ 8 - DokuWiki - ok
 
 
 ### Rayssa
@@ -307,6 +310,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 5 -(link do site) https://thiiagodantas.github.io/bootstrap/ (link do repósitorio) https://github.com/thiiagodantas/bootstrap
 * Ativ 6 - https://docs.google.com/document/d/16mllwNDLBc6RqFFJkNzZSTm_uEoLnXqKsV2avR385Vo/edit?usp=sharing
 * Ativ 7 - (link do site) https://thiiagodantas.github.io/  (link do repósitorio) https://github.com/thiiagodantas/thiiagodantas.github.io
+* Ativ 8 - DokuWiki - ok
 
 
 
