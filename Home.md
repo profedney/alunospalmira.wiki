@@ -10,7 +10,7 @@
 * Ativ 4 - Questões projeto serviços WEB
 * Ativ 5 - bootstrap - https://github.com/profedney/bootstrap2
 * Ativ 6 - Questões paginas dinamicas
-* Ativ 7 - Potifólio - 
+* Ativ 7 - Potifólio - https://edneyrossi.github.io/
 * Ativ 8 - DokuWiki
 
 
