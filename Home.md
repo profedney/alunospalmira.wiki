@@ -89,7 +89,8 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 4 - https://docs.google.com/document/d/1tVO-RlvdPgUw8VaIQaSt0RcINqFZP-oTsfuie3NM1I0/edit?usp=sharing
 * Ativ 5 -
 * Ativ 6 - https://docs.google.com/document/d/1GQ1JgtcJmSOIl0MdBCUhdnr7UjIhRKF08RnBg14z-48/edit?usp=sharing
-
+* Ativ 7 -
+* Ativ 8 - http://localhost/dokuwiki/doku.php?id=start#conheca_nossos_produtos
 
 
 
