@@ -92,7 +92,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 5 -
 * Ativ 6 - https://docs.google.com/document/d/1GQ1JgtcJmSOIl0MdBCUhdnr7UjIhRKF08RnBg14z-48/edit?usp=sharing
 * Ativ 7 -
-* Ativ 8 - http://localhost/dokuwiki/doku.php?id=start#conheca_nossos_produtos
+* Ativ 8 - DokuWiki - ok
 
 
 
@@ -106,6 +106,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 5 - Projeto Bootstrap: (link do site - https://kung332.github.io/siteboottrap/ ); (link do repositório - https://github.com/kung332/siteboottrap )
 * Ativ 6 - Páginas Dinâmicas JSP - JSTL: (https://docs.google.com/document/d/1zGD8FTeXA04FEu8ISaW0XVmmwlJBDS9XWM4xPYJFe5A/edit?usp=sharing)
 * Ativ 7 - Portfólio: (link do portfólio: https://kung332.github.io/gabrielntprojects.github.io/ ); (repositório: https://github.com/kung332/gabrielntprojects.github.io )
+* Ativ 8 - DokuWiki - ok
 
 
 
