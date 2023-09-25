@@ -12,6 +12,7 @@
 * Ativ 6 - Questões paginas dinamicas
 * Ativ 7 - Potifólio - https://edneyrossi.github.io/
 * Ativ 8 - DokuWiki
+* Ativ 9 - Questões DOM
 
 
 
