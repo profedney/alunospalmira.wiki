@@ -82,6 +82,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - https://docs.google.com/document/d/1hnOxWzO0unk5JQFRUFh5SvnXUJlCBIaianZcxc_zr1o/edit?usp=sharing
 * Ativ 7 - Portfólio: repositório: https://github.com/xxBrunisxx/xxBrunisxx.github.io    link: https://xxbrunisxx.github.io/
 * Ativ 8 - DokuWiki - ok
+* Ativ 9 -DOM- DOCUMENT OBJECT MODEL: https://docs.google.com/document/d/1VQokFxB2RQBywb4PmeyoTSsMwYN28nv3wq2GqZCYnqM/edit?usp=sharing
 
 
 
