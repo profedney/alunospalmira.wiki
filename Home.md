@@ -33,7 +33,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - https://docs.google.com/document/d/1c-BUuGubUa7Yn1xPi4B7T-09VkYyzOGi47nvzZR21ak/edit?usp=sharing
 * Ativ 7 - Portifolio: repositório : https://github.com/jezrreloriginal/abnerjezrrel06102005.github.io link : https://jezrreloriginal.github.io/abnerjezrrel06102005.github.io/
 * Ativ 8 - DokuWiki - ok
-* Ativ 9 - Questões DOM - https://docs.google.com/document/d/10EXmPYzD3Dpz68XPZSd4_VxB-nSvmzjkhi7ZBZe2grg/edit?usp=sharing
+* Ativ 9 - Questões DOM  - https://docs.google.com/document/d/10EXmPYzD3Dpz68XPZSd4_VxB-nSvmzjkhi7ZBZe2grg/edit?usp=sharing
 
 
 ### Amanda G
@@ -46,6 +46,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - JSP E JSTL - https://docs.google.com/document/d/1Y9b3T8cX6XxaQ1Fn0qMthWrWoW0n7clOLsadCWsLB4E/edit?usp=sharing
 * Ativ 7 - Portifolio - https://github.com/amandaanaju23/p
 * Ativ 8 - DokuWiki - ok
+* Ativ 9 - Questões DOM - https://docs.google.com/document/d/1-Aruc8DSvHdk9Q3Z-TrWgRS2LaPVP3dK6XcuQbeDke8/edit?usp=sharing
 
 ### Amanda T
 
