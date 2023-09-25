@@ -295,7 +295,7 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 ### Thaiany
 
 
-* Ativ 1 - Elevação de Privilégios - 
+* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1Au6P8YwN-DWy7pBSqiA4tJgNiNgTGpgT3yHNo3xpoJY/edit?usp=sharing
 * Ativ 2 - (link do site) https://thaythay21.github.io/sem.html/ (link do repositorio) https://github.com/thaythay21/sem.html
 * Ativ 3 - (link do site) https://thaythay21.github.io/seman.css/ (link do repositorio) https://github.com/thaythay21/seman.css
 * Ativ 4 - https://docs.google.com/document/d/1mEdZeVLYCqFYjznAEwRkH3FhWzsipodSsLGRLir-Iko/edit?usp=sharing
