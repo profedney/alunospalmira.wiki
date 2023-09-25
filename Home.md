@@ -224,6 +224,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 4 - https://docs.google.com/document/d/11JfSelKHgC1lxOXhIpc0ho_7l-DNuc5Og3jwoG2jjO0/edit?usp=sharing
 * Ativ 5 - https://k44aue.github.io/Bootstrap/
 * Ativ 6 - https://docs.google.com/document/d/1ImtULQUm_mPvKef5qOT9UPZOfSQBO8m9KtJIEObjYZI/edit?usp=sharing
+* Ativ 7 - site: https://k44aue.github.io/portifolio/     repositório: https://github.com/K44aue/portifolio
 
 
 ### Lucas
