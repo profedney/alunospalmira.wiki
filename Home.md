@@ -164,8 +164,8 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 ### J Gomes
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1hCe3kXhN1_hIFxkrXg9PgYcBREVJniWWt8P5f08OBdA/edit 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 2 - Repositório-https://github.com/gomona157/html.semantico Pag-https://gomona157.github.io/html.semantico/
+* Ativ 3 - Repositório-https://github.com/gomona157/html.semantico Pag-https://gomona157.github.io/html.semantico/
 * Ativ 4 - https://docs.google.com/document/d/19PwKVbETVfTIh5CuUwROjhaIrK7jgqmPK9ZksxriGAw/edit
 * Ativ 5 - https://github.com/gomona157/bodstrap2
 * Ativ 6 - https://docs.google.com/document/d/1SsrY2_-FJkSgjjoH5pd9EAor_qDMZdLJhicWtjkiHiQ/edit
