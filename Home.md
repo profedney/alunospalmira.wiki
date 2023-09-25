@@ -108,6 +108,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - Páginas Dinâmicas JSP - JSTL: (https://docs.google.com/document/d/1zGD8FTeXA04FEu8ISaW0XVmmwlJBDS9XWM4xPYJFe5A/edit?usp=sharing)
 * Ativ 7 - Portfólio: (link do portfólio: https://kung332.github.io/gabrielntprojects.github.io/ ); (repositório: https://github.com/kung332/gabrielntprojects.github.io )
 * Ativ 8 - DokuWiki - ok
+* Ativ 9 - PROGRAMAÇÃO WEB FRONT END II: https://docs.google.com/document/d/13W2KKnDByYocWR2KT1jI0XXfXRgATt8K7pFc4-WKas8/edit?usp=sharing
 
 
 
