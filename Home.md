@@ -61,13 +61,13 @@ repositório : https://github.com/jezrreloriginal/boot
 
 ### Ana
 
-* Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1X64gGUdAx5ra0x4eXFHL20WXJYjyMxMXXbuKF6PJokg/edit?usp=sharing
-* Ativ 2 - HTML Semantico - https://github.com/anaju68/htmlsemantico
-* Ativ 3 - Responsivo - https://github.com/anaju68/romantico
+* Ativ 1 - Elevação de Privilégio: https://docs.google.com/document/d/1X64gGUdAx5ra0x4eXFHL20WXJYjyMxMXXbuKF6PJokg/edit?usp=sharing
+* Ativ 2 - HTML Semantico: https://github.com/anaju68/htmlsemantico
+* Ativ 3 - Responsivo: https://github.com/anaju68/romantico
 * Ativ 4 - Serviços web: https://docs.google.com/document/d/1h0eqsjdbfv0rkvqBO8_qrbYan_sbkInTcSOmvLIdfYo/edit?usp=sharing
-* ativ 5 - Bootstrap - https://github.com/anaju68/bootstrap
+* ativ 5 - Bootstrap: https://github.com/anaju68/bootstrap
 * Ativ 6 - Página dinâmicas: https://docs.google.com/document/d/1MNTuQ5JGZ8TdIrQlh2Y5S-JpYh1-BQnBTCFuUMk2QaM/edit?usp=sharing
-
+* Ativ 7 - DOM- DOCUMENT OBJECT MODEL: https://docs.google.com/document/d/1Mw4Zt8Q3dC5bxSwjN3aK_o5hpvUXULCT_4efausJlqA/edit?usp=sharing
 
 
 
@@ -290,7 +290,6 @@ Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://gi
 * Ativ 6 - https://docs.google.com/document/d/1f-BVf3KoJj9oN-TwL5__2h5Gz3t8CiOUEXzHnGpou90/edit?usp=sharing
 *  Ativ 7 - https://kekeldaquebrada.github.io/kekeldakebrada.github.io/, repositorio:https://github.com/kekeldaquebrada/kekeldakebrada.github.io
 * Ativ 8 - DokuWiki - ok
-* Ativ 9 - https://docs.google.com/document/d/1fMl-7kLY8vwrI0rXJgO7_EpfovOdYJdaIJW_7Dcm6pI/edit?usp=sharing
 
 
 ### Rayssa
