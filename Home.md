@@ -217,6 +217,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 3 - @media query - https://k44aue.github.io/site-responsivo/
 * Ativ 4 - https://docs.google.com/document/d/11JfSelKHgC1lxOXhIpc0ho_7l-DNuc5Og3jwoG2jjO0/edit?usp=sharing
 * Ativ 5 - https://k44aue.github.io/Bootstrap/
+* Ativ 6 - https://docs.google.com/document/d/1ImtULQUm_mPvKef5qOT9UPZOfSQBO8m9KtJIEObjYZI/edit?usp=sharing
 
 
 ### Lucas
