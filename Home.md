@@ -231,6 +231,8 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 6- https://docs.google.com/document/d/1dEuCHs0_xrxD2SIeFS3kZLJVdYUIzjTkiHq8-GxWV8E/edit?usp=sharing* 
 * Ativ 7 - https://enthony17.github.io/Portfolioreal/
 repositório - https://github.com/enthony17/Portfolioreal
+* Ativ 8 - DokuWiki - ok
+* Ativ 9 - https://docs.google.com/document/d/1UwlF5CogTLx5UJ1o-g4c2kEFqWQc-QRYSUbtuJsdPT8/edit?usp=sharing
 
 ### Kauê
 
