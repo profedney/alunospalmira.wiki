@@ -239,7 +239,6 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 5 - https://k44aue.github.io/Bootstrap/
 * Ativ 6 - https://docs.google.com/document/d/1ImtULQUm_mPvKef5qOT9UPZOfSQBO8m9KtJIEObjYZI/edit?usp=sharing
 * Ativ 7 - site: https://k44aue.github.io/portifolio/     repositório: https://github.com/K44aue/portifolio
-* Ativ 9 - https://docs.google.com/document/d/1_Q6rvWFlPmXtu5uNAxUTLZtQ7kqyW17PiylqeYKoNgs/edit?usp=sharing
 
 
 ### Lucas
@@ -285,6 +284,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 3 - Pagina: https://otaviomd12.github.io/Html-Semanticas/   Repositorio: https://github.com/otaviomd12/Html-Semanticas
 * Ativ 4 - https://docs.google.com/document/d/1SYyTTpcV1z6cOgZY4LjTxrnGcr8HLMWkqPkBkP732TI/edit?usp=sharing
 Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://github.com/otaviomd12/boostrap
+* Ativ 8 - DokuWiki - ok
 
 ### Pedro
 
