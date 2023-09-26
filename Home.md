@@ -57,6 +57,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 5 - https://amanda2363.github.io/SiteBootstrap/ https://github.com/amanda2363/SiteBootstrap
 * Ativ 6 - https://docs.google.com/document/d/10w0LP-dLAhDw6ScW0rXKDgNXS88G1KbOK6Yjt8X6Yrg/edit?usp=sharing
 * Ativ 7 - https://amanda2363.github.io/Biografia/ https://github.com/amanda2363/Biografia
+* Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/13a84F0L5NcCUZdmSJXv0cJ7e-eyXuVqCcKq8lXgphlM/edit?usp=sharing
 
 
