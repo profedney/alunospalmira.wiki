@@ -241,7 +241,6 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 7 - site: https://k44aue.github.io/portifolio/     repositório: https://github.com/K44aue/portifolio
 * Ativ 9 - https://docs.google.com/document/d/1_Q6rvWFlPmXtu5uNAxUTLZtQ7kqyW17PiylqeYKoNgs/edit?usp=sharing
 
-
 ### Lucas
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1uafO57ozRE2owE_Ar4W-t8anbbp7e8MOQseVfVc7kjo/edit?usp=sharing
