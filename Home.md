@@ -169,7 +169,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 
 * Ativ 1 - Elevação de Privilégios - https://docs.google.com/document/d/1Y-wTT0rzgIJ5ocQYeUgHv5R9u3i86JN7-qqcWFyQeYs/edit?usp=sharing
 * Ativ 2 - repositório-https://github.com/CATATAU06/html.semantico Pag-https://gomona157.github.io/html.semantico/
-* Ativ 3 - 
+* Ativ 3 - repositório-https://github.com/CATATAU06/html.semantico Pag-https://gomona157.github.io/html.semantico/
 * Ativ 4 - https://docs.google.com/document/d/1Z-0PH3NLGWxTGwI5dCSOGJHooj20lyQtbV70ZfuP4Ag/edit?usp=sharing
 * Ativ 6 - https://docs.google.com/document/d/1_gMM0sxZH7wJ2t7qW6qpNU8kQ5tiVKNgb8SRw8Jq3D0/edit?usp=sharing
 
