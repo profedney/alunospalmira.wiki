@@ -162,7 +162,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 4 - https://docs.google.com/document/d/1kQ_KpQHEDT3FaQWt3DlErszq3lU_A4ID0kenod_ZxCk/edit?usp=sharing
 * Ativ 5 - https://github.com/RABELOISA/bosstrap
 * Ativ 6 - https://docs.google.com/document/d/1B-9d6BInUH2aVp1YoSW64Y5lB1rJpjuj57km8ioSX_E/edit?usp=sharing
-* Ativ 7 - https://github.com/RABELOISA/PORTIFOLIO
+* Ativ 7 - https://github.com/RABELOISA/PORTIFOLIO        site:https://rabeloisa.github.io/PORTIFOLIO/
 * Ativ 9 - https://docs.google.com/document/d/1r3NIz9DsrUINx9MazEn-iRKmqDOtAU7omAS3lNM6kr4/edit?usp=sharing
  
 
