@@ -173,6 +173,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 4 - https://docs.google.com/document/d/1Z-0PH3NLGWxTGwI5dCSOGJHooj20lyQtbV70ZfuP4Ag/edit?usp=sharing
 * Ativ 5 - https://github.com/CATATAU06/bodstras2
 * Ativ 6 - https://docs.google.com/document/d/1_gMM0sxZH7wJ2t7qW6qpNU8kQ5tiVKNgb8SRw8Jq3D0/edit?usp=sharing
+* Ativ 7 - https://github.com/RABELOISA/PORTIFOLIO
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1sx0ZG5jXQ3EkXoiGl1uTOyVpQJsj1JwCf4E5h4-AYjE/edit?usp=sharing
 
