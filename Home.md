@@ -257,6 +257,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 6 - Questionário sobre Páginas Dinâmicas com JSP - https://docs.google.com/document/d/1wIMHMtDDU-F9_iMrb0e0hPghzrVQyBSb-BCOGxtONOg/edit?usp=sharing
 * Ativ 7 - Portfólio - https://portalsoap.github.io/
 * Ativ 8 - DokuWiki - ok
+* Ativ 9 - Questionário DOM - https://docs.google.com/document/d/1rClzlx0P2xmHeRHtSPyclId51DqH57Vfr0r2l9y4MRo/edit?usp=sharing
 
 ### Melissa
 
