@@ -68,8 +68,9 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 2 - HTML Semantico: https://github.com/anaju68/htmlsemantico
 * Ativ 3 - Responsivo: https://github.com/anaju68/romantico
 * Ativ 4 - Serviços web: https://docs.google.com/document/d/1h0eqsjdbfv0rkvqBO8_qrbYan_sbkInTcSOmvLIdfYo/edit?usp=sharing
-* ativ 5 - Bootstrap: https://github.com/anaju68/bootstrap
+* Ativ 5 - Bootstrap: https://github.com/anaju68/bootstrap
 * Ativ 6 - Página dinâmicas: https://docs.google.com/document/d/1MNTuQ5JGZ8TdIrQlh2Y5S-JpYh1-BQnBTCFuUMk2QaM/edit?usp=sharing
+* Ativ 7 - Portifólio: https://github.com/anaju68/port
 * Ativ 9 - DOM- DOCUMENT OBJECT MODEL: https://docs.google.com/document/d/1Mw4Zt8Q3dC5bxSwjN3aK_o5hpvUXULCT_4efausJlqA/edit?usp=sharing
 
 
