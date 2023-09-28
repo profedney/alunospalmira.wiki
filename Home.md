@@ -271,6 +271,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 4 - https://docs.google.com/document/d/1GgXW-jnxthKdUaSQiEjb06Jz7EZ8Hvm4dBZloOO8fFA/edit?usp=sharing
 * Ativ 5 - https://github.com/lopeslima/bodstrap2
 * Ativ 6 - https://docs.google.com/document/d/17Lh4b3hCsmR189iWp1352u-q2eU0qlNQwcY4veHyLGI/edit?usp=sharing
+* Ativ 7 - https://lopeslima.github.io/
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1ICxGgAV0TE-5nc-CdRLdGULZeGmQv_kRJfp2SziIkvc/edit?usp=sharing
 
