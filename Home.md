@@ -200,6 +200,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 4 - https://docs.google.com/document/d/1IlifHa1nYBp2DLYV_D0AJVzcOucjjvpAVUMGfyLcRiY/edit?usp=sharing
 * Ativ 5 -https://julescagomona12.github.io/bootstrap/ - https://github.com/julescagomona12/bootstrap
 * Ativ 6 - https://docs.google.com/document/d/11njb5bTI_qrHjkDRiSqvOfkh2k3YhdZzGAZ2A17ZM7I/edit?usp=sharing
+* Ativ 7- 
 * Ativ 9 - https://docs.google.com/document/d/1z-D53fbPO-j4u_oLi_Utf6QHjk-wmKVhQYYyoOhumiA/edit?usp=sharing
 
 ### J Lopes
