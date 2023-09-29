@@ -296,7 +296,8 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 2 - Site: https://otaviomd12.github.io/Html-Semanticas/ Repositorio: https://github.com/otaviomd12/Html-Semanticas
 * Ativ 3 - Pagina: https://otaviomd12.github.io/Html-Semanticas/   Repositorio: https://github.com/otaviomd12/Html-Semanticas
 * Ativ 4 - https://docs.google.com/document/d/1SYyTTpcV1z6cOgZY4LjTxrnGcr8HLMWkqPkBkP732TI/edit?usp=sharing
-Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://github.com/otaviomd12/boostrap
+* Ativ 5-  Pagina: https://otaviomd12.github.io/boostrap/  Repositorio: https://github.com/otaviomd12/boostrap
+* Ativ 6 - https://docs.google.com/document/d/1uA9eXPUDNfSpSuTV3iA_Vot1IAWdUFQ44pSLJ6-nrnk/edit?usp=sharing
 * Ativ 7 - https://otaviomd12.github.io/Portifolio-Otavio/
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1Owvo72loTZc2MXtws0_s426LgH5mQ4XOtA0ih_53L0o/edit?usp=sharing
