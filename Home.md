@@ -34,6 +34,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 7 - Portifolio: repositório : https://github.com/jezrreloriginal/abnerjezrrel06102005.github.io link : https://jezrreloriginal.github.io/abnerjezrrel06102005.github.io/
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - Questões DOM  - https://docs.google.com/document/d/10EXmPYzD3Dpz68XPZSd4_VxB-nSvmzjkhi7ZBZe2grg/edit?usp=sharing
+* Ativ 10 - Questões JavaScript - https://docs.google.com/document/d/1QPpJIloIp5VKYn0o2IQvXcyoC9dlEQInOI80CrWrLzc/edit?usp=sharing
 
 
 ### Amanda G
