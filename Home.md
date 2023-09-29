@@ -255,6 +255,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 7 - site: https://k44aue.github.io/portifolio/     repositório: https://github.com/K44aue/portifolio
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1_Q6rvWFlPmXtu5uNAxUTLZtQ7kqyW17PiylqeYKoNgs/edit?usp=sharing
+* Ativ 10 - https://docs.google.com/document/d/1VyNsPY7fydiqESuG9WXRk9n2g57rX_zqm-WD_JowGgM/edit?usp=sharing
 
 ### Lucas
 
