@@ -295,6 +295,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1ICxGgAV0TE-5nc-CdRLdGULZeGmQv_kRJfp2SziIkvc/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1rqWzZwUFHEvVX6_8sClPcay2EojTE1sbRh7UY2p8v68/edit?usp=sharing
+* Ativ 11 - repositotio:https://github.com/lopeslima/Somar  pag:https://lopeslima.github.io/Somar/
 
 ### Nicolas
 
