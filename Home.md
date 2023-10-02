@@ -102,7 +102,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - https://docs.google.com/document/d/1GQ1JgtcJmSOIl0MdBCUhdnr7UjIhRKF08RnBg14z-48/edit?usp=sharing
 * Ativ 7 -
 * Ativ 8 - DokuWiki - ok
-
+* Ativ 11 - https://github.com/Rabelaqbv/gitc/settings/pages
 
 
 ### Gabriel H
