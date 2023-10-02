@@ -117,7 +117,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - PROGRAMAÇÃO WEB FRONT END II: https://docs.google.com/document/d/13W2KKnDByYocWR2KT1jI0XXfXRgATt8K7pFc4-WKas8/edit?usp=sharing
 * Ativ 10 - DESENVOLVIMENTO DE SOFTWARE II HTML, CSS, JAVASCRIPT E PHP EIXO INFORMAÇÃO E COMUNICAÇÃO: https://docs.google.com/document/d/1GIFckWqfu4WiL0tCE9z_8cMtyQI_1ZKY3NGR0bv1NGk/edit?usp=sharing
-
+* Ativ 11 - Calculadora Java: (link da calculadora: https://kung332.github.io/calculadorajs/ ); (repositório: https://github.com/kung332/calculadorajs )
 
 ### Gabriel R
 
