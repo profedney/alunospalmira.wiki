@@ -341,7 +341,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1fMl-7kLY8vwrI0rXJgO7_EpfovOdYJdaIJW_7Dcm6pI/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1w4MOZ4LPoYxv6oIalCDccVOiqgGtTzJMupdMMpz3YEs/edit?usp=sharing
-
+* Ativ 11 - https://github.com/kekeldaquebrada/calculeiro/settings/pages Site: https://kekeldaquebrada.github.io/calculeiro/
 
 ### Rayssa
 
