@@ -220,6 +220,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1Rbfooe9OCJ7DqTO4sBb3NqYLEBOEsjhDjl1vCubu5mU/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1jQzirqR1ClUZV_pjuJB1LEVPlGNK-RvGyz-JyeiaoV8/edit?usp=sharing
+* Ativ 11 - Calculadora JS - https://github.com/lopeslima/somar-ju
 
 
 ### Kauan A
