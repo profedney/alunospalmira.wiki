@@ -244,6 +244,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1UwlF5CogTLx5UJ1o-g4c2kEFqWQc-QRYSUbtuJsdPT8/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1F2adEcmJ5iTQJqO_3sotu9mep_xJAU7ARwX4JGmgITA/edit?usp=sharing
+* Ativ 11 - https://github.com/enthony17/calculadora/wiki
 
 ### Kauê
 
