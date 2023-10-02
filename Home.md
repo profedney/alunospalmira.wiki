@@ -50,7 +50,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - Questões DOM - https://docs.google.com/document/d/1-Aruc8DSvHdk9Q3Z-TrWgRS2LaPVP3dK6XcuQbeDke8/edit?usp=sharing
 * Ativ 10 - JavaScript - https://docs.google.com/document/d/12i1wgauWKTmeMvxNG6ZG08WyoRQIT77v3l5R51nPPt8/edit?usp=sharing
-* ATIV 11 - Calculadora Soma -
+* ATIV 11 - Calculadora Soma - https://github.com/amandaanaju23/s
 
 ### Amanda T
 
