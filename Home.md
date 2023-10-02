@@ -35,7 +35,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - Questões DOM  - https://docs.google.com/document/d/10EXmPYzD3Dpz68XPZSd4_VxB-nSvmzjkhi7ZBZe2grg/edit?usp=sharing
 * Ativ 10 - Questões JavaScript - https://docs.google.com/document/d/1QPpJIloIp5VKYn0o2IQvXcyoC9dlEQInOI80CrWrLzc/edit?usp=sharing
-* Ativ 11 - Calculadora JS - : Repositório :https://github.com/jezrreloriginal/cal.vs <br> link : 
+* Ativ 11 - Calculadora JS - : Repositório :https://github.com/jezrreloriginal/cal.vs <br> link : https://jezrreloriginal.github.io/cal.vs/
  
 
 ### Amanda G
