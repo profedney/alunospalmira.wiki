@@ -78,8 +78,8 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - Página dinâmicas: https://docs.google.com/document/d/1MNTuQ5JGZ8TdIrQlh2Y5S-JpYh1-BQnBTCFuUMk2QaM/edit?usp=sharing
 * Ativ 7 - Portifólio: https://github.com/anaju68/port
 * Ativ 9 - DOM- DOCUMENT OBJECT MODEL: https://docs.google.com/document/d/1Mw4Zt8Q3dC5bxSwjN3aK_o5hpvUXULCT_4efausJlqA/edit?usp=sharing
-
-
+* Ativ 10 - Java Script: https://docs.google.com/document/d/1zbnIv0yavbvgBTI7NE7ni_JWL1AyNpD4Csc8nmPZvfA/edit?usp=sharing
+* Ativ 11 - Site: https://anaju68.github.io/calculadora/ GitHub: https://github.com/anaju68/calculadora
 
 ### Bruna
 
