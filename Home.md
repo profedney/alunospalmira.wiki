@@ -105,7 +105,8 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - https://docs.google.com/document/d/1GQ1JgtcJmSOIl0MdBCUhdnr7UjIhRKF08RnBg14z-48/edit?usp=sharing
 * Ativ 7 -
 * Ativ 8 - DokuWiki - ok
-* Ativ 9 - https://docs.google.com/document/d/1sgqq0XvQ4Gxm8ebQvSTq_wb1ZrtCvUqM26GGITDCWrs/edit?usp=sharing
+* Ativ 9 - https://docs.google.com/document/d/1sgqq0XvQ4Gxm8ebQvSTq_wb1ZrtCvUqM26GGITDCWrs/edit?usp=sharing]
+* Ativ 10 - https://docs.google.com/document/d/1GjWI3mq6B-LpEdEo9-hMGJY7MsJeYHXz8rFI44V53eQ/edit?usp=sharing
 * Ativ 11 - https://github.com/Rabelaqbv/gitc/settings/pages
 
 
