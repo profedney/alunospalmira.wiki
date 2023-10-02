@@ -49,8 +49,6 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 7 - Portifolio - https://github.com/amandaanaju23/p
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - Questões DOM - https://docs.google.com/document/d/1-Aruc8DSvHdk9Q3Z-TrWgRS2LaPVP3dK6XcuQbeDke8/edit?usp=sharing
-* Ativ 10 - JavaScript - https://docs.google.com/document/d/12i1wgauWKTmeMvxNG6ZG08WyoRQIT77v3l5R51nPPt8/edit?usp=sharing
-* ATIV 11 - Calculadora Soma - https://github.com/amandaanaju23/s
 
 ### Amanda T
 
@@ -64,7 +62,6 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/13a84F0L5NcCUZdmSJXv0cJ7e-eyXuVqCcKq8lXgphlM/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1UAbC6HT1W_pEb2GrEUoEpSLFF2QRorJ9cwsadLjS2Ks/edit?usp=sharing
-* Ativ 11 - https://amanda2363.github.io/Calculadora./ https://github.com/amanda2363/Calculadora./settings/pages
 
 
 
@@ -78,8 +75,8 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - Página dinâmicas: https://docs.google.com/document/d/1MNTuQ5JGZ8TdIrQlh2Y5S-JpYh1-BQnBTCFuUMk2QaM/edit?usp=sharing
 * Ativ 7 - Portifólio: https://github.com/anaju68/port
 * Ativ 9 - DOM- DOCUMENT OBJECT MODEL: https://docs.google.com/document/d/1Mw4Zt8Q3dC5bxSwjN3aK_o5hpvUXULCT_4efausJlqA/edit?usp=sharing
-* Ativ 10 - Java Script: https://docs.google.com/document/d/1zbnIv0yavbvgBTI7NE7ni_JWL1AyNpD4Csc8nmPZvfA/edit?usp=sharing
-* Ativ 11 - Site: https://anaju68.github.io/calculadora/ GitHub: https://github.com/anaju68/calculadora
+
+
 
 ### Bruna
 
@@ -105,9 +102,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 6 - https://docs.google.com/document/d/1GQ1JgtcJmSOIl0MdBCUhdnr7UjIhRKF08RnBg14z-48/edit?usp=sharing
 * Ativ 7 -
 * Ativ 8 - DokuWiki - ok
-* Ativ 9 - https://docs.google.com/document/d/1sgqq0XvQ4Gxm8ebQvSTq_wb1ZrtCvUqM26GGITDCWrs/edit?usp=sharing]
-* Ativ 10 - https://docs.google.com/document/d/1GjWI3mq6B-LpEdEo9-hMGJY7MsJeYHXz8rFI44V53eQ/edit?usp=sharing
-* Ativ 11 - https://github.com/Rabelaqbv/gitc/settings/pages
+
 
 
 ### Gabriel H
@@ -215,7 +210,6 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 7- https://julescagomona12.github.io/julescagomona.github.io/
 * Ativ 9 - https://docs.google.com/document/d/1z-D53fbPO-j4u_oLi_Utf6QHjk-wmKVhQYYyoOhumiA/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1sulqFtsFpRsJ3s0TTvroSAPxjd3RRNBdQ1qmhT9HUF8/edit?usp=sharing
-* Ativ 11 - repositotio:https://github.com/lopeslima/Somar pag:https://lopeslima.github.io/Somar/
 
 ### J Lopes
 
@@ -297,7 +291,6 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1ICxGgAV0TE-5nc-CdRLdGULZeGmQv_kRJfp2SziIkvc/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1rqWzZwUFHEvVX6_8sClPcay2EojTE1sbRh7UY2p8v68/edit?usp=sharing
-* Ativ 11 - repositotio:https://github.com/lopeslima/Somar  pag:https://lopeslima.github.io/Somar/
 
 ### Nicolas
 
@@ -326,7 +319,6 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1Owvo72loTZc2MXtws0_s426LgH5mQ4XOtA0ih_53L0o/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/107l6Y1Bdaaw4iywERsEX9ZeIvO2iR9NdGqFy7sPmS6U/edit?usp=sharing
-* 11 - https://github.com/otaviomd12/calculadoraJS Site: https://otaviomd12.github.io/calculadoraJS/
 
 ### Pedro
 
@@ -339,7 +331,6 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 6 - https://docs.google.com/document/d/1VcSS9jCLiQyd0CzVz8ziQQdP8ZnFz4E27a_eajlrIc4/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1WdlaMNWEwZxKVh70xZ2vXuq9EfTW3VDp1E4zumXfqpw/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1W0GbfD8ojEVTdHlbIl7MxTzEOC9ddmGd5zj0xdAm700/edit?usp=sharing
-* Ativ 11 - Site: https://nego-05.github.io/calculadora/ GitHub: https://github.com/Nego-05/calculadora
 
 ### Raquel
 
