@@ -145,6 +145,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1qVZ-kjJPO0gE6ptlq3uHXhefR8LDDNcq6qpoZxlIFtU/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1yMcqRV-fayoJ-8TUKrS2GP2csl1pP95RRX9XB_nudUU/edit?usp=sharing
+* Ativ 11 - Site:https://blackwindow0000.github.io/calculadora.js/ Repositório: https://github.com/blackwindow0000/calculadora.js
 
 ### Giovanna
 
