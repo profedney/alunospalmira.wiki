@@ -50,6 +50,7 @@ repositório : https://github.com/jezrreloriginal/boot
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - Questões DOM - https://docs.google.com/document/d/1-Aruc8DSvHdk9Q3Z-TrWgRS2LaPVP3dK6XcuQbeDke8/edit?usp=sharing
 * Ativ 10 - JavaScript - https://docs.google.com/document/d/12i1wgauWKTmeMvxNG6ZG08WyoRQIT77v3l5R51nPPt8/edit?usp=sharing
+* ATIV 11 - Calculadora Soma -
 
 ### Amanda T
 
@@ -292,7 +293,6 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1ICxGgAV0TE-5nc-CdRLdGULZeGmQv_kRJfp2SziIkvc/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1rqWzZwUFHEvVX6_8sClPcay2EojTE1sbRh7UY2p8v68/edit?usp=sharing
-* Ativ 11 - repositotio:https://github.com/lopeslima/Somar  pag:https://lopeslima.github.io/Somar/
 
 ### Nicolas
 
