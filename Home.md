@@ -319,6 +319,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 8 - DokuWiki - ok
 * Ativ 9 - https://docs.google.com/document/d/1Owvo72loTZc2MXtws0_s426LgH5mQ4XOtA0ih_53L0o/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/107l6Y1Bdaaw4iywERsEX9ZeIvO2iR9NdGqFy7sPmS6U/edit?usp=sharing
+* 11 - https://github.com/otaviomd12/calculadoraJS Site: https://otaviomd12.github.io/calculadoraJS/
 
 ### Pedro
 
