@@ -214,6 +214,7 @@ Site:https://blackwindow0000.github.io/sitebootstrap/
 * Ativ 7- https://julescagomona12.github.io/julescagomona.github.io/
 * Ativ 9 - https://docs.google.com/document/d/1z-D53fbPO-j4u_oLi_Utf6QHjk-wmKVhQYYyoOhumiA/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1sulqFtsFpRsJ3s0TTvroSAPxjd3RRNBdQ1qmhT9HUF8/edit?usp=sharing
+* Ativ 11 - repositotio:https://github.com/lopeslima/Somar pag:https://lopeslima.github.io/Somar/
 
 ### J Lopes
 
