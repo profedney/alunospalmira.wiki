@@ -333,6 +333,7 @@ repositório - https://github.com/enthony17/Portfolioreal
 * Ativ 9 - https://docs.google.com/document/d/1WdlaMNWEwZxKVh70xZ2vXuq9EfTW3VDp1E4zumXfqpw/edit?usp=sharing
 * Ativ 10 - https://docs.google.com/document/d/1W0GbfD8ojEVTdHlbIl7MxTzEOC9ddmGd5zj0xdAm700/edit?usp=sharing
 * Ativ 11 - Site: https://nego-05.github.io/calculadora/ GitHub: https://github.com/Nego-05/calculadora
+
 ### Raquel
 
 
