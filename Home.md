@@ -159,7 +159,7 @@
 ### Melissa
 
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1aNk9ZGMV20YHARxnfPuhvHcQs1V2kQs_-FWp881MbbI/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
