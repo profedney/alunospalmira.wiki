@@ -216,7 +216,7 @@
 ### Thiago D
 
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1BPUX_IGAepv83rpk4_RBIGDadcT_PWKd6THtUmBh9FY/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
