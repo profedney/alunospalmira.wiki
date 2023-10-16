@@ -151,7 +151,7 @@
 
 ### Lucas
 
-* Ativ 1 - 
+* Ativ 1 - Questionário sobre Controle de Qualidade: https://docs.google.com/document/d/1V7rDBOQrm8eOogZyipaNDU9RhnVGfE3DccnnzfuDxDA/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
