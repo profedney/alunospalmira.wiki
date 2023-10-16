@@ -192,7 +192,7 @@
 ### Raquel
 
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1ZhFXvD1Z8nFWWMh-0T97FUCdjYvcBTbBTmRIbBktyN0/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
