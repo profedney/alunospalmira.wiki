@@ -54,7 +54,7 @@
 
 ### Deivid
 
-* Ativ 1 - 
+* Ativ 1 - Qualidade e Teste de Softwares - https://docs.google.com/document/d/1OPD01sVQcmun2j77Jv_jldUEp5SdcjYSsP31ql90zrU/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
