@@ -29,7 +29,7 @@
 
 ### Amanda T
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1N1UXgF2Y7OKRuZenz8-CwIsGZvIjD4wD4IHuwMADtjo/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
