@@ -136,7 +136,8 @@
 
 ### Kauan E
 
-* Ativ 1 - 
+* Ativ 1 - Questionário sobre controle de Qualidade:
+https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
