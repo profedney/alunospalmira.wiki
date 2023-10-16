@@ -113,7 +113,7 @@
 
 ### J Brunetti
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1iZq7eGJyIDgga6h0Csoty13f4fn7loEXCD3kMot0z6I/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
