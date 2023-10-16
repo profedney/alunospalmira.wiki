@@ -38,7 +38,7 @@
 
 ### Ana
 
-* Ativ 1 - 
+* Ativ 1 - Atividade e qualidade de software: https://docs.google.com/document/d/1ZBIn4KalNPE12nBeBEX8wkFXzJUB7NCS1OgXFHu7xZ0/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
