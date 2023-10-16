@@ -176,7 +176,7 @@
 ### Otávio
 
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1qPWqesjAXh79E0U49rGZtBhY8_j-wJGdZicbyahi9nA/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
