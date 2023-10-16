@@ -22,7 +22,7 @@
 
 ### Amanda G
 
-* Ativ 1 - 
+* Ativ 1 - Qualidade de Software: https://docs.google.com/document/d/1_0gaohXg5Cx05dtoK6PKZMMJegfd1bgsdhrhihgntpI/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
