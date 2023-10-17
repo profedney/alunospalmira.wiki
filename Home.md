@@ -120,7 +120,7 @@
 
 ### J Lopes
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1FQFCo6WT7N68lgjj_EcBc0NijyHhYE8j1QYJsdez0QM/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
