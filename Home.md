@@ -153,7 +153,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 ### Lucas
 
 * Ativ 1 - Questionário sobre Controle de Qualidade: https://docs.google.com/document/d/1V7rDBOQrm8eOogZyipaNDU9RhnVGfE3DccnnzfuDxDA/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - Projeto de Jogo "Passa ou Repassa": https://miro.com/app/board/uXjVNZFjxeI=/?share_link_id=390879571929
 * Ativ 3 -
 
 
