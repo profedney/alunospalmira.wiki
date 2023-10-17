@@ -76,7 +76,7 @@
 
 ### Gabrielly
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1m2x7Xh9I1cutVMwyMIa6hL4aI7Wmg1vjFNwiXzHB3go/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
 
