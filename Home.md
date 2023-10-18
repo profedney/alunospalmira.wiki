@@ -23,7 +23,7 @@
 
 * Ativ 1 - Qualidade de Software: https://docs.google.com/document/d/1_0gaohXg5Cx05dtoK6PKZMMJegfd1bgsdhrhihgntpI/edit?usp=sharing
 * Ativ 2 - Passa-Repassa:  https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
-* Ativ 3 - Arduíno https://www.tinkercad.com/things/3rB5ijKQSgZ
+* Ativ 3 - Arduíno: https://github.com/amandaanaju23/arduino
 
 
 
