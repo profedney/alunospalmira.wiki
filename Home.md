@@ -67,7 +67,7 @@
 
 * Ativ 1: Qualidade e Teste de Softwares - https://docs.google.com/document/d/1TtXMC_PGXZTD8v0QO7etrZnAgpwAmjBFQTVpZ9bmIdQ/edit?usp=sharing
 * Ativ 2 - Documento Passa-ou-Repassa: https://docs.google.com/document/d/18Nxjpq8uDhXiYmu4mymQ_3E7HqqjAHURni93bCHMMgI/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - Pisca-Pisca: https://github.com/kung332/piscapisca
 
 
 ### Gabriel R
