@@ -43,7 +43,7 @@
 
 * Ativ 1 - Atividade e qualidade de software: https://docs.google.com/document/d/1ZBIn4KalNPE12nBeBEX8wkFXzJUB7NCS1OgXFHu7xZ0/edit?usp=sharing
 * Ativ 2 - Passa repassa: https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
-* Ativ 3 - Arduino led: https://www.tinkercad.com/things/4bBsWOEcrQ3
+* Ativ 3 - Arduino led: https://github.com/anaju68/arduinoled
 
 
 
@@ -142,7 +142,7 @@
 * Ativ 1 - Questionário sobre controle de Qualidade:
 https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/edit?usp=sharing
 * Ativ 2 - 
-* Ativ 3 - https://github.com/enthony17/arduino-led-pisca
+* Ativ 3 -
 
 
 ### Kauê
