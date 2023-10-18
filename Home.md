@@ -16,7 +16,7 @@
 
 * Ativ 1 - 
 * Ativ 2 -  Passa-Repassa  https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - Arduíno - https://www.tinkercad.com/things/6JGHRiIoiTi
 
  
 
