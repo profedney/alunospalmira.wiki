@@ -39,8 +39,8 @@
 ### Ana
 
 * Ativ 1 - Atividade e qualidade de software: https://docs.google.com/document/d/1ZBIn4KalNPE12nBeBEX8wkFXzJUB7NCS1OgXFHu7xZ0/edit?usp=sharing
-* Ativ 2 - 
-* Ativ 3 -
+* Ativ 2 - Passa repassa: https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
+* Ativ 3 - Arduino led: https://www.tinkercad.com/things/4bBsWOEcrQ3
 
 
 
