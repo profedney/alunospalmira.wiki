@@ -100,14 +100,14 @@
 ### João
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
 
 
 ### J Gomes
 
 * Ativ 1 - https://docs.google.com/document/d/1tXsAerSApo2EsdT59jC7XqfPzO-Oj8ZQJqxPynCzMGw/edit
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
 
 
@@ -116,7 +116,7 @@
 ### J Brunetti
 
 * Ativ 1 - https://docs.google.com/document/d/1iZq7eGJyIDgga6h0Csoty13f4fn7loEXCD3kMot0z6I/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
 
 
@@ -163,7 +163,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 
 
 * Ativ 1 - https://docs.google.com/document/d/1aNk9ZGMV20YHARxnfPuhvHcQs1V2kQs_-FWp881MbbI/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 - Arduíno - https://github.com/lopeslima/Arduino
 
 
@@ -188,7 +188,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 
 
 * Ativ 1 - https://docs.google.com/document/d/1hhgUyccK_7-YSTOVvEFBhNRswfXf7kHCbrWru4eOeNs/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
 
 
