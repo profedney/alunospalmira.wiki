@@ -32,7 +32,7 @@
 ### Amanda T
 
 * Ativ 1 - https://docs.google.com/document/d/1N1UXgF2Y7OKRuZenz8-CwIsGZvIjD4wD4IHuwMADtjo/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit
 * Ativ 3 -
 
 
