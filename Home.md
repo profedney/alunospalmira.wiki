@@ -4,9 +4,10 @@
 
 * Repositório GitHub: https://github.com/profedney
 * modelo ABNT: https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit?usp=sharing
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 -
+* Ativ 1 - questões escola sequencial
+* Ativ 2 - Analise de Requisitos
+* Ativ 3 - Pisca LED Simulador TinkerCad
+* Ativ 4 - Pisca LED montagem prática
 
 
 
@@ -17,6 +18,7 @@
 * Ativ 1 - 
 * Ativ 2 -  Passa-Repassa  https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
 * Ativ 3 - Arduíno - https://github.com/jezrreloriginal/arduino
+* Ativ 4 - Pisca LED montagem prática - OK
  
 
 ### Amanda G
@@ -24,6 +26,7 @@
 * Ativ 1 - Qualidade de Software: https://docs.google.com/document/d/1_0gaohXg5Cx05dtoK6PKZMMJegfd1bgsdhrhihgntpI/edit?usp=sharing
 * Ativ 2 - Passa-Repassa:  https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
 * Ativ 3 - Arduíno: https://github.com/amandaanaju23/arduino
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -34,6 +37,7 @@
 * Ativ 1 - https://docs.google.com/document/d/1N1UXgF2Y7OKRuZenz8-CwIsGZvIjD4wD4IHuwMADtjo/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -43,6 +47,7 @@
 * Ativ 1 - Atividade e qualidade de software: https://docs.google.com/document/d/1ZBIn4KalNPE12nBeBEX8wkFXzJUB7NCS1OgXFHu7xZ0/edit?usp=sharing
 * Ativ 2 - Passa repassa: https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
 * Ativ 3 - Arduino led: https://github.com/anaju68/arduinoled
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -52,6 +57,7 @@
 * Ativ 1 - Qualidade e Teste de Softwares - https://docs.google.com/document/d/1OPD01sVQcmun2j77Jv_jldUEp5SdcjYSsP31ql90zrU/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Deivid
@@ -59,6 +65,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Gabriel H
@@ -67,6 +74,7 @@
 * Ativ 1: Qualidade e Teste de Softwares - https://docs.google.com/document/d/1TtXMC_PGXZTD8v0QO7etrZnAgpwAmjBFQTVpZ9bmIdQ/edit?usp=sharing
 * Ativ 2 - Documento Passa-ou-Repassa: https://docs.google.com/document/d/18Nxjpq8uDhXiYmu4mymQ_3E7HqqjAHURni93bCHMMgI/edit?usp=sharing
 * Ativ 3 - Pisca-Pisca: https://github.com/kung332/piscapisca
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Gabriel R
@@ -74,6 +82,7 @@
 * Ativ 1 - 
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Gabrielly
@@ -81,6 +90,7 @@
 * Ativ 1 - https://docs.google.com/document/d/1m2x7Xh9I1cutVMwyMIa6hL4aI7Wmg1vjFNwiXzHB3go/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/18Nxjpq8uDhXiYmu4mymQ_3E7HqqjAHURni93bCHMMgI/edit?usp=sharing
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 ### Giovanna
 
@@ -88,6 +98,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Isabelly
@@ -95,6 +106,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### João
@@ -102,6 +114,7 @@
 * Ativ 1 - 
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### J Gomes
@@ -109,6 +122,7 @@
 * Ativ 1 - https://docs.google.com/document/d/1tXsAerSApo2EsdT59jC7XqfPzO-Oj8ZQJqxPynCzMGw/edit
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -118,6 +132,7 @@
 * Ativ 1 - https://docs.google.com/document/d/1iZq7eGJyIDgga6h0Csoty13f4fn7loEXCD3kMot0z6I/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### J Lopes
@@ -125,6 +140,7 @@
 * Ativ 1 - https://docs.google.com/document/d/1FQFCo6WT7N68lgjj_EcBc0NijyHhYE8j1QYJsdez0QM/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -134,6 +150,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Kauan E
@@ -142,6 +159,7 @@
 https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Kauê
@@ -150,6 +168,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Lucas
@@ -157,6 +176,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - Questionário sobre Controle de Qualidade: https://docs.google.com/document/d/1V7rDBOQrm8eOogZyipaNDU9RhnVGfE3DccnnzfuDxDA/edit?usp=sharing
 * Ativ 2 - Projeto de Jogo "Passa ou Repassa": https://miro.com/app/board/uXjVNZFjxeI=/?share_link_id=390879571929
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Melissa
@@ -165,6 +185,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - https://docs.google.com/document/d/1aNk9ZGMV20YHARxnfPuhvHcQs1V2kQs_-FWp881MbbI/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 - Arduíno - https://github.com/lopeslima/Arduino
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Nicolas
@@ -173,6 +194,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -182,6 +204,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - https://docs.google.com/document/d/1qPWqesjAXh79E0U49rGZtBhY8_j-wJGdZicbyahi9nA/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - LED - https://github.com/otaviomd12/LED
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Pedro
@@ -190,6 +213,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - https://docs.google.com/document/d/1hhgUyccK_7-YSTOVvEFBhNRswfXf7kHCbrWru4eOeNs/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Raquel
@@ -198,6 +222,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - https://docs.google.com/document/d/1ZhFXvD1Z8nFWWMh-0T97FUCdjYvcBTbBTmRIbBktyN0/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 - https://github.com/kekeldaquebrada/arduino
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Rayssa
@@ -205,6 +230,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Thaiany
@@ -213,6 +239,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 
@@ -222,6 +249,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - https://docs.google.com/document/d/1BPUX_IGAepv83rpk4_RBIGDadcT_PWKd6THtUmBh9FY/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Thiago R
@@ -230,6 +258,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
 ### Wagner
@@ -238,5 +267,6 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 -
+* Ativ 4 - Pisca LED montagem prática - OK
 
 
