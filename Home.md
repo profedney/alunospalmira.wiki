@@ -8,6 +8,7 @@
 * Ativ 2 - Analise de Requisitos
 * Ativ 3 - Pisca LED Simulador TinkerCad
 * Ativ 4 - Pisca LED montagem prática
+* Ativ 5 - Semáforo
 
 
 
