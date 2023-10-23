@@ -178,9 +178,9 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 
 * Ativ 1 - Questionário sobre Controle de Qualidade: https://docs.google.com/document/d/1V7rDBOQrm8eOogZyipaNDU9RhnVGfE3DccnnzfuDxDA/edit?usp=sharing
 * Ativ 2 - Projeto de Jogo "Passa ou Repassa": https://miro.com/app/board/uXjVNZFjxeI=/?share_link_id=390879571929
-* Ativ 3 - Pisca-pisca Arduino: https://www.tinkercad.com/things/ihdxN6s5WyL
+* Ativ 3 - Pisca-pisca Arduino: https://github.com/PortalSoap/pisca-pisca-arduino
 * Ativ 4 - Pisca LED montagem prática - OK
-* Ativ 5 - Semáforo Arduino: https://www.tinkercad.com/things/0Okb7PLsWI3
+* Ativ 5 - Semáforo Arduino: https://github.com/PortalSoap/semaforo-arduino
 
 
 ### Melissa
