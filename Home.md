@@ -168,7 +168,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 ### Kauê
 
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1tWx0bg45lVyarR8wO3hqR8TJbTFw2hD70ravlmQHd-w/edit?usp=sharing
 * Ativ 2 -  https://miro.com/app/board/uXjVNZFjxeI=/?share_link_id=390879571929
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
