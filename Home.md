@@ -169,7 +169,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 -  https://miro.com/app/board/uXjVNZFjxeI=/?share_link_id=390879571929
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/K44aue/semaforo
