@@ -19,6 +19,7 @@
 * Ativ 2 -  Passa-Repassa  https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
 * Ativ 3 - Arduíno - https://github.com/jezrreloriginal/arduino
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 5 - semàfaro - 
  
 
 ### Amanda G
