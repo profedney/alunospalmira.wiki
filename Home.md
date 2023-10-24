@@ -102,6 +102,7 @@
 * Ativ 2 - Análise de Requisitos:https://docs.google.com/document/d/1nWhVaYXiKrrV_68rFQnsfJx6vFyAh1nPDSBkXmePxb0/edit?pli=1
 * Ativ 3 - Pisca LED: https://github.com/Gigiboia/led-pisca-pisca/tree/main
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 5 - Semáforo: 
 
 
 ### Isabelly
