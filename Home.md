@@ -198,7 +198,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 ### Nicolas
 
 
-* Ativ 1 - 
+* Ativ 1 - Controle de Qualidade: https://docs.google.com/document/d/1IXmI8pDsv3EZRITcOVfKGSAyJoc7-gnUSqO2_PKJ_sI/edit?usp=sharing
 * Ativ 2 - Projeto do jogo - passa-ou-repassa: https://miro.com/app/board/uXjVNZFjxeI=/
 * Ativ 3 - Pisca-Pisca arduino: https://github.com/PortalSoap/pisca-pisca-arduino
 * Ativ 4 - Pisca LED montagem prática - OK
