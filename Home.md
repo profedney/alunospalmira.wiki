@@ -219,7 +219,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 
 * Ativ 1 - https://docs.google.com/document/d/1hhgUyccK_7-YSTOVvEFBhNRswfXf7kHCbrWru4eOeNs/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
-* Ativ 3 -
+* Ativ 3 - https://github.com/Nego-05/arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 
 
