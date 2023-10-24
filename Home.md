@@ -105,6 +105,7 @@
 * Ativ 3 - Pisca LED: https://github.com/Gigiboia/led-pisca-pisca/tree/main
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo: https://github.com/Gigiboia/sem-foro
+* Ativ 6 - https://github.com/Gigiboia/arduido
 
 
 ### Isabelly
