@@ -110,7 +110,7 @@
 
 * Ativ 1 - https://docs.google.com/document/d/14a8ZX5whd70kzbmhN96LrrgmnVxuwbP1YeBTUR_m9mE/edit?usp=sharing
 * Ativ 2 - Analise de requisitos: https://docs.google.com/document/d/1nWhVaYXiKrrV_68rFQnsfJx6vFyAh1nPDSBkXmePxb0/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - https://github.com/RABELOISA/LED
 * Ativ 4 - Pisca LED montagem prática - OK
 
 
