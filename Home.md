@@ -107,7 +107,7 @@
 ### Isabelly
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Analise de requisitos: https://docs.google.com/document/d/1nWhVaYXiKrrV_68rFQnsfJx6vFyAh1nPDSBkXmePxb0/edit?usp=sharing
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
 
