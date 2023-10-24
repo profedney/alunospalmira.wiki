@@ -185,6 +185,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 3 - Pisca-pisca Arduino: https://github.com/PortalSoap/pisca-pisca-arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo Arduino: https://github.com/PortalSoap/semaforo-arduino
+* Ativ 6 - Interruptor LED Arduino: https://github.com/PortalSoap/interruptor-led-arduino
 
 
 ### Melissa
