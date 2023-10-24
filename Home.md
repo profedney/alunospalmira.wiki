@@ -40,6 +40,7 @@
 * Ativ 2 - https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit
 * Ativ 3 - https://github.com/amanda2363/Atividade-2
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 5 - https://github.com/amanda2363/uma-atividade-ai
 
 
 
