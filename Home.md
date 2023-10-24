@@ -81,7 +81,7 @@
 * Ativ 3 - Pisca-Pisca: https://github.com/kung332/piscapisca
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo: https://github.com/kung332/semaforo
-*Ativ 6 - Botâo LIGRA/DESLIGAR: https://github.com/kung332/botaoligarebotaodesligar
+* Ativ 6 - Botâo LIGRA/DESLIGAR: https://github.com/kung332/botaoligarebotaodesligar
 
 
 ### Gabriel R
