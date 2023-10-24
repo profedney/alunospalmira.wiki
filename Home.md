@@ -204,6 +204,8 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 2 - Projeto do jogo - passa-ou-repassa: https://miro.com/app/board/uXjVNZFjxeI=/
 * Ativ 3 - Pisca-Pisca arduino: https://github.com/PortalSoap/pisca-pisca-arduino
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 6 - https://github.com/NICKAOO/Bot-o-Arduino
+
 
 
 
