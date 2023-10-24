@@ -113,7 +113,7 @@
 * Ativ 2 - Analise de requisitos: https://docs.google.com/document/d/1nWhVaYXiKrrV_68rFQnsfJx6vFyAh1nPDSBkXmePxb0/edit?usp=sharing
 * Ativ 3 - https://github.com/RABELOISA/LED
 * Ativ 4 - Pisca LED montagem prática - OK
-
+* Ativ 5 - semaforo: https://github.com/RABELOISA/sem-faro
 
 ### João
 
