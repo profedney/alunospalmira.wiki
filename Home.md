@@ -97,7 +97,7 @@
 
 * Ativ 1 - https://docs.google.com/document/d/1m2x7Xh9I1cutVMwyMIa6hL4aI7Wmg1vjFNwiXzHB3go/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/18Nxjpq8uDhXiYmu4mymQ_3E7HqqjAHURni93bCHMMgI/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - https://github.com/blackwindow0000/piscapisca
 * Ativ 4 - Pisca LED montagem prática - OK
 
 ### Giovanna
