@@ -83,6 +83,7 @@
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo: https://github.com/kung332/semaforo
 * Ativ 6 - Botâo LIGRA/DESLIGAR: https://github.com/kung332/botaoligarebotaodesligar
+* Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1YutpnfmcTjdgLiSQKHGI5NgYCBOKlJBLQ2uk8K7BGBw/edit?usp=sharing
 
 
 ### Gabriel R
