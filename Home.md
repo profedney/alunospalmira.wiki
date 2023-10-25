@@ -157,6 +157,7 @@
 * Ativ 3 - https://github.com/lopeslima/Arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/lopeslima/semafaro-ju
+* Ativ 6 - 
 
 
 
