@@ -164,7 +164,7 @@
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/lopeslima/semafaro-ju
 * Ativ 6 - https://github.com/lopeslima/botao-arduino-ju
-* Ativ 7 -
+* Ativ 7 - https://docs.google.com/document/d/1SsgMjw9j_zHMWp_tycPJKkvrtJf8ZZSo-fVRHnLMXzc/edit?usp=sharing
 
 
 ### Kauan A
