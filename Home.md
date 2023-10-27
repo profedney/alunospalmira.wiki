@@ -58,7 +58,7 @@
 * Ativ 5 - Semaforo: https://github.com/anaju68/arduinofarol
 * Atvi 6 - botao arduino: https://github.com/anaju68/botaoarduino
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1wnjNtUroDg4yqpTAKzEMuDxix8tYh3Rlys1lknqs8Yc/edit?usp=sharing
-
+* Ativ 8 - Passa repassa: https://github.com/anaju68/dois-led-arduino
 
 
 
