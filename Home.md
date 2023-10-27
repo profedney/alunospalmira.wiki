@@ -244,7 +244,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 - https://github.com/Nego-05/arduino
 * Ativ 4 - Pisca LED montagem prática - OK
-
+* Ativ 5 - Semáforo: https://github.com/Nego-05/semaforo/tree/main
 
 ### Raquel
 
