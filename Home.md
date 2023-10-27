@@ -73,7 +73,7 @@
 ### Deivid
 
 * Ativ 1 - https://docs.google.com/document/d/1EMqySFh53eTr2Gt3UWgWAuuDtQNv2pRTyLOYQyAb7zA/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 2 - https://miro.com/app/board/uXjVNZFjxeI=/
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
 
