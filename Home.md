@@ -106,6 +106,7 @@
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/blackwindow0000/semafaro
 * Ativ 6 - https://github.com/blackwindow0000/ligaedesliga
+* Ativ 8 - https://github.com/blackwindow0000/botaoresetpp
 
 ### Giovanna
 
