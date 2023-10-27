@@ -186,6 +186,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 5 - Semáfaro - https://github.com/enthony17/arduino-semafaro/tree/main
 * Ativ 6 - Botão - https://github.com/enthony17/botaoligaedesliga/tree/main
 * Ativ 7 - https://docs.google.com/document/d/1hz9_jl0s12q0S0U3HYhUr2BvrquVhvqNG98XKJiC670/edit?usp=sharing
+* Ativ 8 - https://github.com/enthony17/passaourepassa/tree/main
 
 ### Kauê
 
