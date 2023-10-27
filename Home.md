@@ -33,7 +33,7 @@
 * Ativ 5 - Semáforo:https://github.com/amandaanaju23/ae
 * Ativ 6 - Botão Arduino:https://github.com/amandaanaju23/botao
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1w9ZwJAhQSf2g2FQ83WLDQVvtgortIKmTPOpkDi3Zupo/edit?usp=sharing
-
+* Ativ 8 - Passa-Repassa: https://github.com/amandaanaju23/passa-repassa
 
 
 
