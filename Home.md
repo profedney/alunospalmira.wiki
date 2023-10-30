@@ -66,7 +66,7 @@
 
 * Ativ 1 - Qualidade e Teste de Softwares - https://docs.google.com/document/d/1OPD01sVQcmun2j77Jv_jldUEp5SdcjYSsP31ql90zrU/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
-* Ativ 3 - https://github.com/xxBrunisxx/Arduino
+* Ativ 3 - Pisca LED Simulador TinkerCad https://github.com/xxBrunisxx/Arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 -Semáforo https://github.com/xxBrunisxx/Sem-foro
 
