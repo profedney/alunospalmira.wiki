@@ -138,6 +138,7 @@
 * Ativ 3 - https://github.com/CATATAU06/ARDUINO
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/CATATAU06/-ARDUINO-SEMAFORO
+* Ativ 6 - https://github.com/CATATAU06/BOT-O-ARDUINO#botaoarduino
 
 ### J Gomes
 
