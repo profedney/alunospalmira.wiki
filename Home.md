@@ -61,7 +61,7 @@
 * Atvi 6 - botao arduino: https://github.com/anaju68/botaoarduino
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1wnjNtUroDg4yqpTAKzEMuDxix8tYh3Rlys1lknqs8Yc/edit?usp=sharing
 * Ativ 8 - Passa repassa: https://github.com/anaju68/dois-led-arduino
-* Ativ 9 - teste de software
+* Ativ 9 - teste de software: https://docs.google.com/document/d/16QlCB7oS65dVq5RsfBLi1MdVNjsGSEIIkFNxbteSbdY/edit?usp=sharing
 
 
 ### Bruna
