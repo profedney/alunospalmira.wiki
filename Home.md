@@ -73,6 +73,7 @@
 * Ativ 5 -Semáforo https://github.com/xxBrunisxx/Sem-foro
 * Ativ 6 - Botão Arduino: https://github.com/xxBrunisxx/Botao-arduino
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1QEEyvD5M0BWVD3ParXvcGlF6mGzLNg5nO99_j4Amz9k/edit?usp=sharing
+* Ativ 8 - Passa ou repassa: https://github.com/xxBrunisxx/Duelodebotoes/tree/main
 
 ### Deivid
 
