@@ -164,8 +164,8 @@
 * Ativ 5 - https://github.com/julescagomona12/semaforo
 * Ativ 6 - https://github.com/julescagomona12/botaoarduino
 * Ativ 7 - https://docs.google.com/document/d/18FfOvGJp-yeJlLUK3lsLB6K_-B2N5Ed69xMuB3iPKCw/edit?usp=sharing
-* Ativ8 - https://github.com/julescagomona12/duelo.botao
-
+* Ativ 8 - https://github.com/julescagomona12/duelo.botao
+* Ativ 9 - https://docs.google.com/document/d/1p2fqyl9I1TFCyW8icLstnFmTt4uPoe3siEhq-hbojCU/edit?usp=sharing
 
 ### J Lopes
 
