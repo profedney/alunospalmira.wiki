@@ -295,7 +295,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 
 * Ativ 1 - https://docs.google.com/document/d/1BPUX_IGAepv83rpk4_RBIGDadcT_PWKd6THtUmBh9FY/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - https://github.com/thiiagodantas/Ardu-no
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/thiiagodantas/semaforo
 * Ativ 6 - https://github.com/thiiagodantas/Botaoarduino
