@@ -34,6 +34,7 @@
 * Ativ 6 - Botão Arduino:https://github.com/amandaanaju23/botao
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1w9ZwJAhQSf2g2FQ83WLDQVvtgortIKmTPOpkDi3Zupo/edit?usp=sharing
 * Ativ 8 - Passa-Repassa: https://github.com/amandaanaju23/passa-repassa
+* Ativ 9 - Teste de Software: https://docs.google.com/document/d/1zUCL_6Zy6PJVDI6qjtOTD0sULi_mjIWxSQx4bwvHxmg/edit?usp=sharing
 
 
 
