@@ -133,7 +133,7 @@
 
 ### João
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1msj7VuGJvqvXUY-IZeS8-jBDeGep7bDXxYcE8d7qNJc/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
