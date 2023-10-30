@@ -234,6 +234,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 6 - https://github.com/lopeslima/botaoarduino/tree/main
 * Ativ 7 - https://docs.google.com/document/d/1wSqS7xYT0bJZBDWirBMnH2yz5d1KpVQEq3ZcV3ANqqc/edit?usp=sharing
 * Ativ 8 - https://github.com/lopeslima/duelo.botao/tree/main
+* Ativ 9 - https://docs.google.com/document/d/1Nb1_9SIgo52CoZ0eITL9nkFAX1YRwqMQLW4zNzkzi2M/edit?usp=sharing
 
 ### Nicolas
 
