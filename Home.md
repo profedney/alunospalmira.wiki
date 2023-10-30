@@ -204,6 +204,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 5 - https://github.com/K44aue/semaforo
 * Ativ 6 - https://github.com/K44aue/interruptor
 * Ativ 7 - https://docs.google.com/document/d/1yt5jnwn0eyiS73Lkd9c9eQnwib5uwt9MoIWPZnmhzgY/edit?usp=sharing
+* Ativ 8 - https://github.com/K44aue/passa-ou-repassa
 
 
 ### Lucas
