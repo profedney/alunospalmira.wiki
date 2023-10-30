@@ -137,7 +137,7 @@
 * Ativ 2 - https://docs.google.com/document/d/1XgvZdA9k8GtxR2EwnRVbQ6SGfQ_IOmvlB431y7ptuY4/edit
 * Ativ 3 - https://github.com/CATATAU06/ARDUINO
 * Ativ 4 - Pisca LED montagem prática - OK
-
+* Ativ 5 - https://github.com/CATATAU06/-ARDUINO-SEMAFORO
 
 ### J Gomes
 
