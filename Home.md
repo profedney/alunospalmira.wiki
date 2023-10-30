@@ -68,6 +68,7 @@
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 5 -Semáforo https://github.com/xxBrunisxx/Sem-foro
 
 
 ### Deivid
