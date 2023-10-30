@@ -225,6 +225,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/lopeslima/semaforo/tree/main
 * Ativ 6 - https://github.com/lopeslima/botaoarduino/tree/main
+* Ativ 7 - https://docs.google.com/document/d/1wSqS7xYT0bJZBDWirBMnH2yz5d1KpVQEq3ZcV3ANqqc/edit?usp=sharing
 
 
 ### Nicolas
