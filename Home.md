@@ -69,7 +69,7 @@
 * Ativ 3 - Pisca LED Simulador TinkerCad https://github.com/xxBrunisxx/Arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 -Semáforo https://github.com/xxBrunisxx/Sem-foro
-* Ativ 6 - Botão Arduino:
+* Ativ 6 - Botão Arduino: https://github.com/xxBrunisxx/Botao-arduino
 * Ativ 7 - Estudo Dirigido:
 
 ### Deivid
