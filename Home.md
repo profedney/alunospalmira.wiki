@@ -59,7 +59,7 @@
 * Atvi 6 - botao arduino: https://github.com/anaju68/botaoarduino
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1wnjNtUroDg4yqpTAKzEMuDxix8tYh3Rlys1lknqs8Yc/edit?usp=sharing
 * Ativ 8 - Passa repassa: https://github.com/anaju68/dois-led-arduino
-* Ativ 9 - teste de software:https://docs.google.com/document/d/16QlCB7oS65dVq5RsfBLi1MdVNjsGSEIIkFNxbteSbdY/edit?usp=sharing
+
 
 
 ### Bruna
@@ -224,6 +224,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 3 - Arduíno - https://github.com/lopeslima/Arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/lopeslima/semaforo/tree/main
+* Ativ 6 - https://github.com/lopeslima/botaoarduino/tree/main
 
 
 ### Nicolas
