@@ -54,7 +54,7 @@
 ### Ana
 
 * Ativ 1 - Atividade e qualidade de software: https://docs.google.com/document/d/1ZBIn4KalNPE12nBeBEX8wkFXzJUB7NCS1OgXFHu7xZ0/edit?usp=sharing
-* Ativ 2 - Passa repassa: https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing
+* Ativ 2 - Passa repassa: https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing <br>Jogo:https://jezrreloriginal.github.io/jogo-oficial/ <br> Repositório : https://github.com/jezrreloriginal/jogo-oficial <br><br><br>
 * Ativ 3 - Arduino led: https://github.com/anaju68/arduinoled
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semaforo: https://github.com/anaju68/arduinofarol
