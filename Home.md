@@ -250,7 +250,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 3 - LED - https://github.com/otaviomd12/LED
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/otaviomd12/Semaforo
-* Ativ 6 -
+* Ativ 6 - https://github.com/otaviomd12/ligar-e-desligar
 * Ativ 7 -
 * Ativ 8 - https://github.com/otaviomd12/botao-passa-ou-repassa
 
