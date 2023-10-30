@@ -291,6 +291,9 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 5 -
+* Ativ 6 -
+* Ativ 7 - https://docs.google.com/document/d/1EOo5dAYeTycvEob1Fyo1bwJcPVBJfRaZ/edit?usp=sharing&ouid=104625645047257789918&rtpof=true&sd=true
 
 
 ### Thiago R
