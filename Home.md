@@ -311,7 +311,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 5 - https://github.com/thiiagodantas/semaforo
 * Ativ 6 - https://github.com/thiiagodantas/Botaoarduino
 * Ativ 7 - https://docs.google.com/document/d/1EOo5dAYeTycvEob1Fyo1bwJcPVBJfRaZ/edit?usp=sharing&ouid=104625645047257789918&rtpof=true&sd=true
-
+* Ativ 8 - https://github.com/thiiagodantas/passa-repassa
 
 ### Thiago R
 
