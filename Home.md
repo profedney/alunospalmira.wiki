@@ -206,8 +206,8 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo Arduino: https://github.com/PortalSoap/semaforo-arduino
 * Ativ 6 - Interruptor LED Arduino: https://github.com/PortalSoap/interruptor-led-arduino
-
-* Ativ 8 - Estudo dirigido (Prog. Web II): https://docs.google.com/document/d/1Xc3Lkpbodmb1V3NKGsZIkxR0ZL_70DNmuhMI3jcna-g/edit?usp=sharing
+* Ativ 7 - Estudo dirigido (Prog. Web II): https://docs.google.com/document/d/1Xc3Lkpbodmb1V3NKGsZIkxR0ZL_70DNmuhMI3jcna-g/edit?usp=sharing
+* Ativ 8 - Controlador "Passa ou Repassa" Arduino: https://github.com/PortalSoap/controlador-passa-ou-repassa-arduino
 
 ### Melissa
 
