@@ -336,6 +336,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 5 - https://github.com/threi085/semaforo/tree/main
 * Ativ 6 - https://github.com/threi085/interruptor-led/tree/main
 * Ativ 7 - https://docs.google.com/document/d/1Fm2X5trOZ8K4Zr0jZXhBYs23o7GC70aFwMND_qZ6LdM/edit?usp=sharing
+* Ativ 8 - https://github.com/threi085/atv-8/tree/main
 
 
 ### Wagner
