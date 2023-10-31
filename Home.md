@@ -122,7 +122,7 @@
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo: https://github.com/Gigiboia/sem-foro
 * Ativ 6 - https://github.com/Gigiboia/arduido
-
+* Ativ 7 - https://docs.google.com/document/d/1zK3-FznL6rwW6BpUV87fehuk6F6oz2c-8QRMSNeAne8/edit
 
 ### Isabelly
 
