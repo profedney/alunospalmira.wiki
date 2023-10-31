@@ -254,7 +254,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 6 - https://github.com/NICKAOO/Bot-o-Arduino
 * Ativ 7 - https://docs.google.com/document/d/1RiJaBzOX2EqqafPx-j9W7lKpvpDegilPTWFh9G-KR2I/edit?usp=sharing
-
+* Ativ 8 - Botão Passa-ou-Repassa: https://github.com/NICKAOO/controlador-passa-ou-repassa
 
 
 
