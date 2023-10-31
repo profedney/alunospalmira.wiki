@@ -177,6 +177,7 @@
 * Ativ 6 - https://github.com/lopeslima/botao-arduino-ju
 * Ativ 7 - https://docs.google.com/document/d/1SsgMjw9j_zHMWp_tycPJKkvrtJf8ZZSo-fVRHnLMXzc/edit?usp=sharing
 * Ativ 8 - https://github.com/lopeslima/duelo-de-botoes-ju
+* Ativ 9 - https://docs.google.com/document/d/1AtMQKW-9rmQ-Gx1UbCBheud7A9h8wi_OlY4l4udLW-0/edit?usp=sharing
 
 ### Kauan A
 
