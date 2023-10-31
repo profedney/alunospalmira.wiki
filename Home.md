@@ -270,7 +270,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 3 - https://github.com/Nego-05/arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo: https://github.com/Nego-05/semaforo/tree/main
-* Ativ 6 - Botão Arduino: https://www.tinkercad.com/things/l7NXRPNzhAa
+* Ativ 6 - Botão Arduino: https://www.tinkercad.com/things/l7NXRPNzhAa - GitHub: https://github.com/Nego-05/Botao-Arduino
 * Ativ 7 - 
 * Ativ 8 - Botão Passa-OU-Repassa: https://github.com/kung332/codigobotaopassaourepassa
 
