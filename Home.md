@@ -123,7 +123,7 @@
 * Ativ 5 - Semáforo: https://github.com/Gigiboia/sem-foro
 * Ativ 6 - https://github.com/Gigiboia/arduido
 * Ativ 7 - https://docs.google.com/document/d/1zK3-FznL6rwW6BpUV87fehuk6F6oz2c-8QRMSNeAne8/edit
-
+* Ativ 8 - https://github.com/Gigiboia/passaourepassa
 ### Isabelly
 
 * Ativ 1 - https://docs.google.com/document/d/14a8ZX5whd70kzbmhN96LrrgmnVxuwbP1YeBTUR_m9mE/edit?usp=sharing
