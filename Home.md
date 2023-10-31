@@ -116,7 +116,7 @@
 ### Giovanna
 
 
-* Ativ 1 - 
+* Ativ 1 - https://docs.google.com/document/d/1YX_V_Weh6GcnTTaESxrC1IXucEwHs9uAF3ltI5kxEwc/edit
 * Ativ 2 - Análise de Requisitos:https://docs.google.com/document/d/1nWhVaYXiKrrV_68rFQnsfJx6vFyAh1nPDSBkXmePxb0/edit?pli=1
 * Ativ 3 - Pisca LED: https://github.com/Gigiboia/led-pisca-pisca/tree/main
 * Ativ 4 - Pisca LED montagem prática - OK
@@ -124,6 +124,7 @@
 * Ativ 6 - https://github.com/Gigiboia/arduido
 * Ativ 7 - https://docs.google.com/document/d/1zK3-FznL6rwW6BpUV87fehuk6F6oz2c-8QRMSNeAne8/edit
 * Ativ 8 - https://github.com/Gigiboia/passaourepassa
+
 ### Isabelly
 
 * Ativ 1 - https://docs.google.com/document/d/14a8ZX5whd70kzbmhN96LrrgmnVxuwbP1YeBTUR_m9mE/edit?usp=sharing
