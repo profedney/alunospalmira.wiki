@@ -132,6 +132,7 @@
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - semaforo: https://github.com/RABELOISA/sem-faro
 * Ativ 6 - Arduino: https://github.com/RABELOISA/arduino
+* Ativ 7 - estudo dirigido: https://docs.google.com/document/d/1sbABcvaAj8V8n1fH_8KeP0d_CgA3euvwf9e53EPLFqs/edit?usp=sharing
 * Ativ 8 - passaourepassa: https://github.com/RABELOISA/passa-ou-repassa
 * Ativ 9 - Teste de software: https://docs.google.com/document/d/1ucjX8RQDYZAFyJRnFHcRIvk9TYTqmlHc83-B4bVd7JI/edit?usp=sharing
 
