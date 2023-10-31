@@ -325,6 +325,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 2 - 
 * Ativ 3 -
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 7 - https://docs.google.com/document/d/1Fm2X5trOZ8K4Zr0jZXhBYs23o7GC70aFwMND_qZ6LdM/edit?usp=sharing
 
 
 ### Wagner
