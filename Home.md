@@ -191,9 +191,13 @@
 
 * Ativ 1 - https://docs.google.com/document/d/1hcBdsqzKclDZbSCBeebBAiBqnaoOo5jhFjQAHmSz45M/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1lmitGtLtrXnfZHxFLOOG_XA1u60m0PhBFPQNrrLPhIs/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - https://github.com/kauanalexandre7/LED
 * Ativ 4 - Pisca LED montagem prática - OK
-
+* Ativ 5 - 
+* Ativ 6 - 
+* Ativ 7 - 
+* Ativ 8 - 
+* Ativ 9 - 
 
 ### Kauan E
 
