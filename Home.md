@@ -48,7 +48,7 @@
 * Ativ 5 - https://github.com/amanda2363/uma-atividade-ai
 * Ativ 6 - https://github.com/amanda2363/mais-uma-atividade
 * Ativ 7 - https://docs.google.com/document/d/1MVmGJNQa9hQWB3ZMgKwTZxgy2O5k4fSC0tCF8JAGCCE/edit?usp=sharing
-* Ativ 8 -
+* Ativ 8 - https://github.com/amanda2363/Uma-atividade
 
 
 
