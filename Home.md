@@ -195,7 +195,7 @@
 * Ativ 3 - https://github.com/kauanalexandre7/LED
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/kauanalexandre7/Semaforo
-* Ativ 6 - 
+* Ativ 6 - https://github.com/kauanalexandre7/Ligar_e_Desligar
 * Ativ 7 - 
 * Ativ 8 - 
 * Ativ 9 - 
