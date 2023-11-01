@@ -355,7 +355,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 3 - https://github.com/wagnerxciv/Led
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - https://github.com/wagnerxciv/Semaforo
-* Ativ 6 - 
+* Ativ 6 - https://github.com/wagnerxciv/Ligar_e_Desligar
 * Ativ 7 - 
 * Ativ 8 - 
 * Ativ 9 - 
