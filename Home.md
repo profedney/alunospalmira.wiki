@@ -206,6 +206,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 6 - Botão - https://github.com/enthony17/botaoligaedesliga/tree/main
 * Ativ 7 - https://docs.google.com/document/d/1hz9_jl0s12q0S0U3HYhUr2BvrquVhvqNG98XKJiC670/edit?usp=sharing
 * Ativ 8 - https://github.com/enthony17/passaourepassa/tree/main
+* Ativ 9 - https://docs.google.com/document/d/1zYf_YXVukANo7JPHuJMp9Qa3J-DqLgahabggQWKi42I/edit?usp=sharing
 
 ### Kauê
 
