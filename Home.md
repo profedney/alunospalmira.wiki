@@ -87,7 +87,6 @@
 
 ### Gabriel H
 
-
 * Ativ 1: Qualidade e Teste de Softwares - https://docs.google.com/document/d/1TtXMC_PGXZTD8v0QO7etrZnAgpwAmjBFQTVpZ9bmIdQ/edit?usp=sharing
 * Ativ 2 - Documento Passa-ou-Repassa: https://docs.google.com/document/d/18Nxjpq8uDhXiYmu4mymQ_3E7HqqjAHURni93bCHMMgI/edit?usp=sharing
 * Ativ 3 - Pisca-Pisca: https://github.com/kung332/piscapisca
@@ -96,8 +95,10 @@
 * Ativ 6 - Botâo LIGRA/DESLIGAR: https://github.com/kung332/botaoligarebotaodesligar
 * Ativ 7 - Estudo Dirigido: https://docs.google.com/document/d/1YutpnfmcTjdgLiSQKHGI5NgYCBOKlJBLQ2uk8K7BGBw/edit?usp=sharing
 * Ativ 8 - Botão Passa-OU-Repassa: https://github.com/kung332/codigobotaopassaourepassa
-### Gabriel R
+* Ativ 9 - Teste de Softwares: https://docs.google.com/document/d/12aM91nsUn9QdSpPqfeugsRv2B5LHkrnLB1VxPr5Po2U/edit?usp=drivesdk
 
+
+### Gabriel R
 * Ativ 1 - https://docs.google.com/document/d/1ZP28uBTnAK0RyjrqDcRxNIuXDBnkoia5di5svCoQ8EY/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
 * Ativ 3 -
