@@ -22,6 +22,7 @@
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo - https://github.com/jezrreloriginal/sem-faro 
 * Ativ 6 - Botao no Arduino - https://github.com/jezrreloriginal/botaoarduino
+* Ativ 7 - Estudo Dirigido: -https://docs.google.com/document/d/1j-y_YK7wp0Np2zBIu9IQeUeSOBE20eI6QwcoBWfceOw/edit?usp=sharing
  
 
 ### Amanda G
