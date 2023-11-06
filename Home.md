@@ -17,7 +17,7 @@
 ### Abner
 
 * Ativ 1 - Qualidade - : https://docs.google.com/document/d/1-SUpwOWLtvin-FKvVpbA0MQulkVPw6T0wv_d_jGv38Q/edit?usp=sharing
-* Ativ 2 -  Passa-Repassa <br> Doc. Requisitos : https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing <br>Jogo:https://jezrreloriginal.github.io/jogo-oficial/ <br> Repositório : https://github.com/jezrreloriginal/jogo-oficial <br>
+* Ativ 2 -  Passa-Repassa <br> Doc. Requisitos : https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing <br>Jogo:https://jezrreloriginal.github.io/jogo-oficial/ <br> Repositório : https://github.com/jezrreloriginal/jogo-oficial </br>
 * Ativ 3 - Arduíno - https://github.com/jezrreloriginal/arduino
 * Ativ 4 - Pisca LED montagem prática - OK
 * Ativ 5 - Semáforo - https://github.com/jezrreloriginal/sem-faro 
