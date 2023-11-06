@@ -165,6 +165,8 @@
 * Ativ 5 - https://github.com/gomona157/semaforo
 * Ativ 6 - https://github.com/gomona157/botaoarduino
 * Ativ 7 - https://docs.google.com/document/d/149KE1KzzB2RsX5B6bwz2Gn5AKsYTFNPorGUh6C23SYE/edit
+* Ativ 8 - https://github.com/gomona157/duelo.botao
+* Ativ 9 - 
 
 ### J Brunetti
 
