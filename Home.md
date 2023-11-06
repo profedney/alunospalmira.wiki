@@ -24,7 +24,7 @@
 * Ativ 6 - Botao no Arduino - https://github.com/jezrreloriginal/botaoarduino
 * Ativ 7 - Estudo Dirigido: -https://docs.google.com/document/d/1j-y_YK7wp0Np2zBIu9IQeUeSOBE20eI6QwcoBWfceOw/edit?usp=sharing
 * Ativ 8 - Passa-Repassa: https://github.com/jezrreloriginal/passa-repassatinkercad
- 
+* Ativ 9 - Teste de Software:https://docs.google.com/document/d/1h6DrTxYkjqXCm1MFfoIS2XOkHHdA8Iw2WN9LuXsEAgE/edit?usp=sharing
 
 ### Amanda G
 
@@ -51,7 +51,6 @@
 * Ativ 6 - https://github.com/amanda2363/mais-uma-atividade
 * Ativ 7 - https://docs.google.com/document/d/1MVmGJNQa9hQWB3ZMgKwTZxgy2O5k4fSC0tCF8JAGCCE/edit?usp=sharing
 * Ativ 8 - https://github.com/amanda2363/Uma-atividade
-
 
 
 ### Ana
