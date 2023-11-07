@@ -107,6 +107,7 @@
 * Ativ 5 - semáforo - https://github.com/GLzinhu/semaforo2
 * Ativ 6 - botões - https://github.com/GLzinhu/botoes
 * Ativ 7 - estudo dirigido - https://docs.google.com/document/d/1jpjA6bz5yL3pLCN3DxEuDRYwCFTinomS/edit
+* Ativ 8 -passa ou repassa - https://github.com/GLzinhu/passaourepassa
 
 
 ### Gabrielly
