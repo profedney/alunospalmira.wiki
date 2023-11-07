@@ -102,9 +102,9 @@
 ### Gabriel R
 * Ativ 1 - https://docs.google.com/document/d/1ZP28uBTnAK0RyjrqDcRxNIuXDBnkoia5di5svCoQ8EY/edit?usp=sharing
 * Ativ 2 - https://docs.google.com/document/d/1NfxschGW4g9tB4QYIUTWNH5VHxAKZcCSxp62Df02t_k/edit?usp=sharing
-* Ativ 3 -
+* Ativ 3 - pisca pisca - https://github.com/GLzinhu/semaforo
 * Ativ 4 - Pisca LED montagem prática - OK
-* Ativ 6 - semáforo - https://github.com/GLzinhu/semaforo
+* Ativ 5 - semáforo - 
 
 
 ### Gabrielly
