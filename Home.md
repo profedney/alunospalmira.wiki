@@ -191,7 +191,7 @@
 * Ativ 7 - https://docs.google.com/document/d/1SsgMjw9j_zHMWp_tycPJKkvrtJf8ZZSo-fVRHnLMXzc/edit?usp=sharing
 * Ativ 8 - https://github.com/lopeslima/duelo-de-botoes-ju
 * Ativ 9 - https://docs.google.com/document/d/1AtMQKW-9rmQ-Gx1UbCBheud7A9h8wi_OlY4l4udLW-0/edit?usp=sharing
-https://www.canva.com/design/DAFywm03knA/cMZJpnLMISD__zsxF1U-fg/edit?utm_content=DAFywm03knA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+* https://www.canva.com/design/DAFywm03knA/cMZJpnLMISD__zsxF1U-fg/edit?utm_content=DAFywm03knA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ### Kauan A
 
