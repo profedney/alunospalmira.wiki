@@ -327,6 +327,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 2 - https://docs.google.com/document/d/1nWhVaYXiKrrV_68rFQnsfJx6vFyAh1nPDSBkXmePxb0/edit?usp=sharing
 * Ativ 3 -https://github.com/thaythay21/botaoligaedesliga
 * Ativ 4 - Pisca LED montagem prática - OK
+* Ativ 5 - https://github.com/thaythay21/semaforo
 
 
 
