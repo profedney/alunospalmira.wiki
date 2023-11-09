@@ -312,7 +312,7 @@ https://docs.google.com/document/d/1w5mABHx8Q2iFMyw6RIQN0Oq_mNqVjR9_c4NdFMjYITs/
 * Ativ 8 - https://github.com/kekeldaquebrada/duelodebotoes
 * Ativ 9 - https://docs.google.com/document/d/1K3Ppfs2LRLz11pMu9p6hyd5aNM7vNHkVad55651XT2c/edit?usp=sharing
 * Projeto: jogo: https://kekeldaquebrada.github.io/gameshow/ repositório:https://github.com/kekeldaquebrada/gameshow
-* Outro jogo: repositório:https://github.com/kekeldaquebrada/naoaguentomaisssss
+* Outro jogo: repositório:https://github.com/kekeldaquebrada/naoaguentomaisssss site:https://kekeldaquebrada.github.io/naoaguentomaisssss/
 
 
 ### Rayssa
