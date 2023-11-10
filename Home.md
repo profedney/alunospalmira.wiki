@@ -4,27 +4,23 @@
 
 * Repositório GitHub: https://github.com/profedney
 * modelo ABNT: https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit?usp=sharing
-* Ativ 1 - questões escola sequencial
-* Ativ 2 - Analise de Requisitos
-* Ativ 3 - Pisca LED Simulador TinkerCad
-* Ativ 4 - Pisca LED montagem prática
-* Ativ 5 - Semáforo
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
 
 
 
-## Atividades Qualidade e Teste de Software
+## Atividades Projetos
 
 ### Abner
 
-* Ativ 1 - Qualidade - : https://docs.google.com/document/d/1-SUpwOWLtvin-FKvVpbA0MQulkVPw6T0wv_d_jGv38Q/edit?usp=sharing
-* Ativ 2 -  Passa-Repassa <br> Doc. Requisitos : https://docs.google.com/document/d/16XcGjHJ-DJ7AHaEkujOMsUyi8xOlKXkkp3Qifb8kQhc/edit?usp=sharing <br>Jogo:https://jezrreloriginal.github.io/jogo-oficial/ <br> Repositório : https://github.com/jezrreloriginal/jogo-oficial </br>
-* Ativ 3 - Arduíno - https://github.com/jezrreloriginal/arduino
-* Ativ 4 - Pisca LED montagem prática - OK
-* Ativ 5 - Semáforo - https://github.com/jezrreloriginal/sem-faro 
-* Ativ 6 - Botao no Arduino - https://github.com/jezrreloriginal/botaoarduino
-* Ativ 7 - Estudo Dirigido: -https://docs.google.com/document/d/1j-y_YK7wp0Np2zBIu9IQeUeSOBE20eI6QwcoBWfceOw/edit?usp=sharing
-* Ativ 8 - Passa-Repassa: https://github.com/jezrreloriginal/passa-repassatinkercad
-* Ativ 9 - Teste de Software:https://docs.google.com/document/d/1h6DrTxYkjqXCm1MFfoIS2XOkHHdA8Iw2WN9LuXsEAgE/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
 
 ### Amanda G
 
