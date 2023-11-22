@@ -68,7 +68,7 @@
 ### Gabriel H
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Metodologia Cientifica: (https://docs.google.com/document/d/1_B7UNv0Lvy-SzpxURt5bzE_vDjjpK2tPrF11_zfsqA4/edit?usp=sharing) 
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
