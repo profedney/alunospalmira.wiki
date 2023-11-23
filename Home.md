@@ -262,7 +262,7 @@
 
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Metodologia Cientifica: https://docs.google.com/document/d/11CGDD4b-HROpM6J08PgUvD8KJX3-tQLhaBeXxDODaZ8/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
