@@ -126,7 +126,7 @@
 ### J Gomes
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1xd7Va_cu5fNvSih9pTHqytIpxK0Z4y_si4quzu2xFBA/edit
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
