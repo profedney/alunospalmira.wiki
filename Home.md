@@ -24,7 +24,7 @@
 
 ### Amanda G
 
-* Ativ 1 - 
+* Ativ 1 - METODOLOGIA CIENTÍFICA: https://docs.google.com/document/d/1qhLkNfz5Pih7D0JuCd2GWWV6IC4ndfYH12E3S3NcLd4/edit?usp=sharing
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
