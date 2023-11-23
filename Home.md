@@ -4,8 +4,8 @@
 
 * Repositório GitHub: https://github.com/profedney
 * modelo ABNT: https://docs.google.com/document/d/1w9IW7MSrGeUG7Ltakpi7WWf4Iv1QVqdQxbmcjv7c8MU/edit?usp=sharing
-* Ativ 1 - 
-* Ativ 2 - 
+* Ativ 1 - Duelo de botões
+* Ativ 2 - Metodologia Cientifica
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
@@ -24,7 +24,7 @@
 
 ### Amanda G
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - METODOLOGIA CIENTÍFICA: https://docs.google.com/document/d/1qhLkNfz5Pih7D0JuCd2GWWV6IC4ndfYH12E3S3NcLd4/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
@@ -34,7 +34,7 @@
 
 ### Amanda T
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -42,7 +42,7 @@
 
 ### Ana
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - pesquisa cientifica: https://docs.google.com/document/d/1uIqb0cU8QcT52xOwuQHI_nTQf8o6f3wlGtmzAHJ-nL0/edit?usp=sharing 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -51,7 +51,7 @@
 
 ### Bruna
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - METODOLOGIA CIENTÍFICA - https://docs.google.com/document/d/1_rSSK0wE09aAWgFuyIXMlNjjsiOUAGWLXh_5PXijOrE/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
@@ -59,7 +59,7 @@
 
 ### Deivid
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -67,7 +67,7 @@
 
 ### Gabriel H
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - Metodologia Cientifica: (https://docs.google.com/document/d/1_B7UNv0Lvy-SzpxURt5bzE_vDjjpK2tPrF11_zfsqA4/edit?usp=sharing) 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -76,7 +76,7 @@
 
 ### Gabriel R
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -86,7 +86,7 @@
 
 ### Gabrielly
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -95,7 +95,7 @@
 ### Giovanna
 
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -105,7 +105,7 @@
 ### Isabelly
 
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -116,7 +116,7 @@
 
 ### João
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -125,7 +125,7 @@
 
 ### J Gomes
 
-* Ativ 1 - 
+* Ativ 1 - Duelo de botões - OK
 * Ativ 2 - https://docs.google.com/document/d/1xd7Va_cu5fNvSih9pTHqytIpxK0Z4y_si4quzu2xFBA/edit
 * Ativ 3 - 
 * Ativ 4 - 
