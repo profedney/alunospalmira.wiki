@@ -52,7 +52,7 @@
 ### Bruna
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - METODOLOGIA CIENTÍFICA - https://docs.google.com/document/d/1_rSSK0wE09aAWgFuyIXMlNjjsiOUAGWLXh_5PXijOrE/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
