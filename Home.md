@@ -42,7 +42,7 @@
 
 ### Ana
 
-* Ativ 1 - 
+* Ativ 1 - pesquisa cientifica: https://docs.google.com/document/d/1uIqb0cU8QcT52xOwuQHI_nTQf8o6f3wlGtmzAHJ-nL0/edit?usp=sharing 
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
