@@ -232,7 +232,7 @@
 
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/12yigZ-vSCcazquCQn_z2r4KDElpnfrH5WBXgLYodktQ/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
