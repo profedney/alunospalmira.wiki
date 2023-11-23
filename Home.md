@@ -163,7 +163,7 @@
 ### Kauan E
 
 * Ativ 1 - Duelo de botões - OK
-* Ativ 2 - 
+* Ativ 2 - Metodologia Cientifica- https://docs.google.com/document/d/1wQ3QKWLHLdFNkulqrUt6lW7nu8s2uF5_F557rM2mCo8/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
