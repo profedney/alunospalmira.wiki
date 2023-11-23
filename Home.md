@@ -135,7 +135,7 @@
 ### J Brunetti
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1_7NXyfTWwivqTvALe4vrkf9_XdUSjlgxG2gZyh1iSHo/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
