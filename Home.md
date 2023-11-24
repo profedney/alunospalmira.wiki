@@ -153,7 +153,7 @@
 ### Kauan A
 
 
-* Ativ 1 - Duelo de botões - OK
+* Ativ 1 - Duelo de botões - OK STORMY COMBAT (https://kung332.github.io/projetostormycombat/)
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -280,7 +280,7 @@
 ### Wagner
 
 
-* Ativ 1 - Duelo de botões - OK
+* Ativ 1 - Duelo de botões - OK STORMY COMBAT (https://kung332.github.io/projetostormycombat/)
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
