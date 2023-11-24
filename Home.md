@@ -35,7 +35,7 @@
 ### Amanda T
 
 * Ativ 1 - Duelo de botões - OK
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1DfzAOp_iBY2PjV6McpKRnRYWq3katiCkYsc_P7Q4O4A/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
