@@ -164,7 +164,7 @@
 
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - Metodologia Cientifica- https://docs.google.com/document/d/1wQ3QKWLHLdFNkulqrUt6lW7nu8s2uF5_F557rM2mCo8/edit?usp=sharing
-* Ativ 3 - 
+* Ativ 3 - https://docs.google.com/document/d/1kfRR8Mc8QB7AP80fI37trFrAjegAnvuyqr4FsNx9qKw/edit?usp=sharing
 * Ativ 4 - 
 * Ativ 5 - 
 
