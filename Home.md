@@ -88,7 +88,7 @@
 
 * Ativ 1 - Duelo de botões - STORMY COMBAT (https://kung332.github.io/projetostormycombat/)
 * Ativ 2 - 
-* Ativ 3 - 
+* Ativ 3 - https://docs.google.com/document/d/1RRRE_d89pBl0wPspgZpqNHp9amqrzU-_/edit?usp=drive_link&ouid=114704719665088470009&rtpof=true&sd=true
 * Ativ 4 - 
 * Ativ 5 - 
 
