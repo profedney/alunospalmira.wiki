@@ -222,7 +222,7 @@
 
 
 * Ativ 1 - Duelo de botões - OK
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/19W0VQRGx8a8a78cJQRAOjbednMI1IGvG3yQSCgA2ZcI/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
