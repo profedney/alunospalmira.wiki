@@ -26,7 +26,7 @@
 
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - METODOLOGIA CIENTÍFICA: https://docs.google.com/document/d/1qhLkNfz5Pih7D0JuCd2GWWV6IC4ndfYH12E3S3NcLd4/edit?usp=sharing
-* Ativ 3 - 
+* Ativ 3 - modelos ágeis vs modelos tradicionais: https://docs.google.com/document/d/1A1EO6o-CTSTSfMEPPggkFpbj2LbARx98RtJ6H10aDik/edit?usp=sharing
 * Ativ 4 - 
 * Ativ 5 - 
 
