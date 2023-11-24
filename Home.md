@@ -86,7 +86,7 @@
 
 ### Gabrielly
 
-* Ativ 1 - Duelo de botões - OK
+* Ativ 1 - Duelo de botões - STORMY COMBAT (https://kung332.github.io/projetostormycombat/)
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
