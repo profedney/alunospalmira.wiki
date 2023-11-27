@@ -202,7 +202,7 @@
 
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - https://docs.google.com/document/d/165RY2JwkBkGkHke9uCtLO1Juxh0T3lMd3ypqu-UHkkU/edit?usp=sharing
-* Ativ 3 - 
+* Ativ 3 - https://docs.google.com/document/d/1frixM8ndGoEBNVV-8Tvbq8wg7IzU6Fk79MhGNLAP-3s/edit?usp=sharing
 * Ativ 4 - 
 * Ativ 5 - 
 
