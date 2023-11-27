@@ -27,7 +27,7 @@
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - METODOLOGIA CIENTÍFICA: https://docs.google.com/document/d/1qhLkNfz5Pih7D0JuCd2GWWV6IC4ndfYH12E3S3NcLd4/edit?usp=sharing
 * Ativ 3 - modelos ágeis vs modelos tradicionais: https://docs.google.com/document/d/1A1EO6o-CTSTSfMEPPggkFpbj2LbARx98RtJ6H10aDik/edit?usp=sharing
-* Ativ 4 - banco de dados e SQL:https://docs.google.com/document/d/10EZXKNGhRIcZ3Gej_SnUpza4h74tDdisHbiuX1t3UUo/edit?usp=sharing
+* Ativ 4 - 
 * Ativ 5 - 
 
 
@@ -54,7 +54,7 @@
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - METODOLOGIA CIENTÍFICA - https://docs.google.com/document/d/1_rSSK0wE09aAWgFuyIXMlNjjsiOUAGWLXh_5PXijOrE/edit?usp=sharing
 * Ativ 3 - Modelos Tradicionais X Métodos Ágeis - https://drive.google.com/drive/folders/1ga5BnhbQhx5f_6GxR2pGwwgVl7XlY1NK
-* Ativ 4 - https://docs.google.com/document/d/1xuKpDfTnTIURkMzxvTsOWCOVRqMyMyH2MJrNHjQWDWs/edit?usp=sharing
+* Ativ 4 -  Banco de Dados e SQL - https://docs.google.com/document/d/1xuKpDfTnTIURkMzxvTsOWCOVRqMyMyH2MJrNHjQWDWs/edit?usp=sharing
 * Ativ 5 - 
 
 ### Deivid
