@@ -234,7 +234,7 @@
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - https://docs.google.com/document/d/12yigZ-vSCcazquCQn_z2r4KDElpnfrH5WBXgLYodktQ/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1tMWogmDdlT0w9ocgrR632CleJ1y1_uBO/edit
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/1txuDiyH4YefptDbLGInaxaDxyOV-UsdP/edit
 * Ativ 5 - 
 
 
