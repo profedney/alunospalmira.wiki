@@ -45,7 +45,7 @@
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - pesquisa cientifica: https://docs.google.com/document/d/1uIqb0cU8QcT52xOwuQHI_nTQf8o6f3wlGtmzAHJ-nL0/edit?usp=sharing 
 * Ativ 3 - modelos ágeis vs modelos tradicionais: https://docs.google.com/document/d/16wOO-CpiYMLx9J3TyDrq1KbIAGc4s2Wy-aY3mGNkMOU/edit?usp=sharing
-* Ativ 4 - 
+* Ativ 4 - banco de dados e SQL: https://docs.google.com/document/d/1wbyzMLHfkE8BBrsuxZcIh0BcYpzlggsJztrxL-sMZhc/edit?usp=sharing
 * Ativ 5 - 
 
 
