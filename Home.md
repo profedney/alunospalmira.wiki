@@ -264,7 +264,7 @@
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - Metodologia Cientifica: https://docs.google.com/document/d/11CGDD4b-HROpM6J08PgUvD8KJX3-tQLhaBeXxDODaZ8/edit?usp=sharing
 * Ativ 3 - Modelos tra X ageis: https://drive.google.com/drive/folders/1ga5BnhbQhx5f_6GxR2pGwwgVl7XlY1NK
-* Ativ 4 - 
+* Ativ 4 - Banco de dados e SQL: https://docs.google.com/document/d/1BPt9neRTD6cbMz_drbk5qtd2_AvHiM8dsHxDCMs_U04/edit?usp=sharing
 * Ativ 5 - 
 
 ### Thiago R
