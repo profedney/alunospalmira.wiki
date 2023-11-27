@@ -96,7 +96,7 @@
 
 
 * Ativ 1 - Duelo de botões - OK
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1inlaWpIIajY5M3ljGeurqI3GcpOYSFrf19-ejd-4ufk/edit
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
