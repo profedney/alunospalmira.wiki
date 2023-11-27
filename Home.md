@@ -184,7 +184,7 @@
 * Ativ 1 - Duelo de botões - OK
 * Ativ 2 - O Método Científico: https://docs.google.com/document/d/1d70A-37BS1Yl6uZKX9PXa72Nl3Ee9rAv7yY8Fbmlvag/edit?usp=sharing
 * Ativ 3 - Modelos Tradicionais X Métodos Ágeis: https://docs.google.com/document/d/19ExpDPoC0JHG_mNetYE9ZjncOjk00A7tvDafq4cALvs/edit?usp=sharing
-* Ativ 4 - 
+* Ativ 4 - Estudo Dirigido Sobre Banco de Dados e SQL: https://docs.google.com/document/d/1StI1lDztBMKQ_IBeku25M951Nomu8iw6JmUIM-zgpH8/edit?usp=sharing
 * Ativ 5 - 
 
 ### Melissa
