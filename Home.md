@@ -281,7 +281,7 @@
 
 
 * Ativ 1 - Duelo de botões - OK STORMY COMBAT (https://kung332.github.io/projetostormycombat/)
-* Ativ 2 - 
+* Ativ 2 - https://www.fieldsoffury.io/?arenaID=2da87b57-30a0-4934-bbae-da5df9518480
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
